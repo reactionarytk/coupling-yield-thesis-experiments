@@ -1,5 +1,6 @@
 """Replay archived Chapter 5 calibration with independently permuted public rows."""
 
+import argparse
 import csv
 import json
 import sys
@@ -52,7 +53,7 @@ def public_group_parents(keys):
     return {key: np.array(indices, dtype=int) for key, indices in parents.items()}
 
 
-def experiment(folder, equations, components, public_targets, y):
+def experiment(folder, equations, components, public_targets, y, output_dir=HERE):
     with np.load(folder / 'public_catalog.npz') as catalogue:
         reference_cats = catalogue['categories']
     with np.load(folder / 'public_evaluation.npz') as archive:
@@ -145,7 +146,7 @@ def experiment(folder, equations, components, public_targets, y):
     assert statuses == {'encoded': len(private)} and diff == 0.0 and pred_diff == 0.0
 
     if folder.name == 'random6_matched':
-        (HERE / 'public_role_package.json').write_text(json.dumps(package, indent=2), encoding='utf-8')
+        (output_dir / 'public_role_package.json').write_text(json.dumps(package, indent=2), encoding='utf-8')
         template = next(iter(predicted_roles.values()))[0]
         assert client.encode(template, '', '', '__UNKNOWN__')['status'] == 'outside_catalogue'
         assert client.encode(client.roles('O>>O'), '', '', '')['status'] == 'role_review'
@@ -164,7 +165,7 @@ def experiment(folder, equations, components, public_targets, y):
         outside = client.encode(unseen, *row[3:])
         assert outside == dict(status='outside_catalogue', reason='unknown_substrate')
         assert not client.query([(outside, 0.5), (mismatch, 0.5)], args[0]).any()
-        with (HERE / 'public_example_client_input.csv').open('w', encoding='utf-8', newline='') as output:
+        with (output_dir / 'public_example_client_input.csv').open('w', encoding='utf-8', newline='') as output:
             writer = csv.writer(output)
             writer.writerow(['mapped_reaction', 'ligand', 'reagent', 'solvent', 'yield_pct'])
             writer.writerow([equation, *row[3:], y[sample] * 100])
@@ -183,6 +184,10 @@ def experiment(folder, equations, components, public_targets, y):
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output-dir', type=Path, default=HERE)
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
     equations = role_reactions()
     components = component_catalogue(DATA / 'substrate_component_mapping.csv')
     public_targets = {pair: structure_key(parse_molecule(row['mapped_reaction'].split('>>')[1]))
@@ -192,11 +197,11 @@ if __name__ == '__main__':
     results = []
     for folder in sorted(ARCHIVE.iterdir()):
         if (folder / 'public_catalog.npz').is_file():
-            result = experiment(folder, equations, components, public_targets, y)
+            result = experiment(folder, equations, components, public_targets, y, args.output_dir)
             results.append(result)
             print(result, flush=True)
     assert len(results) == 60
-    with (HERE / 'ch5_role_alignment_replay.csv').open('w', encoding='utf-8-sig', newline='') as output:
+    with (args.output_dir / 'ch5_role_alignment_replay.csv').open('w', encoding='utf-8-sig', newline='') as output:
         writer = csv.DictWriter(output, fieldnames=results[0])
         writer.writeheader()
         writer.writerows(results)

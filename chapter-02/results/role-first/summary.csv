@@ -1,0 +1,7 @@
+﻿family,split,total,reference,assigned,assigned_with_reference,correct_role,wrong_role,matched,center_correct,template_role_correct,strict,role_accuracy_on_assigned_reference,role_coverage_all,reference_coverage_all,strict_rate_all,strict_wilson_95_all
+Heck,historic_scaffold,332,310,317,299,293,6,302,292,299,292,0.97993311,0.95481928,0.93373494,0.87951807,"[0.840092,0.910262]"
+Heck,neutral_scaffold,332,317,316,309,309,0,321,308,313,308,1.0,0.95180723,0.95481928,0.92771084,"[0.894693,0.950944]"
+Heck,random,332,319,323,315,313,2,322,313,317,313,0.99365079,0.97289157,0.96084337,0.94277108,"[0.912353,0.96306]"
+Suzuki,historic_scaffold,922,893,880,880,880,0,910,880,893,880,1.0,0.95444685,0.96854664,0.95444685,"[0.938998,0.966124]"
+Suzuki,neutral_scaffold,922,903,897,897,897,0,913,897,903,897,1.0,0.97288503,0.97939262,0.97288503,"[0.960278,0.981567]"
+Suzuki,random,922,908,906,905,905,0,915,905,908,905,1.0,0.98264642,0.98481562,0.98156182,"[0.970671,0.988457]"

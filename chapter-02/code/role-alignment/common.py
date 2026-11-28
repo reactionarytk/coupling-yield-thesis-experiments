@@ -19,6 +19,8 @@ from rdkit.Chem.Scaffolds import MurckoScaffold
 
 HERE = Path(__file__).resolve().parent
 PLATFORM_ROOT = HERE.parents[1]
+if not (PLATFORM_ROOT / "backend").is_dir() and (HERE / "runtime" / "backend").is_dir():
+    PLATFORM_ROOT = HERE / "runtime"
 BACKEND_ROOT = PLATFORM_ROOT / "backend"
 ADDON_ROOT = PLATFORM_ROOT / "parent-template-distillation-addon"
 for import_root in (BACKEND_ROOT, ADDON_ROOT):
@@ -158,6 +160,14 @@ def clear_atom_maps(mol: Chem.Mol) -> Chem.Mol:
     return clean
 
 
+def split_reaction(reaction: str) -> tuple[str, str, str]:
+    # Dative bonds use "->" inside a SMILES and are not reaction separators.
+    fields = re.split(r"(?<!-)>", reaction.strip())
+    if len(fields) != 3:
+        raise ValueError("reaction_format_expected")
+    return fields[0], fields[1], fields[2]
+
+
 def scaffold_key(component_smiles: str) -> tuple[str, str, bool]:
     mol = Chem.MolFromSmiles(component_smiles)
     if mol is None:
@@ -220,6 +230,7 @@ def technical_profile(record: dict[str, Any]) -> dict[str, Any]:
         "reason": "",
         "new_bond_count": 0,
         "formed_pairs": [],
+        "formed_bond": None,
         "single_form": False,
         "canonical_endpoints": [],
         "canonical_role0_scaffold_key": None,
@@ -253,6 +264,8 @@ def technical_profile(record: dict[str, Any]) -> dict[str, Any]:
                 raise ValueError(f"formed endpoint map {atom_map} missing from reactants")
             mol_index, _mol, atom = located
             lost: list[dict[str, str]] = []
+            removed: list[dict[str, str]] = []
+            changed: list[dict[str, str]] = []
             contexts: list[dict[str, Any]] = []
             for bond in atom.GetBonds():
                 neighbor = bond.GetOtherAtom(atom)
@@ -261,8 +274,14 @@ def technical_profile(record: dict[str, Any]) -> dict[str, Any]:
                 neighbor_map = int(neighbor.GetAtomMapNum() or 0)
                 key = tuple(sorted((atom_map, neighbor_map))) if neighbor_map > 0 else None
                 before_bond = bond_token(bond)
-                if neighbor_map <= 0 or neighbor_map not in product_map or product_bonds.get(key) != before_bond:
-                    lost.append({"element": atom_token(neighbor), "bond": before_bond})
+                after_bond = product_bonds.get(key) if neighbor_map in product_map else None
+                if after_bond != before_bond:
+                    edit = {"element": atom_token(neighbor), "bond": before_bond}
+                    lost.append(edit)
+                    if after_bond is None:
+                        removed.append(edit)
+                    else:
+                        changed.append({**edit, "after": after_bond})
                 elif neighbor_map not in formed[0]:
                     contexts.append(
                         {
@@ -286,6 +305,14 @@ def technical_profile(record: dict[str, Any]) -> dict[str, Any]:
                     "map": atom_map,
                     "token": atom_token(atom),
                     "lost_neighbors": sorted(lost, key=lambda item: (item["element"], item["bond"])),
+                    "removed_neighbors": removed,
+                    "changed_neighbors": changed,
+                    "retained_neighbors": contexts,
+                    "atom_properties": {
+                        "aromatic": atom.GetIsAromatic(),
+                        "hybridization": str(atom.GetHybridization()),
+                        "charge": atom.GetFormalCharge(),
+                    },
                     "context": contexts[0] if contexts else None,
                     "component_index": mol_index,
                     "component": component,
@@ -300,6 +327,7 @@ def technical_profile(record: dict[str, Any]) -> dict[str, Any]:
                 "single_form": True,
                 "reason": "technical_single_formed_bond",
                 "canonical_endpoints": endpoints,
+                "formed_bond": product_bonds[tuple(formed[0])],
                 "canonical_role0_scaffold_key": endpoints[0]["scaffold_key"],
                 "canonical_role1_scaffold_key": endpoints[1]["scaffold_key"],
             }
@@ -319,12 +347,14 @@ def grouped_split(
     profiles_by_index: dict[int, dict[str, Any]],
     test_fraction: float,
     seed: int,
+    *,
+    scaffold_field: str = "canonical_role0_scaffold_key",
 ) -> tuple[set[int], set[int], set[str], set[str]]:
     groups: dict[str, list[int]] = defaultdict(list)
     for record in records:
         index = int(record["index"])
         profile = profiles_by_index[index]
-        key = profile.get("canonical_role0_scaffold_key")
+        key = profile.get(scaffold_field)
         if not key:
             key = f"technical-residual:{index}"
         groups[str(key)].append(index)

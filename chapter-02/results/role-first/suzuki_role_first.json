@@ -1,0 +1,2623 @@
+{
+  "family": "Suzuki",
+  "source_digest": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+  "technical_records": 4610,
+  "protocols": {
+    "historic_scaffold": {
+      "train": 3688,
+      "test": 922,
+      "inner_fit": 2950,
+      "inner_validation": 738,
+      "outer_test_index_digest": "67c878762d1338fa29b4dbabda0cd4e5f9744a30ca70b776002c3736579396fb",
+      "group_key_overlap": 0,
+      "package": {
+        "schema_version": 2,
+        "pipeline_version": "v2",
+        "model": {
+          "algorithm": "pairwise_prototype_alignment",
+          "feature_mode": "base",
+          "initialization": "multi_start",
+          "prototype_probabilities": [
+            {
+              "CENTER=C": 0.04942020982882385,
+              "CENTER=c": 0.9505797901711761,
+              "CONTEXT=C:DOUBLE": 0.0405853119823302,
+              "CONTEXT=C:SINGLE": 0.006902263942573164,
+              "CONTEXT=C:TRIPLE": 0.0002760905577029266,
+              "CONTEXT=c:AROMATIC": 0.9503036996134732,
+              "CONTEXT=c:SINGLE": 0.0008282716731087798,
+              "CONTEXT=n:AROMATIC": 0.0002760905577029266,
+              "CONTEXT_NONE": 0.0008282716731087798,
+              "CONTEXT_PRESENT": 0.9991717283268913,
+              "LOST=B:SINGLE": 0.9988956377691883,
+              "LOST=C:SINGLE": 0.0008282716731087798,
+              "LOST_NONE": 0.0011043622308117063,
+              "LOST_PRESENT": 0.9988956377691883
+            },
+            {
+              "CENTER=C": 0.06736609607951408,
+              "CENTER=c": 0.9326339039204858,
+              "CONTEXT=C:DOUBLE": 0.04721148536720044,
+              "CONTEXT=C:SINGLE": 0.0016565433462175593,
+              "CONTEXT=N:DOUBLE": 0.007454445057979017,
+              "CONTEXT=O:DOUBLE": 0.006902263942573164,
+              "CONTEXT=c:AROMATIC": 0.8881833241303148,
+              "CONTEXT=c:SINGLE": 0.0041413583655438985,
+              "CONTEXT=n:AROMATIC": 0.04445057979017118,
+              "CONTEXT_PRESENT": 1.0,
+              "LOST=Br:SINGLE": 0.7283268912203202,
+              "LOST=Cl:SINGLE": 0.14273881833241303,
+              "LOST=I:SINGLE": 0.1289342904472667,
+              "LOST_PRESENT": 1.0
+            }
+          ],
+          "training_weight": 3622,
+          "distinct_feature_pairs": 35,
+          "ambiguity_margin_threshold": 0.1,
+          "minimum_side_similarity": 0.25,
+          "training_objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "selected_start": 1,
+          "starts": [
+            {
+              "seed_objective": 0.570760256983,
+              "objective_trace": [
+                0.815927402865,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.458258558807,
+              "objective_trace": [
+                0.81099877685,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.447096611974,
+              "objective_trace": [
+                0.811522896164,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.699570744919,
+              "objective_trace": [
+                0.832172832438,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.672477715548,
+              "objective_trace": [
+                0.815927402865,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.638605676948,
+              "objective_trace": [
+                0.833481101235,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.578875895103,
+              "objective_trace": [
+                0.812696903373,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.645447135232,
+              "objective_trace": [
+                0.832080738381,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.661933685677,
+              "objective_trace": [
+                0.815927402865,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.688951118824,
+              "objective_trace": [
+                0.833433951683,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.647013291788,
+              "objective_trace": [
+                0.833341917019,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.467239992813,
+              "objective_trace": [
+                0.822870497572,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.578719772466,
+              "objective_trace": [
+                0.816267766241,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.689292945229,
+              "objective_trace": [
+                0.833433951683,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.568304475296,
+              "objective_trace": [
+                0.812974449456,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.689181194289,
+              "objective_trace": [
+                0.833433951683,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.334866074168,
+              "objective_trace": [
+                0.838564138614,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.636531710973,
+              "objective_trace": [
+                0.833257507704,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.660632115905,
+              "objective_trace": [
+                0.815927402865,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.638645118456,
+              "objective_trace": [
+                0.833481101235,
+                0.841122107118
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.841122107118,
+              "similarity_to_selected_up_to_swap": 1.0
+            }
+          ],
+          "family_chemistry_rules_used": false
+        },
+        "semantic_adapter": {
+          "order": [
+            0,
+            1
+          ],
+          "labels": [
+            "boryl",
+            "leaving"
+          ],
+          "training_votes": [
+            3618,
+            0
+          ],
+          "basis": "training_reference"
+        },
+        "formed_bond": "SINGLE",
+        "parent_smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+        "candidate": "balanced",
+        "dominant_signature": [
+          "SINGLE",
+          [
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ],
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ]
+          ]
+        ],
+        "signature_count": 3,
+        "training_unique_edits": 3622,
+        "aligned_training_edits": 3622,
+        "template_training_edits": 3615
+      },
+      "metrics": {
+        "total": 922,
+        "reference": 893,
+        "assigned": 880,
+        "assigned_with_reference": 880,
+        "correct_role": 880,
+        "wrong_role": 0,
+        "matched": 910,
+        "center_correct": 880,
+        "template_role_correct": 893,
+        "strict": 880,
+        "role_accuracy_on_assigned_reference": 1.0,
+        "role_coverage_all": 0.95444685,
+        "reference_coverage_all": 0.96854664,
+        "strict_rate_all": 0.95444685,
+        "strict_wilson_95_all": [
+          0.938998,
+          0.966124
+        ]
+      },
+      "selection": {
+        "threshold_grid": [
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 681,
+            "assigned_with_reference": 681,
+            "correct_role": 681,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.92276423,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 681,
+            "assigned_with_reference": 681,
+            "correct_role": 681,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.92276423,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 681,
+            "assigned_with_reference": 681,
+            "correct_role": 681,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.92276423,
+            "reference_coverage_all": 0.9701897
+          }
+        ],
+        "candidate_scores": [
+          {
+            "name": "strict",
+            "smarts": "[B]-[c:1].[Br]-[c:2]>>[c:1]-[c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 445,
+            "center_correct": 434,
+            "template_role_correct": 437,
+            "strict": 434,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.58807588,
+            "strict_wilson_95_all": [
+              0.552199,
+              0.623041
+            ]
+          },
+          {
+            "name": "balanced",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 731,
+            "center_correct": 711,
+            "template_role_correct": 716,
+            "strict": 711,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.96341463,
+            "strict_wilson_95_all": [
+              0.947293,
+              0.974737
+            ]
+          },
+          {
+            "name": "no_context",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 731,
+            "center_correct": 711,
+            "template_role_correct": 716,
+            "strict": 711,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.96341463,
+            "strict_wilson_95_all": [
+              0.947293,
+              0.974737
+            ]
+          },
+          {
+            "name": "no_lost",
+            "smarts": "[C,c:1]:[C,c:3].[C,c:2]:[C,c,n:4]>>[C,c:3]:[C,c:1]-[C,c:2]:[C,c,n:4]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 614,
+            "center_correct": 598,
+            "template_role_correct": 251,
+            "strict": 249,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.33739837,
+            "strict_wilson_95_all": [
+              0.304205,
+              0.372276
+            ]
+          },
+          {
+            "name": "center_only",
+            "smarts": "[C,c:1].[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 738,
+            "center_correct": 711,
+            "template_role_correct": 217,
+            "strict": 216,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.29268293,
+            "strict_wilson_95_all": [
+              0.260997,
+              0.326516
+            ]
+          }
+        ]
+      },
+      "role_first_v1": {
+        "metrics": {
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 910,
+          "center_correct": 880,
+          "template_role_correct": 893,
+          "strict": 880,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664,
+          "strict_rate_all": 0.95444685,
+          "strict_wilson_95_all": [
+            0.938998,
+            0.966124
+          ]
+        },
+        "package": {
+          "schema_version": 2,
+          "pipeline_version": "v1",
+          "model": {
+            "algorithm": "unordered_endpoint_weighted_alternating_alignment_v1",
+            "iterations": 1,
+            "prototype_probabilities": [
+              {
+                "LOST_PRESENT": 0.99889564,
+                "CONTEXT_PRESENT": 0.99917173,
+                "CENTER=c": 0.95057979,
+                "LOST=B:SINGLE": 0.99889564,
+                "CONTEXT=c:AROMATIC": 0.9503037,
+                "CONTEXT=C:DOUBLE": 0.04058531,
+                "CENTER=C": 0.04942021,
+                "CONTEXT=C:TRIPLE": 0.00027609,
+                "CONTEXT=C:SINGLE": 0.00690226,
+                "CONTEXT=c:SINGLE": 0.00082827,
+                "LOST_NONE": 0.00110436,
+                "CONTEXT_NONE": 0.00082827,
+                "LOST=C:SINGLE": 0.00082827,
+                "CONTEXT=n:AROMATIC": 0.00027609
+              },
+              {
+                "LOST_PRESENT": 1.0,
+                "CONTEXT_PRESENT": 1.0,
+                "CONTEXT=C:DOUBLE": 0.04721149,
+                "LOST=Br:SINGLE": 0.72832689,
+                "CENTER=C": 0.0673661,
+                "CONTEXT=c:SINGLE": 0.00414136,
+                "CENTER=c": 0.9326339,
+                "CONTEXT=c:AROMATIC": 0.88818332,
+                "LOST=I:SINGLE": 0.12893429,
+                "CONTEXT=n:AROMATIC": 0.04445058,
+                "LOST=Cl:SINGLE": 0.14273882,
+                "CONTEXT=C:SINGLE": 0.00165654,
+                "CONTEXT=O:DOUBLE": 0.00690226,
+                "CONTEXT=N:DOUBLE": 0.00745445
+              }
+            ],
+            "prototype_signatures": [
+              [
+                [
+                  "CENTER=c",
+                  0.9506
+                ],
+                [
+                  "CONTEXT=c:AROMATIC",
+                  0.9503
+                ],
+                [
+                  "CONTEXT_PRESENT",
+                  0.9992
+                ],
+                [
+                  "LOST=B:SINGLE",
+                  0.9989
+                ],
+                [
+                  "LOST_PRESENT",
+                  0.9989
+                ]
+              ],
+              [
+                [
+                  "CENTER=C",
+                  0.0674
+                ],
+                [
+                  "CENTER=c",
+                  0.9326
+                ],
+                [
+                  "CONTEXT=c:AROMATIC",
+                  0.8882
+                ],
+                [
+                  "CONTEXT_PRESENT",
+                  1.0
+                ],
+                [
+                  "LOST=Br:SINGLE",
+                  0.7283
+                ],
+                [
+                  "LOST=Cl:SINGLE",
+                  0.1427
+                ],
+                [
+                  "LOST=I:SINGLE",
+                  0.1289
+                ],
+                [
+                  "LOST_PRESENT",
+                  1.0
+                ]
+              ]
+            ],
+            "prototype_order_keys": [
+              [
+                1,
+                [
+                  [
+                    0,
+                    "B"
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    "C"
+                  ],
+                  [
+                    10,
+                    "c"
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1,
+                    "C",
+                    "DOUBLE"
+                  ],
+                  [
+                    2,
+                    10,
+                    "c",
+                    "AROMATIC"
+                  ]
+                ]
+              ],
+              [
+                1,
+                [
+                  [
+                    7,
+                    "Cl"
+                  ],
+                  [
+                    8,
+                    "Br"
+                  ],
+                  [
+                    9,
+                    "I"
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    "C"
+                  ],
+                  [
+                    10,
+                    "c"
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    1,
+                    "C",
+                    "DOUBLE"
+                  ],
+                  [
+                    2,
+                    10,
+                    "c",
+                    "AROMATIC"
+                  ],
+                  [
+                    2,
+                    11,
+                    "n",
+                    "AROMATIC"
+                  ]
+                ]
+              ]
+            ],
+            "ambiguity_margin_threshold": 0.1,
+            "ambiguous_training_weight": 0,
+            "training_weight": 3622,
+            "ambiguous_training_rate": 0.0,
+            "margin_mean": 0.47932751,
+            "family_chemistry_rules_used": false,
+            "feature_mode": "legacy",
+            "minimum_side_similarity": 0.25
+          },
+          "semantic_adapter": {
+            "order": [
+              0,
+              1
+            ],
+            "labels": [
+              "boryl",
+              "leaving"
+            ],
+            "training_votes": [
+              3618,
+              0
+            ],
+            "basis": "training_reference"
+          },
+          "formed_bond": "SINGLE",
+          "parent_smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+          "candidate": "balanced",
+          "dominant_signature": [
+            "SINGLE",
+            [
+              [
+                [
+                  "SINGLE"
+                ],
+                []
+              ],
+              [
+                [
+                  "SINGLE"
+                ],
+                []
+              ]
+            ]
+          ],
+          "signature_count": 3,
+          "training_unique_edits": 3622,
+          "aligned_training_edits": 3622,
+          "template_training_edits": 3615
+        },
+        "selection": {
+          "threshold_grid": [
+            {
+              "margin": 0.025,
+              "minimum_side_similarity": 0.2,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.025,
+              "minimum_side_similarity": 0.25,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.025,
+              "minimum_side_similarity": 0.35,
+              "total": 738,
+              "reference": 716,
+              "assigned": 681,
+              "assigned_with_reference": 681,
+              "correct_role": 681,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.92276423,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.05,
+              "minimum_side_similarity": 0.2,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.05,
+              "minimum_side_similarity": 0.25,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.05,
+              "minimum_side_similarity": 0.35,
+              "total": 738,
+              "reference": 716,
+              "assigned": 681,
+              "assigned_with_reference": 681,
+              "correct_role": 681,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.92276423,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.1,
+              "minimum_side_similarity": 0.2,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.1,
+              "minimum_side_similarity": 0.25,
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897
+            },
+            {
+              "margin": 0.1,
+              "minimum_side_similarity": 0.35,
+              "total": 738,
+              "reference": 716,
+              "assigned": 681,
+              "assigned_with_reference": 681,
+              "correct_role": 681,
+              "wrong_role": 0,
+              "matched": 0,
+              "center_correct": 0,
+              "template_role_correct": 0,
+              "strict": 0,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.92276423,
+              "reference_coverage_all": 0.9701897
+            }
+          ],
+          "candidate_scores": [
+            {
+              "name": "strict",
+              "smarts": "[B]-[c:1].[Br]-[c:2]>>[c:1]-[c:2]",
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 445,
+              "center_correct": 434,
+              "template_role_correct": 437,
+              "strict": 434,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897,
+              "strict_rate_all": 0.58807588,
+              "strict_wilson_95_all": [
+                0.552199,
+                0.623041
+              ]
+            },
+            {
+              "name": "balanced",
+              "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 731,
+              "center_correct": 711,
+              "template_role_correct": 716,
+              "strict": 711,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897,
+              "strict_rate_all": 0.96341463,
+              "strict_wilson_95_all": [
+                0.947293,
+                0.974737
+              ]
+            },
+            {
+              "name": "no_context",
+              "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 731,
+              "center_correct": 711,
+              "template_role_correct": 716,
+              "strict": 711,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897,
+              "strict_rate_all": 0.96341463,
+              "strict_wilson_95_all": [
+                0.947293,
+                0.974737
+              ]
+            },
+            {
+              "name": "no_lost",
+              "smarts": "[C,c:1]:[C,c:3].[C,c:2]:[C,c,n:4]>>[C,c:3]:[C,c:1]-[C,c:2]:[C,c,n:4]",
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 614,
+              "center_correct": 598,
+              "template_role_correct": 251,
+              "strict": 249,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897,
+              "strict_rate_all": 0.33739837,
+              "strict_wilson_95_all": [
+                0.304205,
+                0.372276
+              ]
+            },
+            {
+              "name": "center_only",
+              "smarts": "[C,c:1].[C,c:2]>>[C,c:1]-[C,c:2]",
+              "total": 738,
+              "reference": 716,
+              "assigned": 711,
+              "assigned_with_reference": 711,
+              "correct_role": 711,
+              "wrong_role": 0,
+              "matched": 738,
+              "center_correct": 711,
+              "template_role_correct": 217,
+              "strict": 216,
+              "role_accuracy_on_assigned_reference": 1.0,
+              "role_coverage_all": 0.96341463,
+              "reference_coverage_all": 0.9701897,
+              "strict_rate_all": 0.29268293,
+              "strict_wilson_95_all": [
+                0.260997,
+                0.326516
+              ]
+            }
+          ]
+        }
+      },
+      "legacy": {
+        "metrics": {
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 910,
+          "center_correct": 880,
+          "template_role_correct": 893,
+          "strict": 880,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664,
+          "strict_rate_all": 0.95444685,
+          "strict_wilson_95_all": [
+            0.938998,
+            0.966124
+          ]
+        },
+        "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+        "chemical_axis_permutation": [
+          0,
+          1
+        ]
+      },
+      "input_order": {
+        "total": 922,
+        "reference": 893,
+        "assigned": 880,
+        "assigned_with_reference": 880,
+        "correct_role": 441,
+        "wrong_role": 439,
+        "matched": 0,
+        "center_correct": 0,
+        "template_role_correct": 0,
+        "strict": 0,
+        "role_accuracy_on_assigned_reference": 0.50113636,
+        "role_coverage_all": 0.95444685,
+        "reference_coverage_all": 0.96854664
+      },
+      "map_order": {
+        "total": 922,
+        "reference": 893,
+        "assigned": 880,
+        "assigned_with_reference": 880,
+        "correct_role": 380,
+        "wrong_role": 500,
+        "matched": 0,
+        "center_correct": 0,
+        "template_role_correct": 0,
+        "strict": 0,
+        "role_accuracy_on_assigned_reference": 0.43181818,
+        "role_coverage_all": 0.95444685,
+        "reference_coverage_all": 0.96854664
+      },
+      "unaligned_parent_balanced": {
+        "total": 922,
+        "reference": 893,
+        "assigned": 880,
+        "assigned_with_reference": 880,
+        "correct_role": 441,
+        "wrong_role": 439,
+        "matched": 910,
+        "center_correct": 880,
+        "template_role_correct": 893,
+        "strict": 441,
+        "role_accuracy_on_assigned_reference": 0.50113636,
+        "role_coverage_all": 0.95444685,
+        "reference_coverage_all": 0.96854664,
+        "strict_rate_all": 0.47830803,
+        "strict_wilson_95_all": [
+          0.446221,
+          0.510575
+        ]
+      },
+      "role_first_balanced": {
+        "total": 922,
+        "reference": 893,
+        "assigned": 880,
+        "assigned_with_reference": 880,
+        "correct_role": 880,
+        "wrong_role": 0,
+        "matched": 910,
+        "center_correct": 880,
+        "template_role_correct": 893,
+        "strict": 880,
+        "role_accuracy_on_assigned_reference": 1.0,
+        "role_coverage_all": 0.95444685,
+        "reference_coverage_all": 0.96854664,
+        "strict_rate_all": 0.95444685,
+        "strict_wilson_95_all": [
+          0.938998,
+          0.966124
+        ]
+      },
+      "robustness": {
+        "total": 922,
+        "swapped_invariant": 922,
+        "map_invariant": 922,
+        "random_smiles_invariant": 922,
+        "source_indices_ok": 880,
+        "swapped_source_indices_ok": 880,
+        "map_source_indices_ok": 880,
+        "random_smiles_source_indices_ok": 880,
+        "accepted": 880,
+        "transformable": 922,
+        "swapped_accepted": 880,
+        "map_accepted": 880,
+        "random_smiles_accepted": 880
+      },
+      "initialization": {
+        "canonical": {
+          "objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "starts": 1,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664
+        },
+        "position": {
+          "objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "starts": 1,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664
+        },
+        "random": {
+          "objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "starts": 20,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664
+        },
+        "max_distance": {
+          "objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "starts": 1,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664
+        },
+        "multi_start": {
+          "objective": 0.841122107118,
+          "prototype_separation": 0.35740203193,
+          "starts": 20,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 880,
+          "assigned_with_reference": 880,
+          "correct_role": 880,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.95444685,
+          "reference_coverage_all": 0.96854664
+        }
+      },
+      "features": {
+        "center": {
+          "status": "training evidence cannot orient the two chemical roles uniquely",
+          "objective": 0.848579653282,
+          "prototype_separation": 0.17577436414,
+          "starts": 3,
+          "prototype_similarity_min": 0.90807323,
+          "prototype_similarity_mean": 0.93871549
+        },
+        "lost": {
+          "objective": 0.754689183137,
+          "prototype_separation": 0.674595187997,
+          "starts": 14,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 840,
+          "assigned_with_reference": 840,
+          "correct_role": 840,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.91106291,
+          "reference_coverage_all": 0.96854664
+        },
+        "edit": {
+          "objective": 0.754467343865,
+          "prototype_separation": 0.674684470459,
+          "starts": 16,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 840,
+          "assigned_with_reference": 840,
+          "correct_role": 840,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.91106291,
+          "reference_coverage_all": 0.96854664
+        },
+        "edit_keep": {
+          "objective": 0.716046584617,
+          "prototype_separation": 0.549657211145,
+          "starts": 20,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 770,
+          "assigned_with_reference": 770,
+          "correct_role": 770,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.835141,
+          "reference_coverage_all": 0.96854664
+        },
+        "rich": {
+          "objective": 0.806230355244,
+          "prototype_separation": 0.331246972915,
+          "starts": 20,
+          "prototype_similarity_min": 1.0,
+          "prototype_similarity_mean": 1.0,
+          "total": 922,
+          "reference": 893,
+          "assigned": 830,
+          "assigned_with_reference": 830,
+          "correct_role": 830,
+          "wrong_role": 0,
+          "matched": 0,
+          "center_correct": 0,
+          "template_role_correct": 0,
+          "strict": 0,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.90021692,
+          "reference_coverage_all": 0.96854664
+        }
+      },
+      "external": {
+        "raw_rows": 15,
+        "invalid_rows": 0,
+        "source_exact_overlaps_excluded": 0,
+        "duplicates_excluded": 0,
+        "unmapped_inputs_not_prepared": 5,
+        "metrics": {
+          "total": 15,
+          "reference": 10,
+          "assigned": 10,
+          "assigned_with_reference": 10,
+          "correct_role": 10,
+          "wrong_role": 0,
+          "matched": 8,
+          "center_correct": 8,
+          "template_role_correct": 8,
+          "strict": 8,
+          "role_accuracy_on_assigned_reference": 1.0,
+          "role_coverage_all": 0.66666667,
+          "reference_coverage_all": 0.66666667,
+          "strict_rate_all": 0.53333333,
+          "strict_wilson_95_all": [
+            0.301166,
+            0.751908
+          ]
+        }
+      }
+    },
+    "neutral_scaffold": {
+      "train": 3688,
+      "test": 922,
+      "inner_fit": 2950,
+      "inner_validation": 738,
+      "outer_test_index_digest": "75cfbb6df8c402acce25e7a0af9a750b265daf567fc2b6b0cc61d9a6a7886f65",
+      "group_key_overlap": 0,
+      "package": {
+        "schema_version": 2,
+        "pipeline_version": "v2",
+        "model": {
+          "algorithm": "pairwise_prototype_alignment",
+          "feature_mode": "base",
+          "initialization": "multi_start",
+          "prototype_probabilities": [
+            {
+              "CENTER=C": 0.05020804438280167,
+              "CENTER=c": 0.9497919556171983,
+              "CONTEXT=C:DOUBLE": 0.040776699029126215,
+              "CONTEXT=C:SINGLE": 0.008044382801664356,
+              "CONTEXT=c:AROMATIC": 0.9495145631067962,
+              "CONTEXT=c:SINGLE": 0.0005547850208044383,
+              "CONTEXT=n:AROMATIC": 0.00027739251040221914,
+              "CONTEXT_NONE": 0.0008321775312066574,
+              "CONTEXT_PRESENT": 0.9991678224687933,
+              "LOST=B:SINGLE": 0.9988904299583912,
+              "LOST=C:SINGLE": 0.0008321775312066574,
+              "LOST_NONE": 0.0011095700416088765,
+              "LOST_PRESENT": 0.9988904299583912
+            },
+            {
+              "CENTER=C": 0.061581137309292655,
+              "CENTER=c": 0.9384188626907074,
+              "CONTEXT=C:DOUBLE": 0.041608876560332866,
+              "CONTEXT=C:SINGLE": 0.0011095700416088765,
+              "CONTEXT=N:DOUBLE": 0.007489597780859917,
+              "CONTEXT=O:DOUBLE": 0.007489597780859916,
+              "CONTEXT=c:AROMATIC": 0.8976421636615811,
+              "CONTEXT=c:SINGLE": 0.0038834951456310682,
+              "CONTEXT=n:AROMATIC": 0.040776699029126215,
+              "CONTEXT_PRESENT": 1.0,
+              "LOST=Br:SINGLE": 0.7256588072122052,
+              "LOST=Cl:SINGLE": 0.13509015256588072,
+              "LOST=I:SINGLE": 0.139251040221914,
+              "LOST_PRESENT": 1.0
+            }
+          ],
+          "training_weight": 3605,
+          "distinct_feature_pairs": 33,
+          "ambiguity_margin_threshold": 0.1,
+          "minimum_side_similarity": 0.25,
+          "training_objective": 0.843809972747,
+          "prototype_separation": 0.3532367856,
+          "selected_start": 1,
+          "starts": [
+            {
+              "seed_objective": 0.571095039958,
+              "objective_trace": [
+                0.822375531059,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.456498910244,
+              "objective_trace": [
+                0.812851713361,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.44625520111,
+              "objective_trace": [
+                0.813458787237,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.697744534707,
+              "objective_trace": [
+                0.834849163122,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.672249190939,
+              "objective_trace": [
+                0.822375531059,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.637282874315,
+              "objective_trace": [
+                0.836091314433,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.580380534091,
+              "objective_trace": [
+                0.818335784363,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.662533848491,
+              "objective_trace": [
+                0.822375531059,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.64482695991,
+              "objective_trace": [
+                0.834755936966,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.6448913546,
+              "objective_trace": [
+                0.836020673166,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.577421680646,
+              "objective_trace": [
+                0.820228178564,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.688045703718,
+              "objective_trace": [
+                0.836113840035,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.688276864144,
+              "objective_trace": [
+                0.836113840035,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.464732624441,
+              "objective_trace": [
+                0.828100855086,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.570637672545,
+              "objective_trace": [
+                0.818615041224,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.688329700812,
+              "objective_trace": [
+                0.836113840035,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.333255179094,
+              "objective_trace": [
+                0.841006081251,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.661582788455,
+              "objective_trace": [
+                0.822375531059,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.637038504722,
+              "objective_trace": [
+                0.835752281432,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.637230037646,
+              "objective_trace": [
+                0.836091314433,
+                0.843809972747
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.843809972747,
+              "similarity_to_selected_up_to_swap": 1.0
+            }
+          ],
+          "family_chemistry_rules_used": false
+        },
+        "semantic_adapter": {
+          "order": [
+            0,
+            1
+          ],
+          "labels": [
+            "boryl",
+            "leaving"
+          ],
+          "training_votes": [
+            3601,
+            0
+          ],
+          "basis": "training_reference"
+        },
+        "formed_bond": "SINGLE",
+        "parent_smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+        "candidate": "balanced",
+        "dominant_signature": [
+          "SINGLE",
+          [
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ],
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ]
+          ]
+        ],
+        "signature_count": 3,
+        "training_unique_edits": 3605,
+        "aligned_training_edits": 3605,
+        "template_training_edits": 3598
+      },
+      "metrics": {
+        "total": 922,
+        "reference": 903,
+        "assigned": 897,
+        "assigned_with_reference": 897,
+        "correct_role": 897,
+        "wrong_role": 0,
+        "matched": 913,
+        "center_correct": 897,
+        "template_role_correct": 903,
+        "strict": 897,
+        "role_accuracy_on_assigned_reference": 1.0,
+        "role_coverage_all": 0.97288503,
+        "reference_coverage_all": 0.97939262,
+        "strict_rate_all": 0.97288503,
+        "strict_wilson_95_all": [
+          0.960278,
+          0.981567
+        ]
+      },
+      "selection": {
+        "threshold_grid": [
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 692,
+            "assigned_with_reference": 692,
+            "correct_role": 692,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.93766938,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 692,
+            "assigned_with_reference": 692,
+            "correct_role": 692,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.93766938,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 716,
+            "assigned": 692,
+            "assigned_with_reference": 692,
+            "correct_role": 692,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.93766938,
+            "reference_coverage_all": 0.9701897
+          }
+        ],
+        "candidate_scores": [
+          {
+            "name": "strict",
+            "smarts": "[B]-[c:1].[Br]-[c:2]>>[c:1]-[c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 517,
+            "center_correct": 505,
+            "template_role_correct": 506,
+            "strict": 505,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.68428184,
+            "strict_wilson_95_all": [
+              0.649866,
+              0.716789
+            ]
+          },
+          {
+            "name": "balanced",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 734,
+            "center_correct": 711,
+            "template_role_correct": 716,
+            "strict": 711,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.96341463,
+            "strict_wilson_95_all": [
+              0.947293,
+              0.974737
+            ]
+          },
+          {
+            "name": "no_context",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 734,
+            "center_correct": 711,
+            "template_role_correct": 716,
+            "strict": 711,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.96341463,
+            "strict_wilson_95_all": [
+              0.947293,
+              0.974737
+            ]
+          },
+          {
+            "name": "no_lost",
+            "smarts": "[C,c:1]:[C,c:3].[C,c:2]:[C,c,n:4]>>[C,c:3]:[C,c:1]-[C,c:2]:[C,c,n:4]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 660,
+            "center_correct": 645,
+            "template_role_correct": 335,
+            "strict": 334,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.45257453,
+            "strict_wilson_95_all": [
+              0.417001,
+              0.48864
+            ]
+          },
+          {
+            "name": "center_only",
+            "smarts": "[C,c:1].[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 716,
+            "assigned": 711,
+            "assigned_with_reference": 711,
+            "correct_role": 711,
+            "wrong_role": 0,
+            "matched": 738,
+            "center_correct": 711,
+            "template_role_correct": 301,
+            "strict": 300,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.96341463,
+            "reference_coverage_all": 0.9701897,
+            "strict_rate_all": 0.40650407,
+            "strict_wilson_95_all": [
+              0.371639,
+              0.442338
+            ]
+          }
+        ]
+      }
+    },
+    "random": {
+      "train": 3688,
+      "test": 922,
+      "inner_fit": 2950,
+      "inner_validation": 738,
+      "outer_test_index_digest": "fd6930930844267ffea678221cf1aac46920f041416ac1579055ba4fdc9cd00f",
+      "group_key_overlap": null,
+      "package": {
+        "schema_version": 2,
+        "pipeline_version": "v2",
+        "model": {
+          "algorithm": "pairwise_prototype_alignment",
+          "feature_mode": "base",
+          "initialization": "multi_start",
+          "prototype_probabilities": [
+            {
+              "CENTER=C": 0.053129346314325435,
+              "CENTER=c": 0.9468706536856745,
+              "CONTEXT=C:DOUBLE": 0.040055632823365786,
+              "CONTEXT=C:SINGLE": 0.011126564673157164,
+              "CONTEXT=c:AROMATIC": 0.9465924895688456,
+              "CONTEXT=c:SINGLE": 0.0013908205841446455,
+              "CONTEXT=n:AROMATIC": 0.0002781641168289291,
+              "CONTEXT_NONE": 0.0005563282336578582,
+              "CONTEXT_PRESENT": 0.9994436717663421,
+              "LOST=B:SINGLE": 0.9991655076495132,
+              "LOST=C:SINGLE": 0.0005563282336578582,
+              "LOST_NONE": 0.0008344923504867872,
+              "LOST_PRESENT": 0.9991655076495132
+            },
+            {
+              "CENTER=C": 0.05980528511821974,
+              "CENTER=c": 0.9401947148817802,
+              "CONTEXT=C:DOUBLE": 0.04200278164116829,
+              "CONTEXT=C:SINGLE": 0.0019471488178025036,
+              "CONTEXT=N:DOUBLE": 0.005563282336578582,
+              "CONTEXT=O:DOUBLE": 0.0058414464534075105,
+              "CONTEXT=c:AROMATIC": 0.8965229485396383,
+              "CONTEXT=c:SINGLE": 0.004450625869262865,
+              "CONTEXT=n:AROMATIC": 0.043671766342141864,
+              "CONTEXT_PRESENT": 0.9999999999999999,
+              "LOST=Br:SINGLE": 0.7273991655076495,
+              "LOST=Cl:SINGLE": 0.13546592489568846,
+              "LOST=I:SINGLE": 0.13713490959666202,
+              "LOST_PRESENT": 0.9999999999999999
+            }
+          ],
+          "training_weight": 3595,
+          "distinct_feature_pairs": 38,
+          "ambiguity_margin_threshold": 0.1,
+          "minimum_side_similarity": 0.25,
+          "training_objective": 0.842661393837,
+          "prototype_separation": 0.351886662693,
+          "selected_start": 1,
+          "starts": [
+            {
+              "seed_objective": 0.571706735545,
+              "objective_trace": [
+                0.819968652601,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.457085734155,
+              "objective_trace": [
+                0.810986133805,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.446800284787,
+              "objective_trace": [
+                0.811318044516,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.697963441288,
+              "objective_trace": [
+                0.832739697267,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.673007318365,
+              "objective_trace": [
+                0.819968652601,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.663880886151,
+              "objective_trace": [
+                0.819968652601,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.58091899022,
+              "objective_trace": [
+                0.816261725444,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.637077786608,
+              "objective_trace": [
+                0.833680143948,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.645035267236,
+              "objective_trace": [
+                0.832675505615,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.688050533148,
+              "objective_trace": [
+                0.833602344049,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.645210775548,
+              "objective_trace": [
+                0.83353817133,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.578158873656,
+              "objective_trace": [
+                0.819871164876,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.46641968563,
+              "objective_trace": [
+                0.826453372053,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.68875918935,
+              "objective_trace": [
+                0.833602344049,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.68795118882,
+              "objective_trace": [
+                0.833602344049,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.571778760183,
+              "objective_trace": [
+                0.816504363997,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.662523180343,
+              "objective_trace": [
+                0.819968652601,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.636776442148,
+              "objective_trace": [
+                0.833510986364,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.33358500563,
+              "objective_trace": [
+                0.840273030373,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            },
+            {
+              "seed_objective": 0.569018643619,
+              "objective_trace": [
+                0.82011415435,
+                0.842661393837
+              ],
+              "stop_reason": "repeated_assignments",
+              "best_objective": 0.842661393837,
+              "similarity_to_selected_up_to_swap": 1.0
+            }
+          ],
+          "family_chemistry_rules_used": false
+        },
+        "semantic_adapter": {
+          "order": [
+            0,
+            1
+          ],
+          "labels": [
+            "boryl",
+            "leaving"
+          ],
+          "training_votes": [
+            3592,
+            0
+          ],
+          "basis": "training_reference"
+        },
+        "formed_bond": "SINGLE",
+        "parent_smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+        "candidate": "balanced",
+        "dominant_signature": [
+          "SINGLE",
+          [
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ],
+            [
+              [
+                "SINGLE"
+              ],
+              []
+            ]
+          ]
+        ],
+        "signature_count": 3,
+        "training_unique_edits": 3595,
+        "aligned_training_edits": 3595,
+        "template_training_edits": 3590
+      },
+      "metrics": {
+        "total": 922,
+        "reference": 908,
+        "assigned": 906,
+        "assigned_with_reference": 905,
+        "correct_role": 905,
+        "wrong_role": 0,
+        "matched": 915,
+        "center_correct": 905,
+        "template_role_correct": 908,
+        "strict": 905,
+        "role_accuracy_on_assigned_reference": 1.0,
+        "role_coverage_all": 0.98264642,
+        "reference_coverage_all": 0.98481562,
+        "strict_rate_all": 0.98156182,
+        "strict_wilson_95_all": [
+          0.970671,
+          0.988457
+        ]
+      },
+      "selection": {
+        "threshold_grid": [
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.025,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 722,
+            "assigned": 700,
+            "assigned_with_reference": 699,
+            "correct_role": 699,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.94850949,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.05,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 722,
+            "assigned": 700,
+            "assigned_with_reference": 699,
+            "correct_role": 699,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.94850949,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.2,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.25,
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978
+          },
+          {
+            "margin": 0.1,
+            "minimum_side_similarity": 0.35,
+            "total": 738,
+            "reference": 722,
+            "assigned": 700,
+            "assigned_with_reference": 699,
+            "correct_role": 699,
+            "wrong_role": 0,
+            "matched": 0,
+            "center_correct": 0,
+            "template_role_correct": 0,
+            "strict": 0,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.94850949,
+            "reference_coverage_all": 0.97831978
+          }
+        ],
+        "candidate_scores": [
+          {
+            "name": "strict",
+            "smarts": "[B]-[c:1].[Br]-[c:2]>>[c:1]-[c:2]",
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 474,
+            "center_correct": 469,
+            "template_role_correct": 470,
+            "strict": 469,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978,
+            "strict_rate_all": 0.63550136,
+            "strict_wilson_95_all": [
+              0.600158,
+              0.669441
+            ]
+          },
+          {
+            "name": "balanced",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 729,
+            "center_correct": 717,
+            "template_role_correct": 722,
+            "strict": 717,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978,
+            "strict_rate_all": 0.97154472,
+            "strict_wilson_95_all": [
+              0.956891,
+              0.981314
+            ]
+          },
+          {
+            "name": "no_context",
+            "smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 729,
+            "center_correct": 717,
+            "template_role_correct": 722,
+            "strict": 717,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978,
+            "strict_rate_all": 0.97154472,
+            "strict_wilson_95_all": [
+              0.956891,
+              0.981314
+            ]
+          },
+          {
+            "name": "no_lost",
+            "smarts": "[C,c:1]:[C,c:3].[C,c:2]:[C,c,n:4]>>[C,c:3]:[C,c:1]-[C,c:2]:[C,c,n:4]",
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 653,
+            "center_correct": 644,
+            "template_role_correct": 320,
+            "strict": 319,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978,
+            "strict_rate_all": 0.43224932,
+            "strict_wilson_95_all": [
+              0.39695,
+              0.468251
+            ]
+          },
+          {
+            "name": "center_only",
+            "smarts": "[C,c:1].[C,c:2]>>[C,c:1]-[C,c:2]",
+            "total": 738,
+            "reference": 722,
+            "assigned": 718,
+            "assigned_with_reference": 717,
+            "correct_role": 717,
+            "wrong_role": 0,
+            "matched": 738,
+            "center_correct": 718,
+            "template_role_correct": 305,
+            "strict": 304,
+            "role_accuracy_on_assigned_reference": 1.0,
+            "role_coverage_all": 0.97289973,
+            "reference_coverage_all": 0.97831978,
+            "strict_rate_all": 0.41192412,
+            "strict_wilson_95_all": [
+              0.376959,
+              0.447801
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

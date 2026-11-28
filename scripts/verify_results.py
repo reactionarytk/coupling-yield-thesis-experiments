@@ -2,6 +2,7 @@ from pathlib import Path
 import ast
 import csv
 import hashlib
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -46,11 +47,36 @@ def verify_key_results():
     assert len({tuple(row[:3]) for row in repeats[1:]}) == 60
 
 
+def verify_role_first():
+    result_dir = ROOT / 'chapter-02/results/role-first'
+    with (result_dir / 'summary.csv').open(encoding='utf-8-sig', newline='') as file:
+        summary = {(row['family'], row['split']): row for row in csv.DictReader(file)}
+    assert len(summary) == 6
+    for family, counts in {'Heck': (292, 308, 313), 'Suzuki': (880, 897, 905)}.items():
+        report = json.loads((result_dir / f'{family.lower()}_role_first.json').read_text(encoding='utf-8'))
+        for split, expected in zip(('historic_scaffold', 'neutral_scaffold', 'random'), counts):
+            entry = report['protocols'][split]
+            assert entry['metrics']['strict'] == int(summary[family, split]['strict']) == expected
+        historical = report['protocols']['historic_scaffold']
+        robustness = historical['robustness']
+        for transform in ('swapped', 'map', 'random_smiles'):
+            assert robustness[f'{transform}_invariant'] == historical['test']
+            assert robustness[f'{transform}_source_indices_ok'] == robustness[f'{transform}_accepted']
+    interface = json.loads((result_dir / 'chapter3_perera_interface.json').read_text(encoding='utf-8'))
+    assert interface['agreed_with_saved_local_indices'] == interface['pairs'] == 15
+    with (result_dir / 'chapter5_role_alignment_replay.csv').open(encoding='utf-8-sig', newline='') as file:
+        replay = list(csv.DictReader(file))
+    assert len(replay) == len({row['setting'] for row in replay}) == 60
+    for key in ('max_client_query_difference', 'max_epsilon2_prediction_difference'):
+        assert all(float(row[key]) == 0 for row in replay)
+
+
 def main():
     entries = verify_manifest()
     tables = sum(kind == '论文表' for _, kind, _, _ in entries)
     assert tables == 43, tables
     verify_key_results()
+    verify_role_first()
     scripts = list(ROOT.glob('chapter-*/code/**/*.py'))
     for script in scripts:
         ast.parse(script.read_text(encoding='utf-8-sig'), filename=str(script))
