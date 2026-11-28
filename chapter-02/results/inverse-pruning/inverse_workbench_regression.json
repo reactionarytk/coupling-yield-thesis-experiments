@@ -1,0 +1,21 @@
+{
+  "batch_counts": {
+    "review": 27,
+    "admitted": 79,
+    "double": 2
+  },
+  "role_tasks": 158,
+  "fixed_repair_controls": 19,
+  "alternate_target_cases": [
+    {
+      "id": "br_i_alt_target__target_conflict",
+      "structural": "single",
+      "simulated_trusted_source": "target_source_conflict"
+    },
+    {
+      "id": "br_cl_alt_target__target_conflict",
+      "structural": "single",
+      "simulated_trusted_source": "target_source_conflict"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿output,feature_set,mean_substrate_pair_macro_mae_delta_vs_geometry,cluster_bootstrap_95_low,cluster_bootstrap_95_high,substrate_pairs_improved,folds_with_lower_pair_macro_mae,mean_fold_pair_macro_mae_delta,uncertainty_unit
+role,geometry12_plus_xTB_common12,-0.007337825940894871,-0.03430114145360687,0.01776274422716094,8,6,-0.00733782594089487,15 substrate-pair clusters; descriptive interval
+role,geometry12_plus_DFT_common12,0.011945237667686659,-0.00618946078007691,0.03246870687859513,7,4,0.011945237667686659,15 substrate-pair clusters; descriptive interval
+two_branch_recomposed,geometry12_plus_xTB_common12,-0.005700499887253045,-0.019111110791728357,0.0071407745903773615,9,7,-0.005700499887253045,15 substrate-pair clusters; descriptive interval
+two_branch_recomposed,geometry12_plus_DFT_common12,0.001992510339995175,-0.010438940306177641,0.015843709085001507,8,5,0.001992510339995174,15 substrate-pair clusters; descriptive interval
+three_branch_recomposed,geometry12_plus_xTB_common12,-0.0030009854519984012,-0.011313331047348694,0.004438326358566396,9,7,-0.0030009854519984012,15 substrate-pair clusters; descriptive interval
+three_branch_recomposed,geometry12_plus_DFT_common12,0.001128569828545937,-0.004912282654720778,0.008001066581160718,9,4,0.001128569828545937,15 substrate-pair clusters; descriptive interval
+three_branch_replacement,geometry12_plus_xTB_common12,-0.0030068478254803455,-0.011320563097159389,0.004462088111158884,9,7,-0.003006847825480346,15 substrate-pair clusters; descriptive interval
+three_branch_replacement,geometry12_plus_DFT_common12,0.0011280681908853293,-0.004935146002060599,0.007828270643856968,9,4,0.0011280681908853298,15 substrate-pair clusters; descriptive interval

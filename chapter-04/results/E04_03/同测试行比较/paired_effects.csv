@@ -1,0 +1,3 @@
+model,mae_delta_vs_author_output,n_shared_component_pairs,descriptive_95_low,descriptive_95_high,note
+role_graph,0.07635155842804223,15,0.027458332602710998,0.16645060067034245,not independent molecules; source public output uses an MC dropout pass different from the authors test-inference summary
+blend,-0.050184080078509975,15,-0.10529837091735658,0.05387337349131595,not independent molecules; source public output uses an MC dropout pass different from the authors test-inference summary

@@ -1,0 +1,33 @@
+{
+  "models": [
+    "RF",
+    "graph",
+    "graph_RF"
+  ],
+  "public_fraction": 0.2,
+  "public_train_fraction": 0.8,
+  "graph_candidates": [
+    "original",
+    "compact"
+  ],
+  "graph_selection": "public validation only",
+  "alpha_grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "frozen_before_private_query": true,
+  "adjacency": "add/remove one whole record at a fixed client; public model, catalogue, R and N_ref fixed",
+  "epsilons": [
+    2,
+    4
+  ],
+  "delta": 1e-05,
+  "noise_repetitions": 10,
+  "local_noise_sd": "sigma*sqrt(2)",
+  "N_ref": "public_reference_plan.json fixed reference capacities, never observed private counts",
+  "allocation": "4 clients, solvent preference .7 and .1 to each remaining client",
+  "caveats": "Public benchmark repeated development; alternative models/repeats are separate experimental mechanisms; compose if jointly released"
+}

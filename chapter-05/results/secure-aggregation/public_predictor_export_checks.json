@@ -1,0 +1,662 @@
+[
+  {
+    "setting": "boryl00_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl00_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl01_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl01_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl02_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl02_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl03_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl03_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl04_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl04_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl05_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "boryl05_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving00_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving00_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving01_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving01_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving02_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving02_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving03_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving03_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving04_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "leaving04_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair00_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair00_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair01_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair01_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair02_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair02_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair03_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair03_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair04_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair04_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair05_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair05_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair06_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair06_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair07_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair07_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair08_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair08_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair09_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair09_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair10_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair10_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair11_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair11_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair12_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair12_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair13_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair13_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair14_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "pair14_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random6_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random6_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random7_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random7_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random8_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random8_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random9_matched",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  },
+  {
+    "setting": "random9_strong_shift",
+    "reload_max_prediction_difference": 0.0,
+    "catalog_rows": 5760,
+    "fields": [
+      "categories",
+      "names",
+      "predictions"
+    ],
+    "private_labels_or_membership_in_catalog": false
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "framework": "Flower 1.23.0",
+  "dimension": 122,
+  "clients": 4,
+  "threshold": 3,
+  "clipping_range": 4096.0,
+  "quantization_range": 16777216,
+  "fitres_num_examples": 1,
+  "aggregate": "Flower returns equal-weight mean; multiplied by active client count to recover sum",
+  "scope": "single-process in-memory messages with real Flower cryptography; no multi-machine/TLS or adversarial security validation",
+  "source": "actual noisy client vectors from random6 strong shift epsilon2 repeat0",
+  "results": [
+    {
+      "dropped_clients": [],
+      "success": true,
+      "stages": [
+        {
+          "stage": "setup",
+          "replies": 4
+        },
+        {
+          "stage": "share_keys",
+          "replies": 4
+        },
+        {
+          "stage": "collect_masked_vectors",
+          "replies": 4
+        },
+        {
+          "stage": "unmask",
+          "replies": 4
+        }
+      ],
+      "clear_parameter_arrays_uploaded": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": 0.15957403182983398,
+      "active_clients": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "active_noise_sd": 6.080151570651906,
+      "max_error_vs_same_quantized_mean": 0.0,
+      "max_sum_quantization_error": 0.000992040260899829,
+      "prediction_errors_pp": {
+        "public": 0.0,
+        "flat": 0.000309172698814697,
+        "adaptive": 0.0003802305647671034,
+        "role_backoff": 0.00032659342992791274,
+        "no_role": 0.0002948755655540758,
+        "no_guard": 0.00035066598387256676,
+        "no_role_no_guard": 0.0003281547928390971,
+        "public_selected": 0.0003802305647671034
+      },
+      "public_server_input_has_private_categories": false,
+      "secure_role_backoff_mae": 11.114595221839345,
+      "plain_role_backoff_mae": 11.11459997462445
+    },
+    {
+      "dropped_clients": [
+        4
+      ],
+      "success": true,
+      "stages": [
+        {
+          "stage": "setup",
+          "replies": 4
+        },
+        {
+          "stage": "share_keys",
+          "replies": 4
+        },
+        {
+          "stage": "collect_masked_vectors",
+          "replies": 3
+        },
+        {
+          "stage": "unmask",
+          "replies": 3
+        }
+      ],
+      "clear_parameter_arrays_uploaded": [
+        0,
+        0,
+        0
+      ],
+      "seconds": 0.09293985366821289,
+      "active_clients": [
+        1,
+        2,
+        3
+      ],
+      "active_noise_sd": 5.265565719044405,
+      "max_error_vs_same_quantized_mean": 3.552713678800501e-15,
+      "max_sum_quantization_error": 0.0009771555747519756,
+      "prediction_errors_pp": {
+        "public": 0.0,
+        "flat": 0.00042952032706933263,
+        "adaptive": 0.00025762724848998886,
+        "role_backoff": 0.00029375986714264,
+        "no_role": 0.00026518392284291536,
+        "no_guard": 0.0003158029948990837,
+        "no_role_no_guard": 0.000323423225712105,
+        "public_selected": 0.00029375986714264
+      },
+      "public_server_input_has_private_categories": false,
+      "secure_role_backoff_mae": 11.140620607396603,
+      "plain_role_backoff_mae": 11.140617714244229
+    },
+    {
+      "dropped_clients": [
+        3,
+        4
+      ],
+      "success": false,
+      "stages": [
+        {
+          "stage": "setup",
+          "replies": 4
+        },
+        {
+          "stage": "share_keys",
+          "replies": 4
+        },
+        {
+          "stage": "collect_masked_vectors",
+          "replies": 2
+        }
+      ],
+      "clear_parameter_arrays_uploaded": [
+        0,
+        0
+      ],
+      "seconds": 0.04975247383117676
+    }
+  ]
+}

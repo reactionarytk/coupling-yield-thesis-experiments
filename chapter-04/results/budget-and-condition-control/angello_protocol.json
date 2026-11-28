@@ -1,0 +1,19 @@
+{
+  "source_sha256": "d107a444d8ba0340bcb4e873c40dd5cfd3aa6f8538212d713cee0d9158c7c7b1",
+  "n_raw": 534,
+  "eligible_pairs": 11,
+  "shared_conditions": 14,
+  "condition_fields": [
+    "solvent",
+    "base",
+    "ligand",
+    "palladium source",
+    "temperature"
+  ],
+  "excluded_low_support": 20,
+  "probes": 8,
+  "probe_bank": 9,
+  "evaluation_candidates": 5,
+  "main_metric": "gap1",
+  "comparison": "Angello cross-dataset evaluation of historical response selection only"
+}

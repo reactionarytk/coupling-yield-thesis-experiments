@@ -1,0 +1,15 @@
+{
+  "family": "Heck",
+  "sample_count": 30,
+  "template_matched_count": 30,
+  "automatic_center_correct_count": 30,
+  "both_conformers_ready_count": 30,
+  "both_xtb_groups_succeeded_count": 30,
+  "both_role_charges_extracted_count": 30,
+  "interface_success_proxy_count": 30,
+  "interface_success_proxy_rate": 1.0,
+  "mode": "GFN2-xTB geometry optimization via platform service",
+  "feature_gate": "mapping and parent match and generic roles complete and quantum features available",
+  "family_chemistry_gate_used": false,
+  "claim_boundary": "Software/data-interface execution; not evidence of yield-prediction gain."
+}

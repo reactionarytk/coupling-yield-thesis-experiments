@@ -1,0 +1,41 @@
+{
+  "reference": {
+    "total": 887,
+    "statuses": {
+      "verified_single": 876,
+      "human_review": 11
+    },
+    "agreements": 876,
+    "disagreements": 0
+  },
+  "controlled": {
+    "charge_repair": {
+      "n": 36,
+      "accepted": 36,
+      "correct_atom_matches": 36,
+      "relaxed_accepted": 36,
+      "atom_reorder_acceptances": 36
+    },
+    "stereo_repair": {
+      "n": 6,
+      "accepted": 6,
+      "correct_atom_matches": 6,
+      "relaxed_accepted": 6,
+      "atom_reorder_acceptances": 6
+    },
+    "wrong_position": {
+      "n": 36,
+      "accepted": 0,
+      "correct_atom_matches": 0,
+      "relaxed_accepted": 0,
+      "atom_reorder_acceptances": 0
+    },
+    "wrong_stereo": {
+      "n": 6,
+      "accepted": 0,
+      "correct_atom_matches": 0,
+      "relaxed_accepted": 6,
+      "atom_reorder_acceptances": 0
+    }
+  }
+}

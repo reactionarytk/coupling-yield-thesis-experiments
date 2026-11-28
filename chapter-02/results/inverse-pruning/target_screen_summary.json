@@ -1,0 +1,222 @@
+{
+  "cohorts": {
+    "scaffold_test": {
+      "fixed": {
+        "admitted": 876,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 922,
+        "forward_replays": 1069,
+        "inverse_checks": 876,
+        "seconds": [
+          2.6717022999999998,
+          2.9816097,
+          2.768152999999998,
+          2.8522224999999963,
+          2.919103700000001
+        ],
+        "median_seconds": 2.8522224999999963,
+        "previously_lost_admitted": 4
+      },
+      "composition": {
+        "admitted": 876,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 922,
+        "forward_replays": 939,
+        "inverse_checks": 876,
+        "seconds": [
+          2.9039406999999997,
+          3.003801199999998,
+          3.039531099999998,
+          2.907376599999999,
+          2.9418419
+        ],
+        "median_seconds": 2.9418419,
+        "previously_lost_admitted": 4
+      },
+      "target_cut": {
+        "admitted": 876,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 922,
+        "forward_replays": 922,
+        "inverse_checks": 876,
+        "seconds": [
+          3.035154500000001,
+          2.714303900000001,
+          3.1187781999999977,
+          2.8802723000000015,
+          2.8014182000000005
+        ],
+        "median_seconds": 2.8802723000000015,
+        "previously_lost_admitted": 4
+      },
+      "inverse_first": {
+        "admitted": 876,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 922,
+        "forward_replays": 905,
+        "inverse_checks": 922,
+        "seconds": [
+          2.8502317,
+          3.2585486999999986,
+          3.2547675,
+          3.1205414999999945,
+          2.8772302999999937
+        ],
+        "median_seconds": 3.1205414999999945,
+        "previously_lost_admitted": 4
+      },
+      "target_cut_role_tasks_checked": 1752
+    },
+    "perera": {
+      "fixed": {
+        "admitted": 14,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 14,
+        "forward_replays": 14,
+        "inverse_checks": 14,
+        "seconds": [
+          0.05083410000000299
+        ],
+        "median_seconds": 0.05083410000000299,
+        "previously_lost_admitted": 0
+      },
+      "composition": {
+        "admitted": 14,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 14,
+        "forward_replays": 14,
+        "inverse_checks": 14,
+        "seconds": [
+          0.047677799999988224
+        ],
+        "median_seconds": 0.047677799999988224,
+        "previously_lost_admitted": 0
+      },
+      "target_cut": {
+        "admitted": 14,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 14,
+        "forward_replays": 14,
+        "inverse_checks": 14,
+        "seconds": [
+          0.021947800000006623
+        ],
+        "median_seconds": 0.021947800000006623,
+        "previously_lost_admitted": 0
+      },
+      "inverse_first": {
+        "admitted": 14,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 14,
+        "forward_replays": 14,
+        "inverse_checks": 14,
+        "seconds": [
+          0.023043299999997657
+        ],
+        "median_seconds": 0.023043299999997657,
+        "previously_lost_admitted": 0
+      }
+    },
+    "angello": {
+      "fixed": {
+        "admitted": 31,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 31,
+        "forward_replays": 31,
+        "inverse_checks": 31,
+        "seconds": [
+          0.04805519999999319
+        ],
+        "median_seconds": 0.04805519999999319,
+        "previously_lost_admitted": 0
+      },
+      "composition": {
+        "admitted": 31,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 31,
+        "forward_replays": 31,
+        "inverse_checks": 31,
+        "seconds": [
+          0.05294659999999851
+        ],
+        "median_seconds": 0.05294659999999851,
+        "previously_lost_admitted": 0
+      },
+      "target_cut": {
+        "admitted": 31,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 31,
+        "forward_replays": 31,
+        "inverse_checks": 31,
+        "seconds": [
+          0.04740280000000041
+        ],
+        "median_seconds": 0.04740280000000041,
+        "previously_lost_admitted": 0
+      },
+      "inverse_first": {
+        "admitted": 31,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 31,
+        "forward_replays": 31,
+        "inverse_checks": 31,
+        "seconds": [
+          0.04669609999999125
+        ],
+        "median_seconds": 0.04669609999999125,
+        "previously_lost_admitted": 0
+      }
+    },
+    "aircp": {
+      "fixed": {
+        "admitted": 7,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 7,
+        "forward_replays": 9,
+        "inverse_checks": 7,
+        "seconds": [
+          0.01591859999999201
+        ],
+        "median_seconds": 0.01591859999999201,
+        "previously_lost_admitted": 0
+      },
+      "composition": {
+        "admitted": 7,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 7,
+        "forward_replays": 7,
+        "inverse_checks": 7,
+        "seconds": [
+          0.01532890000000009
+        ],
+        "median_seconds": 0.01532890000000009,
+        "previously_lost_admitted": 0
+      },
+      "target_cut": {
+        "admitted": 7,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 7,
+        "forward_replays": 7,
+        "inverse_checks": 7,
+        "seconds": [
+          0.015255099999990307
+        ],
+        "median_seconds": 0.015255099999990307,
+        "previously_lost_admitted": 0
+      },
+      "inverse_first": {
+        "admitted": 7,
+        "decision_or_role_differences": 0,
+        "preserved_exact_candidate_sets": 7,
+        "forward_replays": 7,
+        "inverse_checks": 7,
+        "seconds": [
+          0.02855329999999867
+        ],
+        "median_seconds": 0.02855329999999867,
+        "previously_lost_admitted": 0
+      }
+    }
+  },
+  "note": "Retrospective after holdout failure inspection; no trained exclusion. Times include candidate generation, forward replay and inverse check, excluding common parsing and role export. Five rotated repetitions on history."
+}

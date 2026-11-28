@@ -1,0 +1,56 @@
+{
+  "Suzuki": {
+    "train": 3688,
+    "test": 922,
+    "reference": 901,
+    "aligned": 880,
+    "correct": 880,
+    "aligned_with_reference": 880,
+    "permutation_invariant": 922,
+    "invariant_and_aligned": 880,
+    "parent_agrees": 880,
+    "independently_correct_parent": 880,
+    "training_reference_agreement": {
+      "true": 3619
+    },
+    "parent_smarts": "[B]-[C,c:1].[Cl,Br,I]-[C,c:2]>>[C,c:1]-[C,c:2]",
+    "training_unique_edits": 3622,
+    "template_training_edits": 3622
+  },
+  "Heck": {
+    "train": 1327,
+    "test": 332,
+    "reference": 309,
+    "aligned": 316,
+    "correct": 292,
+    "aligned_with_reference": 298,
+    "permutation_invariant": 332,
+    "invariant_and_aligned": 316,
+    "parent_agrees": 291,
+    "independently_correct_parent": 291,
+    "training_reference_agreement": {
+      "true": 1292
+    },
+    "parent_smarts": "[C:1]=[C:3].[Cl,Br,I]-[C,c:2]>>[C:3]=[C:1]-[C,c:2]",
+    "training_unique_edits": 1290,
+    "template_training_edits": 1287
+  },
+  "BH": {
+    "train": 4,
+    "test": 4,
+    "reference": 4,
+    "aligned": 4,
+    "correct": 4,
+    "aligned_with_reference": 4,
+    "permutation_invariant": 4,
+    "invariant_and_aligned": 4,
+    "parent_agrees": 4,
+    "independently_correct_parent": 4,
+    "training_reference_agreement": {
+      "true": 4
+    },
+    "parent_smarts": "[N:1]-[C:3].[Cl,Br]-[c:2]>>[C:3]-[N:1]-[c:2]",
+    "training_unique_edits": 4,
+    "template_training_edits": 4
+  }
+}

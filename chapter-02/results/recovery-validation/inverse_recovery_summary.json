@@ -1,0 +1,35 @@
+{
+  "real": {
+    "old_test_35": {
+      "admit_single": 29,
+      "review_or_separate_multi_event": 6
+    },
+    "upstream_73": {
+      "review_or_separate_multi_event": 19,
+      "admit_single": 50,
+      "review_disagreement": 2,
+      "review_parse_failure": 2
+    }
+  },
+  "accepted_by_method": {
+    "valence": 47,
+    "valence+stereo": 3,
+    "prior_replay": 29
+  },
+  "inverse_only_on_prior_pending": 0,
+  "admitted_role_requests": 158,
+  "controls": {
+    "charge_repair": {
+      "admit_single": 36
+    },
+    "stereo_repair": {
+      "admit_single": 6
+    },
+    "wrong_position": {
+      "review_or_separate_multi_event": 36
+    },
+    "wrong_stereo": {
+      "review_or_separate_multi_event": 6
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "Suzuki development comparison on existing Perera, Angello and AI_RCP cohorts; no independent confirmation claim",
+  "primary": "33 existing single-role held-out folds; equal-weight MAE over held-out components within each dataset/role; AI_RCP retains its analytical-area endpoint",
+  "predictor": "Ridge alpha 10 in all selection arms; fixed XGBoost sensitivity on location contrasts",
+  "location": "Compare true center versus a deterministic non-symmetry-equivalent carbon on the same molecule, prefer similar environment, keep actual handle identity, and recenter shells and local structure; analyze the matched cohort for the shifted roles",
+  "signal": "Fixed single groups (2 roles x 3 regions x 2 charge methods), all groups, joint within-element derangements at three seeds; inner per-held-out-component best-arm hindsight diagnostic only",
+  "selection": "Three inner GroupKFold partitions on the outer held-out role. Compare cheap input, all groups, existing predefined electronic blocks, residual-ranked scalar subsets and equally sized paired regional groups. Choose by macro MAE with one-SE preference for smaller or cheaper input. Refit rankings on outer training only",
+  "stage_1_gate": "At least one same fixed charge group in at least two datasets on the same held-out role gains at least 0.2 endpoint points over cheap and over the averaged matched within-element permutation, with both exploratory group-bootstrap upper bounds below zero and at least three informative components in each comparison. For shifted center effects report matched coverage and complete-pair sensitivity separately",
+  "stage_2_gate": "Grouping improves over cheap and scalar selection by at least 0.2 endpoint points with exploratory paired group-bootstrap upper bounds below zero in at least two datasets on the same role, or meets a predeclared noninferiority tolerance of 0.2 against all-group and scalar and cheap in those datasets while retaining useful groups and halving the all-group dimension. Simplicity route still needs stage 1 signal",
+  "stage_3_gate": "Only prototype dynamic acquisition after both preceding gates and evidence of heterogeneous learnable benefit. Otherwise provide offline unique-component job audit (counts, no claim of measured time saved). DFT cache path uses xTB geometry and incurs its prerequisite on a cold cache",
+  "uncertainty": "Exploratory bootstrap over held-out components; training sets overlap and the opposite role can recur, so intervals are descriptive, not confirmatory",
+  "selection_note": "This is subset selection at outer training level, not a per-reaction gate. Candidate budget is 2/4/6 columns, with 2 columns per role x region x method group",
+  "seeds": [61113, 61117, 61119]
+}

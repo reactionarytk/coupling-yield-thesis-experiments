@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.pem
+*.key
+data-raw/
+checkpoints/
+*.pt
+*.npz
+*.joblib
+*.docx
+*.pdf
+.DS_Store

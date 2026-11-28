@@ -1,0 +1,5 @@
+﻿output,feature_set,mean_substrate_pair_macro_mae_delta_vs_geometry,cluster_bootstrap_95_low,cluster_bootstrap_95_high,substrate_pairs_improved,folds_with_lower_mae,mean_fold_pair_macro_delta,uncertainty_unit
+role_y_pred,geometry12_plus_xTB_common12,-0.007337825940894967,-0.03430114145360724,0.017762744227161252,8,6,-0.007337825940894849,15 substrate-pair clusters; descriptive interval
+role_y_pred,geometry12_plus_DFT_common12,0.011945237667686766,-0.006189460780076682,0.03246870687859534,7,4,0.011945237667686662,15 substrate-pair clusters; descriptive interval
+hybrid_y_pred,geometry12_plus_xTB_common12,-0.005700499887253022,-0.01911111079172832,0.00714077459037749,9,7,-0.005700499887253003,15 substrate-pair clusters; descriptive interval
+hybrid_y_pred,geometry12_plus_DFT_common12,0.0019925103399949387,-0.01043894030617771,0.015843709085000858,8,5,0.001992510339995225,15 substrate-pair clusters; descriptive interval

@@ -1,0 +1,52 @@
+{
+  "stage_1_pass": false,
+  "stage_2_pass": false,
+  "stage_3_status": "stop before dynamic acquisition",
+  "fixed_signal_candidates": [],
+  "stage_2_by_task": [
+    {
+      "dataset": "aircp",
+      "scheme": "leave_boryl",
+      "passed": false,
+      "role": "boryl"
+    },
+    {
+      "dataset": "aircp",
+      "scheme": "leave_leaving",
+      "passed": false,
+      "role": "leaving"
+    },
+    {
+      "dataset": "angello",
+      "scheme": "group5_boryl",
+      "passed": false,
+      "role": "boryl"
+    },
+    {
+      "dataset": "angello",
+      "scheme": "group5_leaving",
+      "passed": false,
+      "role": "leaving"
+    },
+    {
+      "dataset": "perera",
+      "scheme": "leave_boryl",
+      "passed": false,
+      "role": "boryl"
+    },
+    {
+      "dataset": "perera",
+      "scheme": "leave_leaving",
+      "passed": false,
+      "role": "leaving"
+    }
+  ],
+  "location_folds_with_predictions": 33,
+  "location_folds_with_complete_coverage": 33,
+  "selection_folds": 33,
+  "added_nonempty_by_selector": {
+    "grouped": 0,
+    "preset": 1,
+    "scalar": 0
+  }
+}

@@ -1,0 +1,4 @@
+﻿arm,baseline,metric,n_pairs,delta,low,high,better,worse
+historical_components,historical_mean,gap1,11,6.559090909090909,3.0,10.44090909090909,1,10
+historical_components,historical_neighbor,gap1,11,-1.704545454545456,-9.063636363636364,6.013636363636363,6,5
+historical_components,historical_offset,gap1,11,6.559090909090909,3.0,10.44090909090909,1,10

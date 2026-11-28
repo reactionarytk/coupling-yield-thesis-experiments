@@ -1,0 +1,92 @@
+[
+  {
+    "family": "Suzuki",
+    "id": "1",
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "Suzuki",
+    "id": "2",
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "Suzuki",
+    "id": "3",
+    "original": "local_mapping_failed_or_uncertain",
+    "reversed": "local_mapping_failed_or_uncertain",
+    "feature_ready": [
+      false,
+      false
+    ]
+  },
+  {
+    "family": "Suzuki",
+    "id": "4",
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "Suzuki",
+    "id": "5",
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "BH",
+    "id": 5,
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "BH",
+    "id": 6,
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "BH",
+    "id": 7,
+    "original": "expected_sites",
+    "reversed": "expected_sites",
+    "feature_ready": [
+      true,
+      true
+    ]
+  },
+  {
+    "family": "BH",
+    "id": 8,
+    "original": "source_center_index_ambiguous",
+    "reversed": "source_center_index_ambiguous",
+    "feature_ready": [
+      false,
+      false
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "archived_cases": 1200,
+  "max_prediction_difference": 0.0,
+  "record_add_remove_l2_max": 1.4142135623730951,
+  "bound": 1.4142135623730951,
+  "analytic_delta": {
+    "2": 2.244226243683819e-06,
+    "4": 2.125994523437452e-06
+  },
+  "server_signature": "(mu, cats, n, s_normalized, R, keys, parent, public_prob, public_train_n, n_ref_public, sigma, active_clients, tau=30.0)",
+  "server_uses_only_public_and_protected_inputs": true,
+  "source_sha256": "bf463f6eb535639a74ae0e76b38f4d2825f079a32ac3b0625f9ab472637a9194",
+  "scope": "Algebra, software boundary and replay checks; not cryptographic or adversarial certification"
+}

@@ -1,0 +1,324 @@
+{
+  "cohorts": {
+    "scaffold_test": {
+      "n": 922,
+      "complete_inverse_dictionaries_checked": 922,
+      "arms": {
+        "fixed": {
+          "admitted": 876,
+          "forward_replays": 1069,
+          "inverse_checks": 876,
+          "target_bonds": 3635,
+          "exact_target_cuts": 3635,
+          "seconds": [
+            4.547408200000001,
+            4.436318,
+            4.469989699999999,
+            4.567285400000003,
+            4.445836700000001,
+            4.679798900000009,
+            4.578863200000001
+          ],
+          "median_seconds": 4.547408200000001,
+          "old_losses_preserved": 4
+        },
+        "target_screen": {
+          "admitted": 876,
+          "forward_replays": 922,
+          "inverse_checks": 876,
+          "target_bonds": 3635,
+          "exact_target_cuts": 3635,
+          "seconds": [
+            4.4001451,
+            4.377060799999999,
+            4.686229500000003,
+            4.398747299999997,
+            4.701671399999995,
+            4.763589699999997,
+            3.855966099999989
+          ],
+          "median_seconds": 4.4001451,
+          "old_losses_preserved": 4
+        },
+        "size_screened_inverse": {
+          "admitted": 876,
+          "forward_replays": 1069,
+          "inverse_checks": 876,
+          "target_bonds": 3635,
+          "exact_target_cuts": 968,
+          "seconds": [
+            3.633495,
+            3.655497000000004,
+            3.7478817999999947,
+            3.2372674000000075,
+            3.428322399999999,
+            3.432060700000008,
+            3.9357914999999934
+          ],
+          "median_seconds": 3.633495,
+          "old_losses_preserved": 4
+        },
+        "combined": {
+          "admitted": 876,
+          "forward_replays": 922,
+          "inverse_checks": 876,
+          "target_bonds": 3635,
+          "exact_target_cuts": 968,
+          "seconds": [
+            3.656710499999999,
+            3.752143800000006,
+            3.7379001000000045,
+            3.761362399999996,
+            3.789126600000003,
+            3.5598455999999885,
+            3.836523200000002
+          ],
+          "median_seconds": 3.752143800000006,
+          "old_losses_preserved": 4
+        }
+      },
+      "role_tasks_checked": 1752
+    },
+    "historical_train": {
+      "n": 3688,
+      "complete_inverse_dictionaries_checked": 3688,
+      "arms": {
+        "fixed": {
+          "admitted": 3576,
+          "forward_replays": 4128,
+          "inverse_checks": 3580,
+          "target_bonds": 12683,
+          "exact_target_cuts": 12683,
+          "seconds": [
+            15.62196179999998
+          ],
+          "median_seconds": 15.62196179999998,
+          "old_losses_preserved": 0
+        },
+        "target_screen": {
+          "admitted": 3576,
+          "forward_replays": 3685,
+          "inverse_checks": 3580,
+          "target_bonds": 12683,
+          "exact_target_cuts": 12683,
+          "seconds": [
+            15.6037666
+          ],
+          "median_seconds": 15.6037666,
+          "old_losses_preserved": 0
+        },
+        "size_screened_inverse": {
+          "admitted": 3576,
+          "forward_replays": 4128,
+          "inverse_checks": 3580,
+          "target_bonds": 12683,
+          "exact_target_cuts": 4051,
+          "seconds": [
+            13.326228100000009
+          ],
+          "median_seconds": 13.326228100000009,
+          "old_losses_preserved": 0
+        },
+        "combined": {
+          "admitted": 3576,
+          "forward_replays": 3685,
+          "inverse_checks": 3580,
+          "target_bonds": 12683,
+          "exact_target_cuts": 4051,
+          "seconds": [
+            13.444822899999991
+          ],
+          "median_seconds": 13.444822899999991,
+          "old_losses_preserved": 0
+        }
+      }
+    },
+    "perera": {
+      "n": 14,
+      "complete_inverse_dictionaries_checked": 14,
+      "arms": {
+        "fixed": {
+          "admitted": 14,
+          "forward_replays": 14,
+          "inverse_checks": 14,
+          "target_bonds": 28,
+          "exact_target_cuts": 28,
+          "seconds": [
+            0.048527699999993956
+          ],
+          "median_seconds": 0.048527699999993956,
+          "old_losses_preserved": 0
+        },
+        "target_screen": {
+          "admitted": 14,
+          "forward_replays": 14,
+          "inverse_checks": 14,
+          "target_bonds": 28,
+          "exact_target_cuts": 28,
+          "seconds": [
+            0.05432899999999563
+          ],
+          "median_seconds": 0.05432899999999563,
+          "old_losses_preserved": 0
+        },
+        "size_screened_inverse": {
+          "admitted": 14,
+          "forward_replays": 14,
+          "inverse_checks": 14,
+          "target_bonds": 28,
+          "exact_target_cuts": 19,
+          "seconds": [
+            0.05509069999999383
+          ],
+          "median_seconds": 0.05509069999999383,
+          "old_losses_preserved": 0
+        },
+        "combined": {
+          "admitted": 14,
+          "forward_replays": 14,
+          "inverse_checks": 14,
+          "target_bonds": 28,
+          "exact_target_cuts": 19,
+          "seconds": [
+            0.05495149999998716
+          ],
+          "median_seconds": 0.05495149999998716,
+          "old_losses_preserved": 0
+        }
+      }
+    },
+    "angello": {
+      "n": 31,
+      "complete_inverse_dictionaries_checked": 31,
+      "arms": {
+        "fixed": {
+          "admitted": 31,
+          "forward_replays": 31,
+          "inverse_checks": 31,
+          "target_bonds": 81,
+          "exact_target_cuts": 81,
+          "seconds": [
+            0.10670840000000226
+          ],
+          "median_seconds": 0.10670840000000226,
+          "old_losses_preserved": 0
+        },
+        "target_screen": {
+          "admitted": 31,
+          "forward_replays": 31,
+          "inverse_checks": 31,
+          "target_bonds": 81,
+          "exact_target_cuts": 81,
+          "seconds": [
+            0.10139570000001186
+          ],
+          "median_seconds": 0.10139570000001186,
+          "old_losses_preserved": 0
+        },
+        "size_screened_inverse": {
+          "admitted": 31,
+          "forward_replays": 31,
+          "inverse_checks": 31,
+          "target_bonds": 81,
+          "exact_target_cuts": 38,
+          "seconds": [
+            0.09497260000000551
+          ],
+          "median_seconds": 0.09497260000000551,
+          "old_losses_preserved": 0
+        },
+        "combined": {
+          "admitted": 31,
+          "forward_replays": 31,
+          "inverse_checks": 31,
+          "target_bonds": 81,
+          "exact_target_cuts": 38,
+          "seconds": [
+            0.09719809999998574
+          ],
+          "median_seconds": 0.09719809999998574,
+          "old_losses_preserved": 0
+        }
+      }
+    },
+    "aircp": {
+      "n": 7,
+      "complete_inverse_dictionaries_checked": 7,
+      "arms": {
+        "fixed": {
+          "admitted": 7,
+          "forward_replays": 9,
+          "inverse_checks": 7,
+          "target_bonds": 20,
+          "exact_target_cuts": 20,
+          "seconds": [
+            0.0276862000000051
+          ],
+          "median_seconds": 0.0276862000000051,
+          "old_losses_preserved": 0
+        },
+        "target_screen": {
+          "admitted": 7,
+          "forward_replays": 7,
+          "inverse_checks": 7,
+          "target_bonds": 20,
+          "exact_target_cuts": 20,
+          "seconds": [
+            0.03135199999999827
+          ],
+          "median_seconds": 0.03135199999999827,
+          "old_losses_preserved": 0
+        },
+        "size_screened_inverse": {
+          "admitted": 7,
+          "forward_replays": 9,
+          "inverse_checks": 7,
+          "target_bonds": 20,
+          "exact_target_cuts": 7,
+          "seconds": [
+            0.0299876999999924
+          ],
+          "median_seconds": 0.0299876999999924,
+          "old_losses_preserved": 0
+        },
+        "combined": {
+          "admitted": 7,
+          "forward_replays": 7,
+          "inverse_checks": 7,
+          "target_bonds": 20,
+          "exact_target_cuts": 7,
+          "seconds": [
+            0.029555600000009008
+          ],
+          "median_seconds": 0.029555600000009008,
+          "old_losses_preserved": 0
+        }
+      }
+    }
+  },
+  "repair": {
+    "historical_failures": {
+      "n": 108,
+      "states": {
+        "review": 27,
+        "admit_single": 79,
+        "double": 2
+      }
+    },
+    "prior_positive_negative_controls": {
+      "n": 84,
+      "states": {
+        "admit_single": 42,
+        "review": 42
+      }
+    },
+    "prior_source_and_repair_controls": {
+      "n": 19,
+      "states": {
+        "admit_single": 14,
+        "review": 5
+      }
+    }
+  },
+  "note": "Retrospective. Prepared-input timings include forward candidate generation and exact inverse, excluding shared parsing and export. Rotated arms on the historical test."
+}

@@ -1,0 +1,31 @@
+{
+  "upstream_73": {
+    "human_review:no_supported_edit": 5,
+    "verified_single:valence": 47,
+    "verified_single:valence+stereo": 5,
+    "human_review:extra_product": 3,
+    "human_review:repeat_component": 11,
+    "human_review:parse_unresolved": 2
+  },
+  "old_test_35": {
+    "verified_single:prior_replay": 29,
+    "human_review:repeat_component": 3,
+    "verified_double:double": 2,
+    "human_review:no_supported_edit": 1
+  },
+  "model": {
+    "reaction_only": {
+      "cases": 12,
+      "verified_repairs_proposed": 1,
+      "already_recovered_by_program": 6,
+      "additional_verified": 0
+    },
+    "structural_evidence": {
+      "cases": 12,
+      "verified_repairs_proposed": 6,
+      "already_recovered_by_program": 6,
+      "additional_verified": 0
+    }
+  },
+  "structure_ready_role_requests": 162
+}

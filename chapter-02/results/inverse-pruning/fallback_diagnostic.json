@@ -1,0 +1,96 @@
+{
+  "records": 922,
+  "lost_records": [
+    {
+      "index": "335",
+      "scaffold": "acyclic:CCCCB(O)O",
+      "exclusions": [
+        {
+          "operation": "exclude",
+          "kind": "Br",
+          "conditions": [
+            {
+              "role": "leaving",
+              "feature": "other_halogen_neighbors",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "fallback_recovers": true
+    },
+    {
+      "index": "336",
+      "scaffold": "acyclic:CCCCB(O)O",
+      "exclusions": [
+        {
+          "operation": "exclude",
+          "kind": "Br",
+          "conditions": [
+            {
+              "role": "leaving",
+              "feature": "other_halogen_neighbors",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "fallback_recovers": true
+    },
+    {
+      "index": "1031",
+      "scaffold": "scaffold:C(=Cc1ccccc1)B1OCCO1",
+      "exclusions": [
+        {
+          "operation": "exclude",
+          "kind": "Cl",
+          "conditions": [
+            {
+              "role": "boryl",
+              "feature": "ring",
+              "value": 0
+            },
+            {
+              "role": "leaving",
+              "feature": "other_hetero_neighbors",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "fallback_recovers": true
+    },
+    {
+      "index": "3354",
+      "scaffold": "acyclic:CCCCB(O)O",
+      "exclusions": [
+        {
+          "operation": "exclude",
+          "kind": "Cl",
+          "conditions": [
+            {
+              "role": "boryl",
+              "feature": "ring",
+              "value": 0
+            },
+            {
+              "role": "leaving",
+              "feature": "other_hetero_neighbors",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "fallback_recovers": true
+    }
+  ],
+  "retried": 11,
+  "final_admitted": 876,
+  "changed_decisions": 0,
+  "candidate_counts": {
+    "first_candidates": 1057,
+    "final_candidates": 1069,
+    "fixed_candidates": 1069
+  },
+  "interpretation": "Post-holdout diagnostic using cached single replay outcomes; no measured runtime or future equivalence claim"
+}

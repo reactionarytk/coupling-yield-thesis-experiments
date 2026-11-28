@@ -1,0 +1,191 @@
+{
+  "development_n": 3689,
+  "chosen": {
+    "guards": [
+      "Br",
+      "Cl",
+      "I",
+      "OTf"
+    ],
+    "unique": 3581,
+    "ambiguous": 0,
+    "wrong_target": 546
+  },
+  "library_subsets": [
+    {
+      "guards": [
+        "Br"
+      ],
+      "unique": 2598,
+      "ambiguous": 0,
+      "wrong_target": 155
+    },
+    {
+      "guards": [
+        "Cl"
+      ],
+      "unique": 518,
+      "ambiguous": 0,
+      "wrong_target": 367
+    },
+    {
+      "guards": [
+        "I"
+      ],
+      "unique": 464,
+      "ambiguous": 0,
+      "wrong_target": 23
+    },
+    {
+      "guards": [
+        "OTf"
+      ],
+      "unique": 1,
+      "ambiguous": 0,
+      "wrong_target": 1
+    },
+    {
+      "guards": [
+        "Br",
+        "Cl"
+      ],
+      "unique": 3116,
+      "ambiguous": 0,
+      "wrong_target": 522
+    },
+    {
+      "guards": [
+        "Br",
+        "I"
+      ],
+      "unique": 3062,
+      "ambiguous": 0,
+      "wrong_target": 178
+    },
+    {
+      "guards": [
+        "Br",
+        "OTf"
+      ],
+      "unique": 2599,
+      "ambiguous": 0,
+      "wrong_target": 156
+    },
+    {
+      "guards": [
+        "Cl",
+        "I"
+      ],
+      "unique": 982,
+      "ambiguous": 0,
+      "wrong_target": 390
+    },
+    {
+      "guards": [
+        "Cl",
+        "OTf"
+      ],
+      "unique": 519,
+      "ambiguous": 0,
+      "wrong_target": 368
+    },
+    {
+      "guards": [
+        "I",
+        "OTf"
+      ],
+      "unique": 465,
+      "ambiguous": 0,
+      "wrong_target": 24
+    },
+    {
+      "guards": [
+        "Br",
+        "Cl",
+        "I"
+      ],
+      "unique": 3580,
+      "ambiguous": 0,
+      "wrong_target": 545
+    },
+    {
+      "guards": [
+        "Br",
+        "Cl",
+        "OTf"
+      ],
+      "unique": 3117,
+      "ambiguous": 0,
+      "wrong_target": 523
+    },
+    {
+      "guards": [
+        "Br",
+        "I",
+        "OTf"
+      ],
+      "unique": 3063,
+      "ambiguous": 0,
+      "wrong_target": 179
+    },
+    {
+      "guards": [
+        "Cl",
+        "I",
+        "OTf"
+      ],
+      "unique": 983,
+      "ambiguous": 0,
+      "wrong_target": 391
+    },
+    {
+      "guards": [
+        "Br",
+        "Cl",
+        "I",
+        "OTf"
+      ],
+      "unique": 3581,
+      "ambiguous": 0,
+      "wrong_target": 546
+    }
+  ],
+  "transfer": {
+    "old_scaffold_test": {
+      "n": 922,
+      "exact_development_overlap": 0,
+      "halide_unique": 876,
+      "selected_unique": 876,
+      "wide_unique": 876,
+      "selected_wrong_candidates": 189,
+      "wide_wrong_candidates": 2151
+    },
+    "perera_remaining": {
+      "n": 14,
+      "exact_development_overlap": 0,
+      "halide_unique": 12,
+      "selected_unique": 14,
+      "wide_unique": 14,
+      "selected_wrong_candidates": 0,
+      "wide_wrong_candidates": 7
+    },
+    "angello": {
+      "n": 31,
+      "exact_development_overlap": 0,
+      "halide_unique": 31,
+      "selected_unique": 31,
+      "wide_unique": 31,
+      "selected_wrong_candidates": 0,
+      "wide_wrong_candidates": 36
+    },
+    "aircp": {
+      "n": 7,
+      "exact_development_overlap": 0,
+      "halide_unique": 7,
+      "selected_unique": 7,
+      "wide_unique": 7,
+      "selected_wrong_candidates": 2,
+      "wide_wrong_candidates": 15
+    }
+  }
+}
