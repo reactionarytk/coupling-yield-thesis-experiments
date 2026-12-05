@@ -1,0 +1,6 @@
+protocol,fold,total,learned,fallback,agreed,disagreed
+product_scaffold,1,926,896,30,896,0
+product_scaffold,2,926,876,50,876,0
+product_scaffold,3,925,889,36,889,0
+product_scaffold,4,925,892,33,891,1
+product_scaffold,5,925,910,15,908,2

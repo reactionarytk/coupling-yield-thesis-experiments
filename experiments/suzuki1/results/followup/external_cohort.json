@@ -1,0 +1,15 @@
+{
+  "input": 8562,
+  "invalid_or_ambiguous": 1,
+  "training_pair_overlap": 3,
+  "duplicate": 175,
+  "tested": 8383,
+  "test_pairs": 8013,
+  "both_roles_new": 1693,
+  "high": 2198,
+  "reported_ge90": 1013,
+  "source_parts": {
+    "crystal_yield_uspto_het.txt": 5345,
+    "crystal_yield_uspto_homo.txt": 3038
+  }
+}

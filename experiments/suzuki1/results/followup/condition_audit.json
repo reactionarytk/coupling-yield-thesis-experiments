@@ -1,0 +1,21 @@
+{
+  "CatalystSMILES": {
+    "raw_tokens": 55,
+    "malformed_token_occurrences": 20,
+    "lower_case_collision_keys": 0,
+    "affected_records": 0
+  },
+  "SolventSMILES": {
+    "raw_tokens": 28,
+    "malformed_token_occurrences": 0,
+    "lower_case_collision_keys": 0,
+    "affected_records": 0
+  },
+  "temperature": {
+    "point": 3805,
+    "range": 133,
+    "multiple": 115,
+    "missing": 574,
+    "unparsed": 0
+  }
+}

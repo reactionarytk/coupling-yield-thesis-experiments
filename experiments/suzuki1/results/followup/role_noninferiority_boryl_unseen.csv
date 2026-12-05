@@ -1,0 +1,7 @@
+protocol,representation,cohort,n,margin,exploratory_noninferiority,diff,lower,upper,groups
+boryl_unseen,learned_fallback,all,4623,0.5,True,0.0,0.0,0.0,1096
+boryl_unseen,learned_fallback,common_acceptance,4460,0.5,True,0.0,0.0,0.0,1045
+boryl_unseen,pure_neutral,all,4623,0.5,True,0.02138925643547928,-0.04414138549686532,0.08725909380029907,1096
+boryl_unseen,pure_neutral,common_acceptance,4460,0.5,True,0.02183382419192738,-0.03419681544244576,0.07649287182600209,1045
+boryl_unseen,symmetric,all,4623,0.5,True,0.15473469624652406,-0.10680006473391608,0.46729102284745366,1096
+boryl_unseen,symmetric,common_acceptance,4460,0.5,True,0.15694502889521988,-0.12444538042768186,0.4914656509717528,1045

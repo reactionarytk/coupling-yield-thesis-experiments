@@ -1,0 +1,23 @@
+{
+  "primary_cohort": "Suzuki1, same parsed records and archived structural inputs as the previous release",
+  "internal_validation": {
+    "product_scaffold": "Previous five outer product-scaffold folds",
+    "boryl_unseen": "Previous five exact boryl-substrate folds",
+    "leaving_unseen": "New five exact leaving-substrate folds restricted to records with unambiguous boron sides"
+  },
+  "condition_encoding": "Case-sensitive canonical CatalystSMILES and SolventSMILES. Separate normalized Reagent tokens. Temperature midpoint and span, missing versus unparsed and multiple-stage indicators. Categorical vocabulary fit inside each predictive train split.",
+  "prediction_time_inputs": "Reactants, specified target product, and condition fields when planned and available. The retrospective export does not verify availability or yield measurement type for every record.",
+  "main_base": "Fixed-role ECFP with 100-tree random forest; XGBoost squared-error comparator, and XGBoost absolute error sensitivity on the product-scaffold folds",
+  "seeds": [524, 1524],
+  "primary_budget": 0.10,
+  "target_yield": 80,
+  "candidate_budgets": [0.05, 0.10, 0.20, 0.30, 0.50],
+  "primary_comparison": "Group-paired candidate MAE of score-bin shrinkage versus the candidate median residual from the same cross-fitted bank",
+  "calibration": "Four inner group folds. Rank within each validation pool with deterministic tie handling. Refit predictive model on all outer training records. Candidate masks are locked before producing calibrated values.",
+  "calibration_sensitivity": "First grouped inner validation fold as a separate calibration set. Keep its fitting model frozen for its own test candidate set.",
+  "shrinkage": "Three equal rank-percentile bins inside the selected budget. Local residual median is shrunk to the candidate median with n_g/(n_g+50). n_g counts distinct inner calibration groups in the bin.",
+  "role_comparison": "Distinguish fixed chemistry, learned with rule fallback and learned with neutral encoding on rejection. Semantic orientation still uses the known Suzuki family. The +0.5 percentage point noninferiority margin is exploratory.",
+  "external_transfer": "Train and calibrate on Suzuki1 then score the Crystal-Yield patent records as a fixed secondary test. Use two reactants and intended target product only because condition representation differs. Require one boron-bearing partner and remove exact substrate-pair overlap and exact duplicate records.",
+  "graph_budget": "Legacy input encoding, same outer product-scaffold folds and inner/refit recipe. Compare 36 with 72 epochs as maximum selection budget.",
+  "intervals": "3000 paired group bootstrap repetitions on already-fitted out-of-fold predictions; does not measure full retraining or protocol-choice uncertainty"
+}
