@@ -1,0 +1,11 @@
+protocol,fold,split,n,verified,both_handles,both_xtb,both_geometry,matched
+product_scaffold,1,train,3701,3561,3551,3663,3663,3284
+product_scaffold,1,test,926,895,894,920,920,834
+product_scaffold,2,train,3701,3580,3570,3669,3669,3355
+product_scaffold,2,test,926,876,875,914,914,763
+product_scaffold,3,train,3702,3567,3556,3669,3669,3279
+product_scaffold,3,test,925,889,889,914,914,839
+product_scaffold,4,train,3702,3569,3559,3670,3670,3291
+product_scaffold,4,test,925,887,886,913,913,827
+product_scaffold,5,train,3702,3547,3544,3661,3661,3263
+product_scaffold,5,test,925,909,901,922,922,855

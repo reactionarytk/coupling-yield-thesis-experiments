@@ -163,6 +163,57 @@ def verify_suzuki1_followup():
                for budget in (36, 72))
 
 
+def verify_suzuki1_quantum_fusion():
+    directory = ROOT / 'experiments/suzuki1/results/quantum_fusion'
+
+    def read(label, protocol):
+        with (directory / f'{label}_{protocol}.csv').open(encoding='utf-8-sig', newline='') as file:
+            return list(csv.DictReader(file))
+
+    audit = json.loads((directory / 'quantum_coverage.json').read_text(encoding='utf-8'))
+    assert sum(audit['molecule_status'].values()) == audit['candidate_molecules'] == 3243
+    assert audit['molecule_status']['ok'] == 3219 and audit['both_substrates_xtb'] == 4583
+    original = {'fixed_two': {'gin': .60, 'role_geometry': .40},
+                'fixed_three': {'gin': .35, 'role_geometry': .20, 'gine': .45}}
+    for protocol, (test_size, matched_size, top) in {
+        'product_scaffold': (4627, 4118, 462),
+        'boryl_unseen': (4623, 4115, 460),
+        'leaving_unseen': (4623, 4115, 460),
+    }.items():
+        sizes = [row for row in read('feature_coverage', protocol) if row['split'] == 'test']
+        assert sum(int(row['n']) for row in sizes) == test_size
+        assert sum(int(row['matched']) for row in sizes) == matched_size
+        features = {row['feature']: int(row['n']) for row in read('features', protocol)
+                    if row['cohort'] == 'matched'}
+        assert set(features) >= {f'F{i}' for i in range(1, 8)} | {'F8_wrong', 'F8_permuted'}
+        assert set(features.values()) == {matched_size}
+        weights = read('fusion_weights', protocol)
+        for i in range(1, 6):
+            fold = [row for row in weights if int(row['fold']) == i]
+            for model in {row['model'] for row in fold}:
+                learned = {row['branch']: float(row['weight']) for row in fold if row['model'] == model}
+                assert abs(sum(learned.values()) - 1.) < 1e-9
+                assert min(learned.values()) >= 0
+                if model in original:
+                    assert learned == original[model]
+            selected = {row['model'] for row in fold if row['inner_selected'] == 'True'}
+            assert len(selected) == 1
+        full = {row['model']: row for row in read('fusion_full', protocol) if row['cohort'] == 'all'}
+        assert {'rf', 'gin', 'role_geometry', 'role_quantum', 'gine', 'fixed_two', 'fixed_three',
+                'adaptive_three', 'adaptive_three_rf', 'inner_selected_fusion'} <= full.keys()
+        assert all(int(row['n']) == test_size for row in full.values())
+        if protocol == 'product_scaffold':
+            assert {'fixed_three_multiseed', 'fixed_three_graph_long'} <= full.keys()
+        screening = read('fusion_screening', protocol)
+        estimates = read('fusion_calibration', protocol)
+        for name in ('rf', 'fixed_three', 'inner_selected_fusion'):
+            gate = [row for row in screening if row['model'] == name and float(row['budget']) == .10]
+            assert len(gate) == 1 and int(gate[0]['n']) == top
+            candidates = [row for row in estimates if row['model'] == name and float(row['budget']) == .10]
+            assert {row['method'] for row in candidates} == {'uncalibrated', 'global_residual', 'candidate_residual'}
+            assert {int(row['n']) for row in candidates} == {top}
+
+
 def main():
     entries = verify_manifest()
     tables = sum(kind == '论文表' for _, kind, _, _ in entries)
@@ -171,6 +222,7 @@ def main():
     verify_role_first()
     verify_suzuki1()
     verify_suzuki1_followup()
+    verify_suzuki1_quantum_fusion()
     scripts = list(ROOT.glob('chapter-*/code/**/*.py'))
     scripts.extend(ROOT.glob('experiments/*/code/**/*.py'))
     for script in scripts:

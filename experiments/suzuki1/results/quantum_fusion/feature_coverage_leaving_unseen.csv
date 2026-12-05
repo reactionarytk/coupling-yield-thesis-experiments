@@ -1,0 +1,11 @@
+protocol,fold,split,n,verified,both_handles,both_xtb,both_geometry,matched
+leaving_unseen,1,train,3698,3560,3549,3660,3660,3291
+leaving_unseen,1,test,925,893,893,920,920,824
+leaving_unseen,2,train,3698,3562,3558,3663,3663,3295
+leaving_unseen,2,test,925,891,884,917,917,820
+leaving_unseen,3,train,3698,3566,3558,3669,3669,3309
+leaving_unseen,3,test,925,887,884,911,911,806
+leaving_unseen,4,train,3699,3557,3546,3668,3668,3279
+leaving_unseen,4,test,924,896,896,912,912,836
+leaving_unseen,5,train,3699,3567,3557,3660,3660,3286
+leaving_unseen,5,test,924,886,885,920,920,829

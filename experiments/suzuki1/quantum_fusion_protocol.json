@@ -1,0 +1,29 @@
+{
+  "study": "Suzuki1 Chapter 3 descriptors and Chapter 4 three-branch migration",
+  "outer_protocols": ["product_scaffold", "boryl_unseen", "leaving_unseen"],
+  "baseline_condition_encoding": "Case-sensitive canonical catalyst/solvent SMILES, reagent tokens, numerical temperature and state flags. Vocabularies fit on predictive training rows.",
+  "quantum_method": {
+    "scope": "all unique canonical substrates in the 4627-row cohort",
+    "cache_key": "structure, formal charge, unpaired electrons, RDKit and executable versions, conformer and xTB method",
+    "conformer": "single ETKDGv3 conformer, seed 524, MMFF94s or UFF relaxation when parametrized",
+    "calculation": "closed-shell GFN2-xTB single point with formal charge. Unsupported radicals/disconnected structures and failures are accounted for.",
+    "site_features": "Chapter 2 verified center and unique changed-neighbor handle, mapped to the cached coordinate system. Correct and wrong same-size blocks use a common finite-value mask when compared.",
+    "global_features": ["HOMO", "LUMO", "HOMO-LUMO gap", "dipole magnitude"],
+    "primary_alternatives": ["F1 whole-molecule fingerprints plus conditions", "F2 add site fingerprints", "F3 add local electronics", "F4 add local geometry", "F5 add global electronic properties", "F6 add local electronics and geometry", "F7 add all", "F8 wrong and permuted controls"]
+  },
+  "chapter4_protocol": {
+    "calibration": "First group fold of a five-fold partition of each outer training split is reserved for the candidate residual. Remaining development folds are used for fitting and weighting. The refit on all development rows is frozen for calibration and test predictions.",
+    "weighting": "Four grouped development folds create one base OOF prediction per row. The simplex-constrained nonnegative blend minimizes OOF MAE. Test never selects weights or a configuration.",
+    "original_two": {"gin": 0.60, "role_geometry": 0.40},
+    "original_three": {"gin": 0.35, "role_geometry": 0.20, "gine": 0.45},
+    "gin": "Original Han-style atom/bond encoder, summed reactant readout and target product.",
+    "role_geometry": "Original RoleModel with role fingerprints, verified site fingerprints, six historical geometry equations and accessible typed condition fields. Uses one force-field conformer per substrate instead of the historical optimized conformer archive.",
+    "gine": "Original role projection, condition modulation and interaction. Typed conditions projected to 48 dimensions. Unavailable other-component graph input is empty.",
+    "extensions": "Isolate role_quantum and gine_site, fit adaptive original and enhanced three-way blends with and without RF, and compare the inner-selected fusion on the same frozen test list.",
+    "primary_budget": {"graph_epochs": 18, "batch": 384, "dropout_passes": 1, "role_epochs": 65, "seed": 524},
+    "budget_sensitivity": "Product scaffold only: 3 GIN / 5 role-condition / 3 GINE deterministic inference members at the original frozen weights, or increase the two graph branches to 54 epochs with the main seed.",
+    "reduced_budget": "Primary use of one fitted member per branch and a common graph budget; historical official-10 settings and high training-epoch budgets are a separate experiment.",
+    "ranking": {"threshold": 80, "primary_fraction": 0.1, "fractions": [0.05, 0.1, 0.2, 0.3, 0.5]},
+    "paired_intervals": "3000 group bootstrap resamples on frozen predictions; tests do not identify future-document or retraining uncertainty."
+  }
+}
