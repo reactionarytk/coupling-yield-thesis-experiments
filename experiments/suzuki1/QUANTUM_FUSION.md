@@ -13,7 +13,7 @@ Ridge 特征实验比较 F1 基础指纹与条件、F2 位点指纹、F3 局部�
 | 共同记录的 MAE（百分点） | 产物骨架 | 含硼未见 | 离去侧未见 |
 | --- | ---: | ---: | ---: |
 | 整分子指纹与条件 | 14.64 | 13.76 | 15.15 |
-| 加入正确位点指纹 | 14.57 | 13.70 | 15.10 |
+| 加入正确位点指纹 | 14.57 | 13.69 | 15.10 |
 | 加入全部特征 | 14.63 | 13.81 | 15.25 |
 
 局部指纹带来小幅改善，局部电子与几何的联合增益没有在三组重现。全特征对错位点的三个配对区间均跨零。第二章的位点索引由此得到一次大批量读取验证，预测性能仍需以各组对照为依据。[产物骨架](results/quantum_fusion/features_paired_product_scaffold.csv) · [含硼未见](results/quantum_fusion/features_paired_boryl_unseen.csv) · [离去侧未见](results/quantum_fusion/features_paired_leaving_unseen.csv)

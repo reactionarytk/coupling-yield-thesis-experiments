@@ -283,7 +283,7 @@ chapter-05/tables/table-5.3.csv,论文表,周报11.28_章节衔接修订版.docx
 chapter-05/tables/table-5.4.csv,论文表,周报11.28_章节衔接修订版.docx · 表5.4,10d47bdd54cc56646751c503d3196d9c2ed001f496b4cddcfa604c852d89a92a
 docs/当前论文进度.md,Suzuki1 量化与融合实现及说明,2026-12-06 Suzuki1 量化特征和原多分支迁移验证,caaaabd2758dfdb2007e6f9c2b408088d27c12da951021b16b6ae3d9010a6b34
 experiments/suzuki1/FOLLOWUP.md,Suzuki1 补充实验实现与说明,2026-12-05 Suzuki1 四折校正与跨来源验证,3a789c2a05e37cdd8fe89aa41c9bbde836513df4822fc404d5121249a9db60f9
-experiments/suzuki1/QUANTUM_FUSION.md,Suzuki1 量化与融合实现及说明,2026-12-06 Suzuki1 量化特征和原多分支迁移验证,193be4d5db75bd52eb4e0dfd4ef5a97b2fc72c0c7b8a85833a8c02dfa90b004b
+experiments/suzuki1/QUANTUM_FUSION.md,Suzuki1 量化与融合实现及说明,2026-12-06 Suzuki1 量化特征和原多分支迁移验证,e7099d75066bc080eb09421a6866da195270b5c11d0f19f1db36ae78205aa594
 experiments/suzuki1/README.md,Suzuki1 量化与融合实现及说明,2026-12-06 Suzuki1 量化特征和原多分支迁移验证,3b1ed0fa57a2655a7ac2603e6432370ce872821d82d2ddec558551b451a2364b
 experiments/suzuki1/code/check_suzuki_screen_baseline.py,Suzuki1 实验代码,2026-12-05 Suzuki1 实验脚本，公开版输入与输出路径适配,6ef671a196b3f7fdeda637e3de301eaa48b399c17eabcdab1e69cd3de82adab5
 experiments/suzuki1/code/cohort.py,Suzuki1 实验代码,2026-12-05 Suzuki1 实验脚本，公开版输入与输出路径适配,e3f188fcdf1b87973eed0fb636988bf0cc4c8749b235155ac5798d59fb14afb2
