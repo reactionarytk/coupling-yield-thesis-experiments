@@ -1,0 +1,26 @@
+{
+  "dataset": "suzuki1.csv, joined to the Reaxys workbook by the original reaction, reactants, product, yield, reagent and temperature",
+  "response": "Literature-reported yield on the 0–100 scale. Original assay and isolation metadata are unavailable for the full export.",
+  "known_at_prediction": "Both substrates, intended product structure and available planned condition fields",
+  "seed": 524,
+  "outer_protocols": {
+    "product_scaffold": "Reuse the first-phase exact Murcko product-scaffold folds and verify disjoint exact substrate pairs. Five folds, 4627 observations.",
+    "boryl_unseen": "Five groups of disjoint exact boron-bearing substrates. Include only rows with one boron-bearing partner, 4623 observations. The other partner can recur."
+  },
+  "role_features": "Reuse the structure-only mapping archive. Fit role prototypes and a balanced parent template from the outer-training records. Correct/wrong centre comparisons have the same per-row availability mask.",
+  "high_yield_target": 80,
+  "secondary_retrieval_threshold": 90,
+  "budgets": [0.05, 0.10, 0.20, 0.30, 0.50],
+  "main_candidate_budget": 0.10,
+  "weight_selection": "Compare 1, 2, 4 and 8 within an inner group holdout. Use the same XGBoost classifier's top 10% to select the weight without test labels. For the shift baseline learn the signed median residual on these same validation candidates.",
+  "graph": {
+    "screen_budget_epochs": 18,
+    "screen_fit": "Matched inner training subsets and checkpoint choice for seven GINE variants and the GNAN adaptation.",
+    "full_training_sensitivity_epochs": 36,
+    "full_training_sensitivity_fit": "Choose epochs using an inner-group split with a fresh structure package for its fitting rows, then refit original GINE on every outer training row.",
+    "condition_input": "Four train-vocabulary condition embeddings. The archived Suzuki1 structures consist of the two substrates and the target product, so the original context graph slot receives zero.",
+    "auxiliary_loss": "Use the original yield and heteroscedastic objective. The per-substrate-pair condition variation loss is inapplicable to this export."
+  },
+  "bootstrap": "Resample product scaffolds or boron-bearing substrate groups on already fitted out-of-fold outputs. 3000 draws with paired comparisons.",
+  "scope": "Retrospective development. Report full-cohort regression, retrospective true-high regression and fixed-candidate prediction separately."
+}

@@ -71,13 +71,48 @@ def verify_role_first():
         assert all(float(row[key]) == 0 for row in replay)
 
 
+def verify_suzuki1():
+    directory = ROOT / 'experiments/suzuki1/results'
+
+    def read(filename):
+        with (directory / filename).open(encoding='utf-8-sig', newline='') as file:
+            return list(csv.DictReader(file))
+
+    audit = json.loads((directory / 'cohort_audit.json').read_text(encoding='utf-8'))
+    assert audit['chapter2_technical_success'] == audit['row_index_intersection'] == 4610
+    assert audit['parsed_cohort'] == 4627 and audit['current_only'] == 17
+    counts = read('fold_counts.csv')
+    candidates = {(row['protocol'], row['model']): row for row in read('rf_gate_metrics.csv')}
+    regressors = {
+        (row['protocol'], row['model']): row for row in read('overall_metrics.csv')
+        if row['subset'] == 'all'
+    }
+    tests = {
+        'product_scaffold': (4627, 462, 13.88, 15.21, 75.5, 8.89, 8.01),
+        'boryl_unseen': (4623, 460, 12.71, 13.85, 84.6, 7.34, 6.67),
+    }
+    for protocol, (n, k, rf, graph, hit_rate, before, after) in tests.items():
+        folds = [row for row in counts if row['protocol'] == protocol and row['split'] == 'test']
+        assert {int(row['fold']) for row in folds} == set(range(1, 6))
+        assert len(folds) == 5 and sum(int(row['records']) for row in folds) == n
+        assert round(float(regressors[protocol, 'rf_ecfp_fixed']['mae']), 2) == rf
+        assert round(float(regressors[protocol, 'graph_original_long']['mae']), 2) == graph
+        raw, shifted = (candidates[protocol, method] for method in ('rf', 'rf_shift'))
+        assert float(raw['n']) == float(shifted['n']) == k
+        assert raw['high_fraction'] == shifted['high_fraction']
+        assert round(100 * float(raw['high_fraction']), 1) == hit_rate
+        assert round(float(raw['mae']), 2) == before and round(float(shifted['mae']), 2) == after
+
+
 def main():
     entries = verify_manifest()
     tables = sum(kind == '论文表' for _, kind, _, _ in entries)
     assert tables == 43, tables
     verify_key_results()
     verify_role_first()
+    verify_suzuki1()
     scripts = list(ROOT.glob('chapter-*/code/**/*.py'))
+    scripts.extend(ROOT.glob('experiments/*/code/**/*.py'))
     for script in scripts:
         ast.parse(script.read_text(encoding='utf-8-sig'), filename=str(script))
     print(f'OK: {tables} tables, {len(entries)} indexed artifacts, {len(scripts)} experiment scripts.')

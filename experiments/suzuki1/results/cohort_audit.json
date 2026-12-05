@@ -1,0 +1,20 @@
+{
+  "chapter2_technical_success": 4610,
+  "parsed_cohort": 4627,
+  "row_index_intersection": 4610,
+  "old_only": 0,
+  "current_only": 17,
+  "unique_roles": [
+    1099,
+    2147
+  ],
+  "unique_all_substrates": 3243,
+  "unambiguous_boron": 4623,
+  "missing_conditions": {
+    "Reagent": 0,
+    "CatalystSMILES": 7,
+    "SolventSMILES": 45,
+    "Temperature": 574
+  },
+  "workbook_source_fields": "Reaction ID and link only. Yield assay, DOI and patent family not exported."
+}

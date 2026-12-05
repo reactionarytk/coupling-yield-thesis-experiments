@@ -1,0 +1,13 @@
+{
+  "n_requested": 120,
+  "n_molecules": 192,
+  "n_molecular_success": 192,
+  "n_matched_test": 120,
+  "n_high": 60,
+  "metrics": {
+    "rdkit": 18.30479955927531,
+    "correct": 18.98537521671823,
+    "wrong": 17.6448627696731,
+    "permuted": 18.942972914157462
+  }
+}
