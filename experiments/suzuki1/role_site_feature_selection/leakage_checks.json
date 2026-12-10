@@ -1,0 +1,1156 @@
+{
+  "frozen_protocol_sha256": "22eb1783755c69c79007e99a3f43cab02bb2e399fba68151e1a5a2edfc603cdf",
+  "data": {
+    "original_rows": 4684,
+    "historical_chapter2_success": 4610,
+    "prediction_rows": 4627,
+    "unique_record_ids": 4627,
+    "unique_reaxys_reaction_ids": 4627,
+    "yield_gte_80": 1285,
+    "unique_substrates": 3243,
+    "xtb_success": 3219,
+    "bilateral_xtb": 4583,
+    "molecule_status": {
+      "ok": 3219,
+      "radical_or_disconnected": 24
+    },
+    "cache_signature": [
+      "ETKDGv3-seed524-MMFF94s-or-UFF-GFN2-singlepoint-v2",
+      "2023.09.6",
+      "debf27a9e0fa4bfb5ca75aafe4b90d8211f08ec2f4a482f375a4987212eaa12a"
+    ],
+    "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+    "input_sha256": {
+      "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+      "source_cache.jsonl": "e6277d125924f0506b867667e07a905a0262ab6ffbe7a07ba2b7cf850328d03a",
+      "source_extraction_evidence.json": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+      "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+    },
+    "record_id_sha256": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+    "condition_audit": {
+      "CatalystSMILES": {
+        "raw_tokens": 55,
+        "malformed_token_occurrences": 20,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "SolventSMILES": {
+        "raw_tokens": 28,
+        "malformed_token_occurrences": 0,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "temperature": {
+        "point": 3805,
+        "range": 133,
+        "multiple": 115,
+        "missing": 574,
+        "unparsed": 0
+      }
+    },
+    "scaffold_split_sha256": "bd57815a3f2d5591d27f7d04efa8494c50eb40ddfc869f8a4948565554ead4db"
+  },
+  "outer_exactly_once_per_protocol": true,
+  "test_independent_of_feature_choice_in_code": true,
+  "matching_y_rows_checked_in_paired_bootstrap": true,
+  "Ridge_XGB_hyperparameters_fixed": true,
+  "split_details": [
+    {
+      "protocol": "product_scaffold",
+      "fold": 1,
+      "train_size": 3701,
+      "test_size": 926,
+      "train_B": 3297,
+      "test_B": 821,
+      "train_B2": 3287,
+      "test_B2": 820,
+      "train_id_sha256": "4d52086d5156f923c220dde2338a4dba2ce86514c19e4702fc4a4cdc4bfa290f",
+      "test_id_sha256": "da2a6b63a3cb8409e681dc6dfd93787e8e0dea3f4e3b441baff19930d0eacbda",
+      "split_sha256": "8deab4695f519ca17a20d9486e5f4330829eb430bcaf88ed12a8c594abdf171a",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2775,
+          "valid_rows": 926,
+          "fit_id_sha256": "7782609b3267cd182bd2c8a76a5ae0c388e0c094ec037b88a72202aaaf23349a",
+          "valid_id_sha256": "832f96d06cef911873424b3037aae1fdb2e214bd19aa33b77ab21ea8eebdd5e9",
+          "fit_B": 2476,
+          "valid_B": 821,
+          "fit_B2": 2467,
+          "valid_B2": 820,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "8cf2d633172d158f11eeff81ca18ac796b8437c0a86f0e25a664c121849a673d",
+          "valid_id_sha256": "3b52254600f076bba6ef63970c7f9f75759071f3be38655fc67b1e030e9b63f6",
+          "fit_B": 2459,
+          "valid_B": 838,
+          "fit_B2": 2453,
+          "valid_B2": 834,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "2dcfa044c7034da9dbed09769fe13391f5bb07a709ce4823ff3a0f238a3a0ecc",
+          "valid_id_sha256": "44bf11223814a95eb8efe750ea6b80f1a67bc6a4d96d33057fe3f8c907138c35",
+          "fit_B": 2507,
+          "valid_B": 790,
+          "fit_B2": 2500,
+          "valid_B2": 787,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "5612df808cccd2c515652c7c2981714151e38160047e6a9229a4ee6225efa6c7",
+          "valid_id_sha256": "b9d35fb3f36721a8394edbe32056d6f3980a8b062349aaa8c92e905ccb5e8821",
+          "fit_B": 2449,
+          "valid_B": 848,
+          "fit_B2": 2441,
+          "valid_B2": 846,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 879,
+        "fixed_fallback": 45,
+        "learned_reverse_fixed": 2
+      }
+    },
+    {
+      "protocol": "product_scaffold",
+      "fold": 2,
+      "train_size": 3701,
+      "test_size": 926,
+      "train_B": 3323,
+      "test_B": 795,
+      "train_B2": 3316,
+      "test_B2": 791,
+      "train_id_sha256": "cb09dc32be41efe81fb84aa454d1f682c81da7f3df3bd172540b2dadf31ebdd4",
+      "test_id_sha256": "eb341a20114293fdd7d8b989efde503dce4db5c1bf46f4f4ace7f352f9bf5481",
+      "split_sha256": "afaa041589d299ee9e2620d36d3c07c61287c1e79c9f753332fea166e897c165",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2775,
+          "valid_rows": 926,
+          "fit_id_sha256": "851ed351fcc071ab17aa74068cff562a022c52c289a9589387302fc8fe850bef",
+          "valid_id_sha256": "b7dfb4eac53d2b5cd2514a37deb34697ae338b5eef9483879f0fd2de4db4003f",
+          "fit_B": 2485,
+          "valid_B": 838,
+          "fit_B2": 2479,
+          "valid_B2": 837,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "723eb4ba37ecf5916d0f73718fe01de4fdbcb3f7c1473916c8637ab31001ae4b",
+          "valid_id_sha256": "68ef88aa5f9b15319bfe60a7b0cb821395819bb2c37bdba36ce89ad86d70806c",
+          "fit_B": 2498,
+          "valid_B": 825,
+          "fit_B2": 2495,
+          "valid_B2": 821,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "724e4cdbc1d900f314a01ce3e67dd1ed9eff4d13068928cc074452e85c58f1e2",
+          "valid_id_sha256": "9099b4f2607e016321b4a892a741982894381e1af8dcf507b90d901d024cbac9",
+          "fit_B": 2502,
+          "valid_B": 821,
+          "fit_B2": 2495,
+          "valid_B2": 821,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2776,
+          "valid_rows": 925,
+          "fit_id_sha256": "a0be42935b8c1aefb0194d13b098b9478a23cafc6e8a547fbfd6b66e35a733f9",
+          "valid_id_sha256": "6a5ab532d13a85d90f8079f00e48f908131d2bef8f32029c970544a3e161f635",
+          "fit_B": 2484,
+          "valid_B": 839,
+          "fit_B2": 2479,
+          "valid_B2": 837,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 880,
+        "fixed_fallback": 45,
+        "learned_reverse_fixed": 1
+      }
+    },
+    {
+      "protocol": "product_scaffold",
+      "fold": 3,
+      "train_size": 3702,
+      "test_size": 925,
+      "train_B": 3303,
+      "test_B": 815,
+      "train_B2": 3293,
+      "test_B2": 814,
+      "train_id_sha256": "d3b4f1aad3eb3cb664afce7db77350c62cfb06098df63a7f4a08d404c3b61cb3",
+      "test_id_sha256": "0684c6370411c2d5594a032c9f62fe87ac60f4af2b3a680c6cebafdfd55218a6",
+      "split_sha256": "ed4f5ddbbec0b101bebcb1d0e9211e6d3a9e531feb87e509551937d849125bf8",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "d99bf2d5953cdc5186bacf823bf4d954865532b65d381266c850820680ce46ae",
+          "valid_id_sha256": "9f14c8be7251619d89d50cbce008eef0c99890abf4cb8b1c182a246fe62fdacc",
+          "fit_B": 2469,
+          "valid_B": 834,
+          "fit_B2": 2462,
+          "valid_B2": 831,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "e784b98883798b143992804e45910508e1fcbcf9992b5518cf9b97f4f636f3ff",
+          "valid_id_sha256": "2bfae697af66f59745496d829fff05568bbddf41fc2455060f4434cf7003fe22",
+          "fit_B": 2458,
+          "valid_B": 845,
+          "fit_B2": 2450,
+          "valid_B2": 843,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "739217c9d713d2d207ccc98fb88a7ecad7846c7a82d22d762899bc72fd886191",
+          "valid_id_sha256": "aff6bbecd00fcf8495da646bd22a441892f3beb310932f263451b071f85106b9",
+          "fit_B": 2515,
+          "valid_B": 788,
+          "fit_B2": 2506,
+          "valid_B2": 787,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "54f5de6c76e9b13b156206e0fb62a955cea99479b14f3520774db3a0e8289135",
+          "valid_id_sha256": "2e89f8085a97a3ec71bc160970f9685fb957d438ce9cdecd0383db1b1b1dcc45",
+          "fit_B": 2467,
+          "valid_B": 836,
+          "fit_B2": 2461,
+          "valid_B2": 832,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 903,
+        "fixed_fallback": 22
+      }
+    },
+    {
+      "protocol": "product_scaffold",
+      "fold": 4,
+      "train_size": 3702,
+      "test_size": 925,
+      "train_B": 3259,
+      "test_B": 859,
+      "train_B2": 3249,
+      "test_B2": 858,
+      "train_id_sha256": "275e48444ab970d9ba1647ba4fb53e588979687c9930f99c90a0bc9f7586dab6",
+      "test_id_sha256": "69c4510a4db5a3190b1fd19bbfffbfa11383a8d6f4ff6c62cc28fe687d40b3df",
+      "split_sha256": "c954505525bea57391ab90b23dbf559cd8536c768ad53dc69df63b83701d0ff7",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "a6c2565c0ba21219cbd2b982d4c38858ada16e0e5c71f1fae155df638da2f013",
+          "valid_id_sha256": "10eae78d5dad976d0547710b7b403611ff7df440a95eaba89d8c1a9c13d7ba68",
+          "fit_B": 2424,
+          "valid_B": 835,
+          "fit_B2": 2415,
+          "valid_B2": 834,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "9fa42b2521f750affd1e349f1aba7b61ad1fd9696f8b8891a0cf32d25ed9b575",
+          "valid_id_sha256": "007d7872b116cff6079ff639388dc19c875347e105242380503818e8ce4e0f29",
+          "fit_B": 2500,
+          "valid_B": 759,
+          "fit_B2": 2493,
+          "valid_B2": 756,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "191744ffa03b370d7aa947e2d94f750139feceac32a7661951d0af6df2a2f9f7",
+          "valid_id_sha256": "8374ebca7cd279c538ac8161d2c4e8f06ee291c0ff89862d1a37ac44134c63b7",
+          "fit_B": 2448,
+          "valid_B": 811,
+          "fit_B2": 2438,
+          "valid_B2": 811,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "04d2acc2274fea358043af5673097e41d0eeabbf284b9cd618e8aeb8db311e32",
+          "valid_id_sha256": "c6b302ca8cda48c674075c6876a222c9cf45b3f8d4dffb8119baed2badc9856c",
+          "fit_B": 2405,
+          "valid_B": 854,
+          "fit_B2": 2401,
+          "valid_B2": 848,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 903,
+        "fixed_fallback": 22
+      }
+    },
+    {
+      "protocol": "product_scaffold",
+      "fold": 5,
+      "train_size": 3702,
+      "test_size": 925,
+      "train_B": 3290,
+      "test_B": 828,
+      "train_B2": 3283,
+      "test_B2": 824,
+      "train_id_sha256": "98ed276d38403a095dfbfcdf032e3994e9d30da70032f4d0ef8569fe88c4d028",
+      "test_id_sha256": "c525662a4c2397e7aad98400fc8b5acb73e4591b51485cf274cef8a07f9abc56",
+      "split_sha256": "90d3200a984ff70af39f928b293ae4ec602875fca1b13844e9501ea602723e2d",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "7c7effda1b41484b27fe758379703c8705e551672efaeb4c46c2ce09a53e7ebf",
+          "valid_id_sha256": "dd83f7def5d9efff24f848b2a0e24f8e81ef3fda62df39c0a1f630811bcbd46b",
+          "fit_B": 2469,
+          "valid_B": 821,
+          "fit_B2": 2462,
+          "valid_B2": 821,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2776,
+          "valid_rows": 926,
+          "fit_id_sha256": "2766c2ad83ae297ad4e6264fbf719200b4e0900e277f0cbd1c79258e06487bf9",
+          "valid_id_sha256": "dd6d4982c5e841f65b396f92a586957de95d3dc0e1291838d3fd43194bd9bbb3",
+          "fit_B": 2492,
+          "valid_B": 798,
+          "fit_B2": 2488,
+          "valid_B2": 795,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "e22462bcdc82be091c232ba57dceba4dea666f6d459be0b0f77382552e6be14e",
+          "valid_id_sha256": "8f21deca0cd96ec8f6642482355bda2368a026f7cff3e79f83be74b30b1cd9e1",
+          "fit_B": 2441,
+          "valid_B": 849,
+          "fit_B2": 2435,
+          "valid_B2": 848,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2777,
+          "valid_rows": 925,
+          "fit_id_sha256": "9605ec9813c5704959c7b51cd788fb745e70a3bbd5b69a54109c4bc2c2dc2812",
+          "valid_id_sha256": "313b6643d226e1e13a70f70ff74e79b2bbd370ced91a562ae268531e1cbe1d01",
+          "fit_B": 2468,
+          "valid_B": 822,
+          "fit_B2": 2464,
+          "valid_B2": 819,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 895,
+        "fixed_fallback": 30
+      }
+    },
+    {
+      "protocol": "boryl_unseen",
+      "fold": 1,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3272,
+      "test_B": 843,
+      "train_B2": 3262,
+      "test_B2": 842,
+      "train_id_sha256": "ac3a7e44bb5ca82ea8e5676e75b5ff129d0afc0ffcedfbe63381e564468c4e1f",
+      "test_id_sha256": "c21649d6edf5a1f46d000439d642d4c021b5861dae366eb8ba30fad619df1547",
+      "split_sha256": "9593cc7b4f44cf46d12d97d8bfc39e6aa63f6f4768e913efc07d43def758c904",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "d93a641fba05c060b76b8acf817e04e6fe2b65a2165277fc32acbba387dfbe8f",
+          "valid_id_sha256": "4e26be590a05d3e869dd69f4e791ed56b88a238f317140cbd33d2e910b41e128",
+          "fit_B": 2441,
+          "valid_B": 831,
+          "fit_B2": 2433,
+          "valid_B2": 829,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "3035254db237492da2a67031484e330933d5103380a8c2f0fd034a82b4534bfd",
+          "valid_id_sha256": "0fd64ca8ebbbcc564cf1f806f79fbeb10763aeee804596ebe3c27676181bf6b3",
+          "fit_B": 2424,
+          "valid_B": 848,
+          "fit_B2": 2418,
+          "valid_B2": 844,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "a9cd96720cf06e4e845ff2df2badecf3090b8d96181062ddb95946390dcc5147",
+          "valid_id_sha256": "577cbde23db6c32f3ea284b9aca8a661e01b9327a82e18992e073cf6687c8afc",
+          "fit_B": 2467,
+          "valid_B": 805,
+          "fit_B2": 2458,
+          "valid_B2": 804,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "08159bb8c1cacac48f90bd82dcdfadfab5bebf6e8a947fa3c51f75c854223b5f",
+          "valid_id_sha256": "c99c532a048c619840dd0901fcdee8e92760a9fa0d4065a441da12c45c250a2b",
+          "fit_B": 2484,
+          "valid_B": 788,
+          "fit_B2": 2477,
+          "valid_B2": 785,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 895,
+        "fixed_fallback": 30
+      }
+    },
+    {
+      "protocol": "boryl_unseen",
+      "fold": 2,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3274,
+      "test_B": 841,
+      "train_B2": 3264,
+      "test_B2": 840,
+      "train_id_sha256": "3a09f60e22f7f487ed3a39a0d269a0de4af3cbea56f3ed768728b9f6f76b97d9",
+      "test_id_sha256": "862b6cd3accd86086253b0f624ccf553c64d5f72fa4945af2dec2457ecbed9b6",
+      "split_sha256": "8516f4b053251658e1a9acd56adcbf205e3a8124d2d30d1405b6a7a0e61f4ae8",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "1ad5507bb391d74af7693369cf77a154822708d047331c460035443b8728b735",
+          "valid_id_sha256": "e12f0c8a66ade2dab03958181ad3e115f8302d64b9ce74887fba9812a39f04d5",
+          "fit_B": 2421,
+          "valid_B": 853,
+          "fit_B2": 2413,
+          "valid_B2": 851,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "974b7e4e3cb789c912ce5c7815a73e4a0f95bde3d346c479050a997643be2399",
+          "valid_id_sha256": "29ec84d0cbd6b53dafa6195c4d352e89ce3abf5b79747ddc0fec33c032201ec1",
+          "fit_B": 2504,
+          "valid_B": 770,
+          "fit_B2": 2498,
+          "valid_B2": 766,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "b51be341b0959bbb19ebe48f8deb1e63174782130cf4ec2d09ef1169f83a0968",
+          "valid_id_sha256": "9f7e938c281c416b0841ff080aba4ab13779dcda24fa04d5df29f47689f5296e",
+          "fit_B": 2414,
+          "valid_B": 860,
+          "fit_B2": 2404,
+          "valid_B2": 860,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "b48c89e1332e6bc8c2b4789aa4f7a13f10a2c987762f4403426006b99b09583f",
+          "valid_id_sha256": "014b1e2f6c28117af234f0aa91822c52da75da3167a43e0e085c8301793d3af7",
+          "fit_B": 2483,
+          "valid_B": 791,
+          "fit_B2": 2477,
+          "valid_B2": 787,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 886,
+        "fixed_fallback": 39
+      }
+    },
+    {
+      "protocol": "boryl_unseen",
+      "fold": 3,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3302,
+      "test_B": 813,
+      "train_B2": 3294,
+      "test_B2": 810,
+      "train_id_sha256": "6089f1cd1f5424ad1ad086d5886ea2ada9f2ada5c229cf432333b11bad977d24",
+      "test_id_sha256": "ae7a51903ba1e028652825be0b7a01293e076909606cb2685d41b797984f452c",
+      "split_sha256": "7cee5a88d29b21733d1ae86f5a6ff8dae2ebd23dc15aba403f86b5714ee02fbd",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "d8a8e17fb8633308cabe097c74710be06eee9c7f1e72966fc6d81b8729e9653f",
+          "valid_id_sha256": "201ea9c4428e034f2b16e245b82a38f82acba234634f7b58f126694e8edd8bdc",
+          "fit_B": 2461,
+          "valid_B": 841,
+          "fit_B2": 2453,
+          "valid_B2": 841,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "d7b883571f5af9c02d7457bbeb745b84d6efdccf9dd6684ae3fa6bf16d1ff192",
+          "valid_id_sha256": "f1f5dd84f2034853e780998c92d8601379564ced1f96f9c96c411a750fb45805",
+          "fit_B": 2471,
+          "valid_B": 831,
+          "fit_B2": 2464,
+          "valid_B2": 830,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "754b4ef01aed5364c5dc1be54ba3423f82655e57075a4ef634c9db2b3e4e432f",
+          "valid_id_sha256": "aa8cfff0668f283999c7f888eee7f7969325279c7720807849c44f90399f321f",
+          "fit_B": 2455,
+          "valid_B": 847,
+          "fit_B2": 2449,
+          "valid_B2": 845,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "dd45c157db5500f55a4be7a786805bdc17601712a45f4e655e94317bed3be67c",
+          "valid_id_sha256": "185377e20dc528532ee79133ad459c7debd75cc7330a5605eda97dfbb555f6f5",
+          "fit_B": 2519,
+          "valid_B": 783,
+          "fit_B2": 2516,
+          "valid_B2": 778,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 886,
+        "fixed_fallback": 39
+      }
+    },
+    {
+      "protocol": "boryl_unseen",
+      "fold": 4,
+      "train_size": 3699,
+      "test_size": 924,
+      "train_B": 3263,
+      "test_B": 852,
+      "train_B2": 3254,
+      "test_B2": 850,
+      "train_id_sha256": "10ed074a086f21e215829f04455242477d66c47e971f7943c8d336edbf70345a",
+      "test_id_sha256": "4f5dcfa5984deb3d59d0ec54e413c78ce9645e1572c4ce18ec73fe748065f181",
+      "split_sha256": "18a96786583f693066fe8a83b794ac3af1d4af393b711cc16c1e8608111f82be",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "52597f1d5218cb503d4dce73ce572087b9df70ef1c5109f8294e498499193b42",
+          "valid_id_sha256": "4ea1b77d32e594dcf917ec469bbfab37c55a2eca8628172c860a713ffb70a62b",
+          "fit_B": 2437,
+          "valid_B": 826,
+          "fit_B2": 2429,
+          "valid_B2": 825,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "5ec10900138077ce07777485479ed33f981750fbcf8853e39ac247e6b35a72c1",
+          "valid_id_sha256": "35c1dc28ada0ffb6da74f37ef02c564de85f074e8c259c3136ed6a7195e56ef8",
+          "fit_B": 2445,
+          "valid_B": 818,
+          "fit_B2": 2437,
+          "valid_B2": 817,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "9ea00534645ae957589b289bce1ee0e01c09b5ab35ec0ce8a2da7f3dc46757c7",
+          "valid_id_sha256": "522b7567d4943f23d6a52b5583efca61209350bc0f9c188ebbefe3f928a98716",
+          "fit_B": 2426,
+          "valid_B": 837,
+          "fit_B2": 2420,
+          "valid_B2": 834,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2775,
+          "valid_rows": 924,
+          "fit_id_sha256": "dd93cbc4333b0f0fc98058a6c8eaccd95a98fe6d78e52fe0d9cdddf689d00911",
+          "valid_id_sha256": "2fdc6248639e01ce6765e8efa919335da606c23e23081179d29e066a472dc1f0",
+          "fit_B": 2481,
+          "valid_B": 782,
+          "fit_B2": 2476,
+          "valid_B2": 778,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 902,
+        "fixed_fallback": 22
+      }
+    },
+    {
+      "protocol": "boryl_unseen",
+      "fold": 5,
+      "train_size": 3699,
+      "test_size": 924,
+      "train_B": 3349,
+      "test_B": 766,
+      "train_B2": 3342,
+      "test_B2": 762,
+      "train_id_sha256": "b0d1688b3c2c305e76d67718000b78b428ce4e92b8f3e6950dfda6d25b4f4f59",
+      "test_id_sha256": "0ec247a6495f39b7a66df2a8bc63484bde3c83c9d2d72789ebe87bd5198b5c7e",
+      "split_sha256": "58c84f930f8b70ae798e806851997e7cd05ef053e304cf98be77080d8e03d330",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "565d387868147e8666e930c9b7971d7894e9eb40dcc76e60782f982ee8076006",
+          "valid_id_sha256": "d9546af184751b7cfcd28a35cd0f6749bbbc4dc4c8929af0495319f471827b62",
+          "fit_B": 2507,
+          "valid_B": 842,
+          "fit_B2": 2500,
+          "valid_B2": 842,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "b3d0d2c54c884a60a9ad5c98dc9bf63494ab0f726233cacc23670dfa6f3b8276",
+          "valid_id_sha256": "3491298e8f860062b23f78bb5fa1f82c0beb27f3612e89b0148c497be026c8f5",
+          "fit_B": 2540,
+          "valid_B": 809,
+          "fit_B2": 2535,
+          "valid_B2": 807,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "f3b1ac63228524e8e03d831e9904fb169aedbbe0b8d3265d18ae5e09cafe4573",
+          "valid_id_sha256": "767a2b76feb4f5c3990bf462807c28efd333a32931cc5ccd7fba797e549841cd",
+          "fit_B": 2507,
+          "valid_B": 842,
+          "fit_B2": 2505,
+          "valid_B2": 837,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2775,
+          "valid_rows": 924,
+          "fit_id_sha256": "01d620d1d6cf2871cbba957adc72102c3c70cd64ed86f47e376feb8606aa78ac",
+          "valid_id_sha256": "99aa69580102ffab4f7cd9254452ed8c4a2414dd34087af361244df093c9125a",
+          "fit_B": 2493,
+          "valid_B": 856,
+          "fit_B2": 2486,
+          "valid_B2": 856,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 891,
+        "fixed_fallback": 33
+      }
+    },
+    {
+      "protocol": "leaving_unseen",
+      "fold": 1,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3294,
+      "test_B": 821,
+      "train_B2": 3285,
+      "test_B2": 819,
+      "train_id_sha256": "043b4b9ae2a85e1e734427d6ff9b4675e05770c64383e6c11273b7d473fee915",
+      "test_id_sha256": "98b2e6c2a814f7a8c3d7e5edf12e1a752bc967ce0f10bebdaf5db18edf01d281",
+      "split_sha256": "45e0ae0a52ef316c9294388bc9f06577ad6ae0e0506372f72eeed2fb7f4b62f8",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "54129e8dfb2643becdc185209d8814404cee2ea0fd017ea9492e837f9ffabb13",
+          "valid_id_sha256": "180e1f7974971321408c582d7002aed3782040c75332da24eaa81319ff6a6a6d",
+          "fit_B": 2462,
+          "valid_B": 832,
+          "fit_B2": 2453,
+          "valid_B2": 832,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "faa16cf4b4c9baa6f27dd31cf837d1df073e8e2a63e1a2c7bf96bf6b208ed443",
+          "valid_id_sha256": "c394b3f92328649fdcfe8b180b7fb2a4933822a93853bc556c8a6f7095bb4f6d",
+          "fit_B": 2476,
+          "valid_B": 818,
+          "fit_B2": 2468,
+          "valid_B2": 817,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "92f8231e7fd7798cc945988e51ab76542bb7d38d50b0a7a7e33610fb12125042",
+          "valid_id_sha256": "8684c1b0ac52aa497d8a7483662e9c0249b9bbb25f677ca4f948229d6b2b0785",
+          "fit_B": 2491,
+          "valid_B": 803,
+          "fit_B2": 2482,
+          "valid_B2": 803,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "17cf17762a4ced14799d85dec2d21bea7c232845c53282c1f87568d9e80f69d1",
+          "valid_id_sha256": "3c0863e72e699ee013137cf3903542cbaa525299fd7bfc9b62d6e55da95207d4",
+          "fit_B": 2453,
+          "valid_B": 841,
+          "fit_B2": 2452,
+          "valid_B2": 833,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 897,
+        "fixed_fallback": 28
+      }
+    },
+    {
+      "protocol": "leaving_unseen",
+      "fold": 2,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3288,
+      "test_B": 827,
+      "train_B2": 3278,
+      "test_B2": 826,
+      "train_id_sha256": "1ccbe6db38cccbb669267b7db185fc98bdf581947223b92cb23bf8684001eb97",
+      "test_id_sha256": "dffdb5179e0731d5b3b0a0fdfb252718c37f01aed0783b2920fc1f4e98d11462",
+      "split_sha256": "dfb1419fe87989328721790cbe22e39b3d492eefdb3de49843d9fece2197d496",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "49b17b2bfcc983025d090b1fa3c799b55e3294a4a4f9fa1e57fe73c02bb9335b",
+          "valid_id_sha256": "adc06972c9f83b1fdb80f07d5ff2d60ffe955ba4ed741b3f857a0d78dd984f3b",
+          "fit_B": 2465,
+          "valid_B": 823,
+          "fit_B2": 2456,
+          "valid_B2": 822,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "c80bd595256ca7255119fd69de6e69e55432f0c193a847c33048384398f78dc2",
+          "valid_id_sha256": "72c2be6811006e7c467a5f16b08a0d19f072208b3e9aa975a9c1b2b967412bf5",
+          "fit_B": 2482,
+          "valid_B": 806,
+          "fit_B2": 2475,
+          "valid_B2": 803,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "fff6e39ca5e9a0f75b575c933c78bf5c4214869bc22ffc9d6ba849b995f82628",
+          "valid_id_sha256": "a064a4142fad26c510eea804e378ae6560a8927b452df3a5e1e719cd4d7de51f",
+          "fit_B": 2452,
+          "valid_B": 836,
+          "fit_B2": 2442,
+          "valid_B2": 836,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "fc5357631d45aea3c175ee3f7deb9a9a3bdcfcc7c530f0cdbace45a69bf0785a",
+          "valid_id_sha256": "91f409d2871645ab0db08519b80c7bcbaceb6fdeabbe71b2e05165188f641ae3",
+          "fit_B": 2465,
+          "valid_B": 823,
+          "fit_B2": 2461,
+          "valid_B2": 817,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 891,
+        "fixed_fallback": 34
+      }
+    },
+    {
+      "protocol": "leaving_unseen",
+      "fold": 3,
+      "train_size": 3698,
+      "test_size": 925,
+      "train_B": 3274,
+      "test_B": 841,
+      "train_B2": 3266,
+      "test_B2": 838,
+      "train_id_sha256": "495b347887741b52dcffd0c6fb817e5ceedfa82d8d95094a3812ecad67215db3",
+      "test_id_sha256": "9a9313037beaa8473295518f013be24052dd1ad64c0a5bba23d396c81ae8f731",
+      "split_sha256": "35211b1818878e3a655f8ec9714d7d550af8335acceceaba2230b200688cfe04",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "f6e94c5401ef5d30c1dd75acb9b07804fc4d6285e529c815b9059da9a8251a36",
+          "valid_id_sha256": "24ae9103c25d76e996ef8ac49631b89cae79d8028462a8a2d1ffbc07b68cced4",
+          "fit_B": 2446,
+          "valid_B": 828,
+          "fit_B2": 2438,
+          "valid_B2": 828,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2773,
+          "valid_rows": 925,
+          "fit_id_sha256": "88313e66055698a27e7758773b5f0ab2f4a95c1ab2d65397de824cc11cf3faba",
+          "valid_id_sha256": "615e4d148bdeeb26ced965a8c0cf4d64f5c9517c636c54b18892d14497c5f958",
+          "fit_B": 2450,
+          "valid_B": 824,
+          "fit_B2": 2442,
+          "valid_B2": 824,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "95f6d2d05f7e579441084d8414c643632f9cd02883acfb91f7d0102e18ac4d93",
+          "valid_id_sha256": "be3b0171ae538be73a95d45eadb0a558e9b87707003f0df5386f3da3161be633",
+          "fit_B": 2460,
+          "valid_B": 814,
+          "fit_B2": 2455,
+          "valid_B2": 811,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2774,
+          "valid_rows": 924,
+          "fit_id_sha256": "489f54750ec94f21ee3d2be36ec3b20acf5a8cf9cde9d08c022c81f961155b3b",
+          "valid_id_sha256": "292458c168498772c4b5c85f006a6d542a8a6e586c322b5b7bae4d5908aba474",
+          "fit_B": 2466,
+          "valid_B": 808,
+          "fit_B2": 2463,
+          "valid_B2": 803,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 903,
+        "fixed_fallback": 22
+      }
+    },
+    {
+      "protocol": "leaving_unseen",
+      "fold": 4,
+      "train_size": 3699,
+      "test_size": 924,
+      "train_B": 3303,
+      "test_B": 812,
+      "train_B2": 3292,
+      "test_B2": 812,
+      "train_id_sha256": "c689a3bf25123e686f72c082ef4b3efb4a30c4304c44306d7a984d95bf0c7cd8",
+      "test_id_sha256": "b7b0215090318df8ee184ee70f29f6fde31ca17c6a9cd92ef21db2c9368461ff",
+      "split_sha256": "a688a83d075ed762c6efd6a08fa7ebc48cd1dbb9b649c87851404810f80b0b77",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "8614c780f7f35bf43c1a6526041a38c13c394af3dd362fa47c612b9963cdaa3b",
+          "valid_id_sha256": "73f7224c0037e9fd11a3af65e784dfc422066776efa1c0abbbb03ad7d4f69666",
+          "fit_B": 2486,
+          "valid_B": 817,
+          "fit_B2": 2477,
+          "valid_B2": 815,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "539fb0bed5875cb51b9c2c1b9d0f80df621d62bb3ccaae74d0f6021f406ad00c",
+          "valid_id_sha256": "18461477714c0ba158c453c2f159f5f345acc8bc5caeedd46b64b42551aa5cc9",
+          "fit_B": 2483,
+          "valid_B": 820,
+          "fit_B2": 2474,
+          "valid_B2": 818,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "e79837d37c14d7da63b04bb00f2bfc67523ece88dbde8d300d829a044abcdd16",
+          "valid_id_sha256": "0c6ae768db715239d39fc4e8e9e3fac5e4bcebce1910aae15f6ef4728fa76348",
+          "fit_B": 2449,
+          "valid_B": 854,
+          "fit_B2": 2439,
+          "valid_B2": 853,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2775,
+          "valid_rows": 924,
+          "fit_id_sha256": "44ef22a766f48b68add11818646aa43636d75a1549f4a6dbcfe11253edc0a6d3",
+          "valid_id_sha256": "88134b858a04d28a3841073200fd86631293037162a5d4c13ff7ebb77e42f3a6",
+          "fit_B": 2491,
+          "valid_B": 812,
+          "fit_B2": 2486,
+          "valid_B2": 806,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 888,
+        "fixed_fallback": 36
+      }
+    },
+    {
+      "protocol": "leaving_unseen",
+      "fold": 5,
+      "train_size": 3699,
+      "test_size": 924,
+      "train_B": 3301,
+      "test_B": 814,
+      "train_B2": 3295,
+      "test_B2": 809,
+      "train_id_sha256": "1419f0152d7a8ce029c3878f27ec3c119d85bf7b1498442feb6ef861d8a77470",
+      "test_id_sha256": "b787ccff849a22f3ea1339b82c441324cdaa0180f99fcb289f0a199ce800d1d1",
+      "split_sha256": "01058321f7483670a5acd398aff99bd0c3d1d85c625c791afca8eb4bf0e6a168",
+      "train_test_group_overlap": 0,
+      "train_test_row_overlap": 0,
+      "inner": [
+        {
+          "inner_fold": 1,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "bfe4678741df391acb70bd4830ccbf4b763881212d14d44489ab638763cb3ba4",
+          "valid_id_sha256": "01ab221b26835ebb58899add3fda481a577ecc499c17a5193f5d1b5e18681376",
+          "fit_B": 2478,
+          "valid_B": 823,
+          "fit_B2": 2476,
+          "valid_B2": 819,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 2,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "f05d0da10061fa38caed94313d6f9bc152995709b36238f16f140c40cac56ee0",
+          "valid_id_sha256": "73a815b4a76f485c28cbb475a8be9e7c186571458bc8d6b648582c2f8a76d18d",
+          "fit_B": 2459,
+          "valid_B": 842,
+          "fit_B2": 2453,
+          "valid_B2": 842,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 3,
+          "fit_rows": 2774,
+          "valid_rows": 925,
+          "fit_id_sha256": "86e4daf073331f3fbca8f03d0ba121fcffd694be8d61c2cdbef31a9c94677058",
+          "valid_id_sha256": "90e70bc886796d901caf8a33bf4ddb887f839b43fe6fc4138363018322ef07c1",
+          "fit_B": 2477,
+          "valid_B": 824,
+          "fit_B2": 2472,
+          "valid_B2": 823,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        },
+        {
+          "inner_fold": 4,
+          "fit_rows": 2775,
+          "valid_rows": 924,
+          "fit_id_sha256": "38edd3d78d9d815ce4cd0b681951b87816ebd955a9c6e0c80a3d027e132b96b0",
+          "valid_id_sha256": "817642d1b38ff4ad3abb5919a6b6bc707e938d415e84ccc4d6384a3c41e9701f",
+          "fit_B": 2489,
+          "valid_B": 812,
+          "fit_B2": 2484,
+          "valid_B2": 811,
+          "group_overlap": 0,
+          "outer_test_overlap": 0
+        }
+      ],
+      "test_role_provenance": {
+        "learned_agrees_fixed": 881,
+        "fixed_fallback": 43
+      }
+    }
+  ]
+}

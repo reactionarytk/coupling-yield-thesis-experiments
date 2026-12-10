@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="656.39952pt" height="260.39952pt" viewBox="0 0 656.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T16:48:29.797897</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 260.39952
+L 656.39952 260.39952
+L 656.39952 -0
+L 0 -0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 36.935099 79.474061
+L 131.544786 79.474061
+Q 137.844786 79.474061 137.844786 73.174061
+L 137.844786 54.385718
+Q 137.844786 48.085718 131.544786 48.085718
+L 36.935099 48.085718
+Q 30.635099 48.085718 30.635099 54.385718
+L 30.635099 73.174061
+Q 30.635099 79.474061 36.935099 79.474061
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(42.974942 61.224311)">Suzuki1 + verified</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(36.935099 71.302343)">roles and descriptors</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 191.970755 79.474061
+L 310.34888 79.474061
+Q 316.64888 79.474061 316.64888 73.174061
+L 316.64888 54.385718
+Q 316.64888 48.085718 310.34888 48.085718
+L 191.970755 48.085718
+Q 185.670755 48.085718 185.670755 54.385718
+L 185.670755 73.174061
+Q 185.670755 79.474061 191.970755 79.474061
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(202.951458 61.224311)">4 grouped inner folds</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(191.970755 71.302343)">RF permutation &amp; stability</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_4">
+     <path d="M 404.396627 79.474061
+L 483.12272 79.474061
+Q 489.42272 79.474061 489.42272 73.174061
+L 489.42272 54.385718
+Q 489.42272 48.085718 483.12272 48.085718
+L 404.396627 48.085718
+Q 398.096627 48.085718 398.096627 54.385718
+L 398.096627 73.174061
+Q 398.096627 79.474061 404.396627 79.474061
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(404.396627 61.224311)">Incremental tests</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(404.997095 71.302343)">Ridge + XGBoost</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_5">
+     <path d="M 527.017082 172.953879
+L 604.462082 172.953879
+Q 610.762082 172.953879 610.762082 166.653879
+L 610.762082 147.865535
+Q 610.762082 141.565535 604.462082 141.565535
+L 527.017082 141.565535
+Q 520.717082 141.565535 520.717082 147.865535
+L 520.717082 166.653879
+Q 520.717082 172.953879 527.017082 172.953879
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(527.017082 154.704129)">Matched near/far</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(538.24177 164.78216)">site controls</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 349.302832 239.373749
+L 448.336582 239.373749
+Q 454.636582 239.373749 454.636582 233.073749
+L 454.636582 214.285406
+Q 454.636582 207.985406 448.336582 207.985406
+L 349.302832 207.985406
+Q 343.002832 207.985406 343.002832 214.285406
+L 343.002832 233.073749
+Q 343.002832 239.373749 349.302832 239.373749
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(349.302832 221.123999)">Limited subset search</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(353.897051 231.202031)">Freeze by outer fold</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_7">
+     <path d="M 127.569949 239.373749
+L 233.509792 239.373749
+Q 239.809792 239.373749 239.809792 233.073749
+L 239.809792 214.285406
+Q 239.809792 207.985406 233.509792 207.985406
+L 127.569949 207.985406
+Q 121.269949 207.985406 121.269949 214.285406
+L 121.269949 233.073749
+Q 121.269949 239.373749 127.569949 239.373749
+z
+" style="fill: #e8f2f7; stroke: #265981; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(127.569949 221.123999)">Outer E0–E8 evaluation</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #13314b" transform="translate(128.672449 231.202031)">paired group bootstrap</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 151.342466 63.77989
+Q 167.703691 63.77989 182.387865 63.77989
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 178.787865 61.97989
+L 182.387865 63.77989
+L 178.787865 65.57989
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 328.272878 63.77989
+Q 347.461318 63.77989 364.972707 63.77989
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 361.372707 61.97989
+L 364.972707 63.77989
+L 361.372707 65.57989
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 480.719199 92.103978
+Q 504.749916 110.520019 527.449514 127.915952
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 525.686996 124.297453
+L 527.449514 127.915952
+L 523.497204 127.154867
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 515.471475 177.262126
+Q 482.279927 190.46953 450.646601 203.056895
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 454.657012 203.398362
+L 450.646601 203.056895
+L 453.326021 200.053446
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 311.688695 223.679578
+Q 289.680195 223.679578 269.348746 223.679578
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 272.948746 225.479578
+L 269.348746 223.679578
+L 272.948746 221.879578
+" style="fill: none; stroke: #265981; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+</svg>

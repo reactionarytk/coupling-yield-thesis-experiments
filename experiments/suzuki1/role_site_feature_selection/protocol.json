@@ -1,0 +1,25 @@
+{
+  "protocol_version": "RSIFS-1.0",
+  "frozen_date": "2026-12-10",
+  "source_commit": "c929753faddccc648cfa419908213160816f35a6",
+  "seed": 524,
+  "protocols": ["product_scaffold", "boryl_unseen", "leaving_unseen"],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "splits": {"product_scaffold": "existing suzuki_role_split_manifest.csv by source row ID", "substrate": "GroupKFold on the respective fixed-role substrate; ambiguous roles excluded", "inner": "GroupKFold on the same structural group within outer train", "fit_role_template": "each fitting set only; inherited Chapter 2 fit/apply", "B": "both sites and primary matched wrong sites, bilateral successful xTB; equal per-property availability masks", "B2": "B with independent second wrong site in at least one role"},
+  "models": {
+    "ridge": {"alpha": 20, "solver": "lsqr"},
+    "xgb": {"n_estimators": 48, "max_depth": 3, "learning_rate": 0.1, "max_bin": 32, "colsample_bytree": 0.65, "tree_method": "hist", "objective": "reg:squarederror", "n_jobs": 1},
+    "rf": {"n_estimators": 100, "min_samples_leaf": 2, "max_features": 0.3, "n_jobs": 1}
+  },
+  "rf_rank": {"repeats": 10, "positive_inner_folds": 3, "min_mean_exclusive": 0, "max_numeric_groups": 8, "site_block_is_prespecified": true, "correlation_threshold": 0.90, "fold_near_zero_sd": 1e-8, "mdi_role": "supplementary, conventional E2 comparator"},
+  "pfi_permutation": {"row": "joint within value availability pattern; site block within role availability pattern", "entity": "within role, exact availability pattern, per-molecule or per-molecule-site-handle; mask fixed"},
+  "search": {"min_mean_mae_gain_pp": 0.05, "min_fold_wins": 3, "forward_rounds": 6, "backward_rounds": 2, "min_mean_pr_auc_gain": 0.002, "mask_only_control": "local/numeric value increment also measured against identical masks for candidate diagnostics"},
+  "site_control": {"primary": "non-symmetry-equivalent matched element/aromatic/ring; prioritize degree and handle, then nearest nonadjacent atom", "secondary": "non-symmetry-equivalent to correct and first when possible; same matching, prioritize degree and handle, then farthest; B2 reports true changed records", "keep_correct_cluster_fp_for_scalar_contrasts": true, "outer_diagnostic_budget": "one positive-ranked local quantitative candidate per predictor and fold, plus fixed local Morgan block"},
+  "random_trials": 10,
+  "bootstrap_repeats": 3000,
+  "primary_contrasts": {"H1": "E1-E6", "H2": "E0-E6", "H2_quantum": "SITE baseline minus SITE with the selected scalar columns", "H3": "E7-E6B; E7_alt-E6B2 sensitivity", "method": "E2-E6"},
+  "hypothesis_decision": "paired group intervals separately for all splits and predictors; diagnostic fold-varying candidate contrasts are exploratory",
+  "high_yield": {"threshold": 80, "top_fraction": 0.1, "selection_target": "inner AP / PR-AUC using yield ranks from models fit to all training labels", "fixed_budget": "same shortlist; up to six additions and two deletions"},
+  "publication": {"exclude": ["raw records", "record IDs", "per-record site indices", "OOF predictions", "molecular quantum files", "per-record split manifest"], "external_report_scope": "development-period structural generalization"}
+}

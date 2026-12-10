@@ -1,0 +1,152 @@
+﻿feature,role,physical_meaning,unit,level,site_required,method,source,availability_scope,coverage_n,reference_n,missing_fraction,status
+B.boryl_morgan,含硼侧,含硼底物整分子 Morgan,1024位,结构,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4627,4627,0,fixed
+B.leaving_morgan,离去侧,离去底物整分子 Morgan,1024位,结构,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4627,4627,0,fixed
+B.product_morgan,产物,指定目标产物整分子 Morgan,1024位,结构,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4627,4627,0,fixed
+B.reagent,条件,标准化试剂词条及缺失标识,二元,条件,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4627,4627,0,fixed
+B.catalyst,条件,催化剂 SMILES 规范化词条及缺失标识,二元,条件,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4620,4627,0.0015128593,fixed
+B.solvent,条件,溶剂 SMILES 规范化词条及缺失标识,二元,条件,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4582,4627,0.0097255241,fixed
+B.temperature,条件,温度中点、跨度与缺失、未解析、多值标识,°C/100及二元,条件,False,项目原有口径,phase2_inputs.py; source_cache.jsonl/suzuki1.csv,Suzuki1 全库；非空原始词条或可解析温度,4053,4627,0.12405446,fixed
+boryl.center_charge,boryl,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.center_charge,boryl,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.center_charge,boryl,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.near_charge_mean,boryl,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.near_charge_mean,boryl,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.near_charge_mean,boryl,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.near_charge_sd,boryl,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.near_charge_sd,boryl,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.near_charge_sd,boryl,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.bond_order_sum,boryl,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.bond_order_sum,boryl,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.bond_order_sum,boryl,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.bond_order_max,boryl,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.bond_order_max,boryl,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.bond_order_max,boryl,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.handle_charge,boryl,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.handle_charge,boryl,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.handle_charge,boryl,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.handle_order,boryl,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.handle_order,boryl,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.handle_order,boryl,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.near_length_mean,boryl,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.near_length_mean,boryl,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.near_length_mean,boryl,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.near_length_sd,boryl,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.near_length_sd,boryl,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.near_length_sd,boryl,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.angle_mean,boryl,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.angle_mean,boryl,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.angle_mean,boryl,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.angle_sd,boryl,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.angle_sd,boryl,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.angle_sd,boryl,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.handle_length,boryl,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.handle_length,boryl,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.handle_length,boryl,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.handle_angle_mean,boryl,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.handle_angle_mean,boryl,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.handle_angle_mean,boryl,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.buried_volume,boryl,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.buried_volume,boryl,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.buried_volume,boryl,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.legacy_handle_angle_mean,boryl,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.legacy_handle_angle_mean,boryl,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.legacy_handle_angle_mean,boryl,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.legacy_handle_angle_sd,boryl,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.legacy_handle_angle_sd,boryl,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.legacy_handle_angle_sd,boryl,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.center_plane_distance,boryl,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4455,4627,0.037173114,candidate
+boryl.center_plane_distance,boryl,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4452,4623,0.036988968,candidate
+boryl.center_plane_distance,boryl,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4452,4623,0.036988968,candidate
+boryl.sterimol_bmax,boryl,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+boryl.sterimol_bmax,boryl,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+boryl.sterimol_bmax,boryl,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+boryl.homo_ev,boryl,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4587,4627,0.0086449103,candidate
+boryl.homo_ev,boryl,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4584,4623,0.0084360805,candidate
+boryl.homo_ev,boryl,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4584,4623,0.0084360805,candidate
+boryl.lumo_ev,boryl,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4587,4627,0.0086449103,candidate
+boryl.lumo_ev,boryl,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4584,4623,0.0084360805,candidate
+boryl.lumo_ev,boryl,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4584,4623,0.0084360805,candidate
+boryl.gap_ev,boryl,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4587,4627,0.0086449103,candidate
+boryl.gap_ev,boryl,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4584,4623,0.0084360805,candidate
+boryl.gap_ev,boryl,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4584,4623,0.0084360805,candidate
+boryl.dipole_debye,boryl,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4587,4627,0.0086449103,candidate
+boryl.dipole_debye,boryl,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4584,4623,0.0084360805,candidate
+boryl.dipole_debye,boryl,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4584,4623,0.0084360805,candidate
+boryl.heavy_asphericity,boryl,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4587,4627,0.0086449103,candidate
+boryl.heavy_asphericity,boryl,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4584,4623,0.0084360805,candidate
+boryl.heavy_asphericity,boryl,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4584,4623,0.0084360805,candidate
+leaving.center_charge,leaving,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.center_charge,leaving,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.center_charge,leaving,中心原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.near_charge_mean,leaving,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.near_charge_mean,leaving,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.near_charge_mean,leaving,邻接原子平均电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.near_charge_sd,leaving,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.near_charge_sd,leaving,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.near_charge_sd,leaving,邻接原子电荷标准差,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.bond_order_sum,leaving,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.bond_order_sum,leaving,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.bond_order_sum,leaving,邻接键 Wiberg 键级之和,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.bond_order_max,leaving,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.bond_order_max,leaving,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.bond_order_max,leaving,邻接键 Wiberg 键级最大值,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.handle_charge,leaving,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.handle_charge,leaving,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.handle_charge,leaving,柄原子电荷,e,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.handle_order,leaving,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.handle_order,leaving,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.handle_order,leaving,中心与柄原子的 Wiberg 键级,无量纲,成键中心或邻域,True,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.near_length_mean,leaving,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.near_length_mean,leaving,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.near_length_mean,leaving,中心邻接键长均值,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.near_length_sd,leaving,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.near_length_sd,leaving,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.near_length_sd,leaving,中心邻接键长标准差,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.angle_mean,leaving,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.angle_mean,leaving,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.angle_mean,leaving,邻接键角均值,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.angle_sd,leaving,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4456,4627,0.036956992,candidate
+leaving.angle_sd,leaving,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4453,4623,0.036772658,candidate
+leaving.angle_sd,leaving,邻接键角标准差,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4453,4623,0.036772658,candidate
+leaving.handle_length,leaving,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.handle_length,leaving,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.handle_length,leaving,中心与柄的键长,Å,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.handle_angle_mean,leaving,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.handle_angle_mean,leaving,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.handle_angle_mean,leaving,相对柄键的邻接夹角均值，隐式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.buried_volume,leaving,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.buried_volume,leaving,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.buried_volume,leaving,3.5 Å 球内体素占有比例,%,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.legacy_handle_angle_mean,leaving,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.legacy_handle_angle_mean,leaving,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.legacy_handle_angle_mean,leaving,相对柄键的邻接夹角均值，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.legacy_handle_angle_sd,leaving,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.legacy_handle_angle_sd,leaving,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.legacy_handle_angle_sd,leaving,相对柄键的邻接夹角标准差，显式氢口径,度,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.center_plane_distance,leaving,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.center_plane_distance,leaving,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.center_plane_distance,leaving,中心到邻原子局部平面的距离,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.sterimol_bmax,leaving,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4448,4627,0.038685974,candidate
+leaving.sterimol_bmax,leaving,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4445,4623,0.038503136,candidate
+leaving.sterimol_bmax,leaving,相对柄键轴的最大范德华横向半径,Å,成键中心或邻域,True,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4445,4623,0.038503136,candidate
+leaving.homo_ev,leaving,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4623,4627,0.00086449103,candidate
+leaving.homo_ev,leaving,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4619,4623,0.00086523902,candidate
+leaving.homo_ev,leaving,最高占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4619,4623,0.00086523902,candidate
+leaving.lumo_ev,leaving,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4623,4627,0.00086449103,candidate
+leaving.lumo_ev,leaving,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4619,4623,0.00086523902,candidate
+leaving.lumo_ev,leaving,最低未占据分子轨道能量,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4619,4623,0.00086523902,candidate
+leaving.gap_ev,leaving,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4623,4627,0.00086449103,candidate
+leaving.gap_ev,leaving,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4619,4623,0.00086523902,candidate
+leaving.gap_ev,leaving,LUMO 与 HOMO 的能量差,eV,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4619,4623,0.00086523902,candidate
+leaving.dipole_debye,leaving,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,product_scaffold,4623,4627,0.00086449103,candidate
+leaving.dipole_debye,leaving,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,boryl_unseen,4619,4623,0.00086523902,candidate
+leaving.dipole_debye,leaving,偶极矩大小,D,整分子,False,GFN2-xTB 单点,quantum_descriptors.py:local/parse_output; work/quantum_fusion/molecules/*.json,leaving_unseen,4619,4623,0.00086523902,candidate
+leaving.heavy_asphericity,leaving,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,product_scaffold,4623,4627,0.00086449103,candidate
+leaving.heavy_asphericity,leaving,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,boryl_unseen,4619,4623,0.00086523902,candidate
+leaving.heavy_asphericity,leaving,重原子坐标非球形度,无量纲,整分子,False,归档力场构象及历史几何描述,fusion_tabular.py:legacy_geometry; work/quantum_fusion/molecules/*.json,leaving_unseen,4619,4623,0.00086523902,candidate
+site_morgan,含硼侧、离去侧,核验成键中心半径2的手性 Morgan,1024位×2,局部块,True,Chapter 2 折内角色与模板核验 + RDKit rooted Morgan,cohort.py; phase2_features.py:rooted; source_cache.jsonl,product_scaffold,4456,4627,0.036956992,candidate
+site_morgan,含硼侧、离去侧,核验成键中心半径2的手性 Morgan,1024位×2,局部块,True,Chapter 2 折内角色与模板核验 + RDKit rooted Morgan,cohort.py; phase2_features.py:rooted; source_cache.jsonl,boryl_unseen,4453,4623,0.036772658,candidate
+site_morgan,含硼侧、离去侧,核验成键中心半径2的手性 Morgan,1024位×2,局部块,True,Chapter 2 折内角色与模板核验 + RDKit rooted Morgan,cohort.py; phase2_features.py:rooted; source_cache.jsonl,leaving_unseen,4453,4623,0.036772658,candidate
+availability_masks,两侧独立,每项数值有效性与两侧位点可用性,二元,辅助,False,有限值和已核验位点判断,chemistry.py; run.py,,4627,4627,0,control
+historical_DFT,按历史数据集,ORCA 电荷、能级及多极矩等,依各属性,历史外部对照,,历史 ORCA 工作流，当前无可核验的 Suzuki1 逐条映射产物,chapter-03/code/E03_01/suzuki_feature_validation/compute_unique_substrate_dft.py; chapter-03/results/site-and-feature-selection/,,0,4627,1,excluded_unmatched
+historical_reference_views,按历史实验,邻域半径、哈希尺寸和计数位的敏感性配置,按配置,局部结构,True,历史不同 Morgan 配置，主实验预设一个独立块以避免重复筛选相同物理内容,phase2_features.py:VIEWS; phase2_inputs.py:structure_matrix,,,,,reference_design
