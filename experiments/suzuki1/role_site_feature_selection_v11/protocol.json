@@ -1,0 +1,21 @@
+{
+  "version": "RSIFS-1.1",
+  "reference_commit": "0b24ac16db2e251b05369ea95b344d50f20edefd",
+  "seed": 524,
+  "outer": ["product_scaffold", "boryl_unseen", "leaving_unseen"],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "min_gain_pp": 0.05,
+  "min_wins": 3,
+  "bootstrap_repeats": 3000,
+  "ridge": {"alpha": 20, "solver": "lsqr"},
+  "xgb": {"trees": [48, 150, 300], "depths": [3, 5], "max_bin": 32, "colsample_bytree": 0.65, "learning_rate": 0.1, "objective": "reg:squarederror", "tree_method": "hist", "n_jobs": 1, "tuning": "pooled equally over inner-fold MAE for B0 and B1 under base-only and all-numeric inputs, shared configuration for all arms"},
+  "rf": {"trees_inner": 32, "trees_outer": 100, "min_samples_leaf": 2, "max_features": 0.3},
+  "feature_budget": {"ridge_all_scalars_and_groups": true, "xgb_rf_per_background": 5, "pfi_seats": 3, "ridge_discovery_seats": 2, "search_menu": 8, "forward_rounds": 3, "backward_rounds": 2, "compact_singleton_pool": 8, "always_inspect": "leaving.angle_distribution"},
+  "backgrounds": {"B0": "role ordered radius-2 binary 1024-bit per substrate, target full 1024-bit, typed conditions", "B1": "B0 plus two 1024-bit verified rooted Morgan blocks with availability flags", "A": "conditions plus unchanged target, no substrate structure", "B": "A plus verified rooted Morgan", "C": "A plus role ordered radius-2 binary 128-bit per substrate", "D": "same as B0"},
+  "controls": {"top_k": [3, 5], "top_k_matched": "match selected numeric scalar count by role and structural level", "site_rules": ["near", "far"], "site_inference": "role-specific and property-complete observed intersection requiring actual changed canonical atom, separately by rule; far also distinct from near on the tested role", "min_matched_per_partition": 20, "preserve_global": true},
+  "redundancy": {"predictor": "ridge", "reports": ["base", "all", "selected", "all_correct_matched", "all_wrong_near_matched", "selected_correct_matched", "selected_wrong_near_matched"], "matched": "equal cohort, at least one local property can change for every evaluated row and eligible role, both version values have equal availability"},
+  "rank": {"chapter3": "reuse archived RSIFS-1.0 four-inner-fold RF PFI only after matching partition and chemistry hashes; otherwise freshly estimate", "transfer": "new within development only, RF permutation with 5 within-missingness repeats, 4 independent group folds", "group_policy": "raw and physically defined groups permute jointly"},
+  "chapter4": {"partition": "existing fusion_splits.fold_plan", "selection": "Ridge on development only in the actual branch input background, with fresh RF PFI within development", "predictors": ["original RoleModel AdamW 65 epochs", "RF"], "target_product": false, "backgrounds": ["B0", "B1"], "calibration": "reserved; raw model point predictions only", "role_padding": "equal selected feature slots plus independent masks, zero for unused features across all main arms"},
+  "publication": "publish aggregates and hashed freeze records only; save per-record outcomes privately"
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "third-chapter independent validation only",
+  "estimator": {
+    "tree_method": "hist", "max_bin": 32, "max_depth": 6, "subsample": 0.8,
+    "colsample_bynode": 0.30, "learning_rate": 1.0, "reg_lambda": 1e-5,
+    "objective": "reg:squarederror", "n_jobs": 1
+  },
+  "engine": "XGBRFRegressor 2.1.4, single boosting iteration with independent parallel randomized trees",
+  "selection_reason": "The original sparse sklearn RF job produced no completed Chapter 3 outer checkpoints after more than ten minutes of shared CPU execution. The training-only five-tree timing probe returned 4.14 seconds on the baseline sparse path. No RF outer score informed this execution decision.",
+  "unchanged": "The 32/100 inner/outer tree counts, XGB boosting grid, filters, thresholds, archived PFI/MDI and split identities are preserved. Chapter 4 RF fits and development ranking retain the original sklearn estimator."
+}

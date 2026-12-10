@@ -1,0 +1,29 @@
+Validated cohort 4627 legacy archive exact match True
+product_scaffold 4 XGB budget (300, 5) rank source verified_archive elapsed 57
+product_scaffold 1 XGB budget (300, 5) rank source verified_archive elapsed 57
+product_scaffold 2 XGB budget (300, 5) rank source verified_archive elapsed 58
+product_scaffold 5 XGB budget (300, 5) rank source verified_archive elapsed 58
+product_scaffold 3 XGB budget (300, 5) rank source verified_archive elapsed 58
+boryl_unseen 2 XGB budget (300, 5) rank source verified_archive elapsed 58
+boryl_unseen 1 XGB budget (300, 5) rank source verified_archive elapsed 59
+product_scaffold 4 B0 Ridge diagnostic finished 70
+product_scaffold 2 B0 Ridge diagnostic finished 70
+boryl_unseen 2 B0 Ridge diagnostic finished 70
+product_scaffold 4 B0 ridge pred [] site [] elapsed 71
+product_scaffold 1 B0 Ridge diagnostic finished 71
+product_scaffold 5 B0 Ridge diagnostic finished 71
+product_scaffold 3 B0 Ridge diagnostic finished 71
+boryl_unseen 2 B0 ridge pred [] site [] elapsed 71
+boryl_unseen 1 B0 Ridge diagnostic finished 71
+product_scaffold 2 B0 ridge pred [] site [] elapsed 71
+product_scaffold 1 B0 ridge pred [] site [] elapsed 72
+product_scaffold 3 B0 ridge pred [] site [] elapsed 72
+product_scaffold 5 B0 ridge pred [] site [] elapsed 72
+boryl_unseen 1 B0 ridge pred ['boryl.buried_volume'] site [] elapsed 72
+product_scaffold 3 B0 xgb pred [] site [] elapsed 124
+product_scaffold 5 B0 xgb pred [] site [] elapsed 125
+product_scaffold 2 B0 xgb pred ['boryl.buried_volume'] site [] elapsed 126
+product_scaffold 1 B0 xgb pred ['leaving.buried_volume'] site [] elapsed 126
+boryl_unseen 2 B0 xgb pred ['leaving.angle_distribution', 'leaving.orbitals'] site [] elapsed 128
+product_scaffold 4 B0 xgb pred ['leaving.angle_distribution'] site [] elapsed 128
+boryl_unseen 1 B0 xgb pred ['leaving.orbitals'] site [] elapsed 154

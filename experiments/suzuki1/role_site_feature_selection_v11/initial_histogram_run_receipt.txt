@@ -1,0 +1,101 @@
+Validated cohort 4627 legacy archive exact match True
+boryl_unseen 2 XGB budget (300, 5) rank source verified_archive elapsed 73
+product_scaffold 5 XGB budget (300, 5) rank source verified_archive elapsed 73
+product_scaffold 1 XGB budget (300, 5) rank source verified_archive elapsed 74
+boryl_unseen 1 XGB budget (300, 5) rank source verified_archive elapsed 74
+product_scaffold 4 XGB budget (300, 5) rank source verified_archive elapsed 74
+product_scaffold 3 XGB budget (300, 5) rank source verified_archive elapsed 75
+product_scaffold 2 XGB budget (300, 5) rank source verified_archive elapsed 77
+boryl_unseen 2 B0 Ridge diagnostic finished 86
+product_scaffold 5 B0 Ridge diagnostic finished 86
+product_scaffold 4 B0 Ridge diagnostic finished 87
+boryl_unseen 2 B0 ridge pred [] site [] elapsed 86
+boryl_unseen 1 B0 Ridge diagnostic finished 87
+product_scaffold 1 B0 Ridge diagnostic finished 87
+product_scaffold 5 B0 ridge pred [] site [] elapsed 87
+product_scaffold 4 B0 ridge pred [] site [] elapsed 88
+product_scaffold 3 B0 Ridge diagnostic finished 88
+product_scaffold 1 B0 ridge pred [] site [] elapsed 88
+boryl_unseen 1 B0 ridge pred ['boryl.buried_volume'] site [] elapsed 88
+product_scaffold 3 B0 ridge pred [] site [] elapsed 89
+product_scaffold 2 B0 Ridge diagnostic finished 89
+product_scaffold 2 B0 ridge pred [] site [] elapsed 90
+product_scaffold 5 B0 xgb pred [] site [] elapsed 137
+product_scaffold 3 B0 xgb pred [] site [] elapsed 139
+boryl_unseen 2 B0 xgb pred ['leaving.angle_distribution', 'leaving.orbitals'] site [] elapsed 139
+product_scaffold 1 B0 xgb pred ['leaving.buried_volume'] site [] elapsed 140
+product_scaffold 2 B0 xgb pred ['boryl.buried_volume'] site [] elapsed 141
+product_scaffold 4 B0 xgb pred ['leaving.angle_distribution'] site [] elapsed 142
+product_scaffold 5 B0 rf pred [] site [] elapsed 158
+boryl_unseen 2 B0 rf pred [] site [] elapsed 160
+product_scaffold 3 B0 rf pred ['leaving.angle_distribution'] site [] elapsed 160
+product_scaffold 1 B0 rf pred [] site [] elapsed 161
+product_scaffold 2 B0 rf pred [] site [] elapsed 162
+product_scaffold 4 B0 rf pred [] site [] elapsed 162
+boryl_unseen 1 B0 xgb pred ['leaving.orbitals'] site [] elapsed 167
+product_scaffold 5 B1 Ridge diagnostic finished 171
+product_scaffold 5 B1 ridge pred [] site [] elapsed 172
+boryl_unseen 2 B1 Ridge diagnostic finished 173
+product_scaffold 3 B1 Ridge diagnostic finished 174
+product_scaffold 1 B1 Ridge diagnostic finished 174
+boryl_unseen 2 B1 ridge pred [] site [] elapsed 174
+product_scaffold 2 B1 Ridge diagnostic finished 175
+product_scaffold 3 B1 ridge pred [] site [] elapsed 175
+product_scaffold 1 B1 ridge pred [] site [] elapsed 175
+product_scaffold 2 B1 ridge pred [] site [] elapsed 176
+product_scaffold 4 B1 Ridge diagnostic finished 176
+product_scaffold 4 B1 ridge pred [] site [] elapsed 177
+boryl_unseen 1 B0 rf pred [] site [] elapsed 188
+boryl_unseen 1 B1 Ridge diagnostic finished 201
+boryl_unseen 1 B1 ridge pred ['boryl.buried_volume'] site [] elapsed 202
+product_scaffold 5 B1 xgb pred [] site [] elapsed 240
+product_scaffold 3 B1 xgb pred [] site [] elapsed 240
+boryl_unseen 2 B1 xgb pred [] site [] elapsed 241
+product_scaffold 4 B1 xgb pred ['leaving.handle_angles'] site [] elapsed 255
+product_scaffold 2 B1 xgb pred ['leaving.adjacent_wbo', 'leaving.angle_distribution'] site [] elapsed 262
+product_scaffold 5 B1 rf pred [] site [] elapsed 271
+boryl_unseen 2 B1 rf pred [] site [] elapsed 272
+product_scaffold 3 B1 rf pred ['leaving.angle_distribution'] site [] elapsed 273
+product_scaffold 1 B1 xgb pred ['leaving.angle_distribution'] site ['leaving.angle_distribution'] elapsed 279
+product_scaffold 4 B1 rf pred [] site [] elapsed 286
+boryl_unseen 1 B1 xgb pred ['leaving.adjacent_wbo'] site [] elapsed 289
+product_scaffold 2 B1 rf pred [] site [] elapsed 292
+product_scaffold 1 B1 rf pred [] site [] elapsed 309
+boryl_unseen 1 B1 rf pred [] site [] elapsed 319
+boryl_unseen 3 XGB budget (300, 5) rank source verified_archive elapsed 50
+boryl_unseen 4 XGB budget (300, 5) rank source verified_archive elapsed 50
+boryl_unseen 5 XGB budget (300, 5) rank source verified_archive elapsed 49
+boryl_unseen 3 B0 Ridge diagnostic finished 62
+boryl_unseen 4 B0 Ridge diagnostic finished 62
+boryl_unseen 5 B0 Ridge diagnostic finished 61
+boryl_unseen 3 B0 ridge pred [] site [] elapsed 63
+leaving_unseen 1 XGB budget (300, 5) rank source verified_archive elapsed 49
+boryl_unseen 5 B0 ridge pred [] site [] elapsed 62
+boryl_unseen 4 B0 ridge pred [] site [] elapsed 63
+leaving_unseen 2 XGB budget (300, 5) rank source verified_archive elapsed 49
+leaving_unseen 1 B0 Ridge diagnostic finished 61
+leaving_unseen 1 B0 ridge pred [] site [] elapsed 62
+leaving_unseen 2 B0 Ridge diagnostic finished 62
+leaving_unseen 2 B0 ridge pred [] site [] elapsed 63
+leaving_unseen 3 XGB budget (300, 5) rank source verified_archive elapsed 50
+leaving_unseen 3 B0 Ridge diagnostic finished 62
+leaving_unseen 3 B0 ridge pred [] site [] elapsed 63
+leaving_unseen 4 XGB budget (300, 5) rank source verified_archive elapsed 53
+leaving_unseen 4 B0 Ridge diagnostic finished 65
+boryl_unseen 3 B0 xgb pred [] site [] elapsed 114
+leaving_unseen 4 B0 ridge pred [] site [] elapsed 66
+boryl_unseen 4 B0 xgb pred ['leaving.orbitals'] site [] elapsed 118
+boryl_unseen 5 B0 xgb pred ['leaving.orbitals'] site [] elapsed 127
+boryl_unseen 3 B0 rf pred [] site [] elapsed 134
+boryl_unseen 4 B0 rf pred ['leaving.angle_distribution'] site [] elapsed 139
+leaving_unseen 2 B0 xgb pred ['leaving.adjacent_length'] site [] elapsed 123
+boryl_unseen 3 B1 Ridge diagnostic finished 147
+boryl_unseen 3 B1 ridge pred [] site [] elapsed 148
+boryl_unseen 5 B0 rf pred [] site [] elapsed 148
+leaving_unseen 1 B0 xgb pred ['leaving.angle_sd'] site [] elapsed 136
+leaving_unseen 3 B0 xgb pred ['leaving.angle_distribution'] site [] elapsed 113
+boryl_unseen 4 B1 Ridge diagnostic finished 154
+boryl_unseen 4 B1 ridge pred [] site [] elapsed 155
+boryl_unseen 5 B1 Ridge diagnostic finished 164
+leaving_unseen 2 B0 rf pred [] site [] elapsed 146
+boryl_unseen 5 B1 ridge pred [] site [] elapsed 165
