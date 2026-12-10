@@ -1,0 +1,16 @@
+{
+  "experiment_commit": "44ea3ce2d8b325c7c1a18f7e267ddbaab59027b5",
+  "workspace_data_read_back_and_restored": true,
+  "private_archives_verified_against_source_sha256": 4,
+  "private_archive_members_verified_after_resume": 3321,
+  "xTB_molecule_cache_records": 3243,
+  "xTB_successful": 3219,
+  "xTB_executable_sha256": "debf27a9e0fa4bfb5ca75aafe4b90d8211f08ec2f4a482f375a4987212eaa12a",
+  "third_chapter_outer_folds_reused": 15,
+  "third_chapter_background_checkpoints_restored": 30,
+  "chapter4_outer_folds_reused": 15,
+  "same_fold_test_hashes_across_chapters": true,
+  "calibration_excluded": true,
+  "oof_prediction_records": 1848967,
+  "retraining_or_xTB_recomputation_during_resume": false
+}
