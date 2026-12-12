@@ -7,12 +7,12 @@ def check():
     flags=t.db.info((k,1,a,v))
     sel=[j for j in a if flags[j,2] and t.data[j][10][-1] and len(t.data[j][4])>0][:16]
     mols,rows=read('data.pkl')
-    c=np.eye(16,dtype='f')
+    c=condition_matrices(t.rows,a,np.asarray(sel),True)[1].toarray()
     data=[t.data[i] for i in sel]
     f=flags[sel]
     b=pack(data,c,f)
     torch.manual_seed(524)
-    model=Net(16);model.eval()
+    model=Net(c.shape[1]);model.eval()
     pred,att=model(b,True)
     assert torch.isfinite(pred).all() and (pred>=0).all() and (pred<=1).all()
     assert torch.equal(pred,model(b)) and (att.masked_select(b['pad'][:,None,None])==0).all()
@@ -60,7 +60,7 @@ def check():
     tests=dict(renumber_max_error=diff,rotation_translation=True,xyz_bond_lengths=True,pad_mask=True,
          batch_independent=True,atom_tokens=True,missing_site_3d=True,deterministic=True,finite=True,
          gradient_L1=grad,overfit16_initial=100*start,overfit16_final=100*end,
-         scope='training only with synthetic condition identity, engineering check only')
+         scope='training only with actual typed conditions (raw temperature coding), engineering check only')
     print(tests)
     Path('unit_tests.json').write_text(json.dumps(tests,indent=2))
 if __name__=='__main__':check()

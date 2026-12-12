@@ -1,5 +1,5 @@
 {
-  "renumber_max_error": 8.940696716308594e-08,
+  "renumber_max_error": 5.960464477539063e-08,
   "rotation_translation": true,
   "xyz_bond_lengths": true,
   "pad_mask": true,
@@ -9,19 +9,19 @@
   "deterministic": true,
   "finite": true,
   "gradient_L1": {
-    "atom": 8.788539588451385,
-    "edge": 0.43909773975610733,
-    "layers": 25.665104737505317,
-    "condition": 2.243383726105094,
-    "radial": 0.012341170106083155,
-    "query": 0.1103829387575388,
-    "kv": 4.604353651404381,
-    "norm": 0.3445409834384918,
-    "delta": 15.628115728497505,
-    "site": 18.590856045484543,
-    "head": 100.42314144968987
+    "atom": 11.025670409202576,
+    "edge": 0.9552594423294067,
+    "layers": 32.71588178118691,
+    "condition": 5.239166229963303,
+    "radial": 0.018245879560709,
+    "query": 0.07782617537304759,
+    "kv": 5.1347895860672,
+    "norm": 0.3488784581422806,
+    "delta": 20.087721597403288,
+    "site": 18.830486323684454,
+    "head": 111.57152397930622
   },
-  "overfit16_initial": 36.43428981304169,
-  "overfit16_final": 0.1290271757170558,
-  "scope": "training only with synthetic condition identity, engineering check only"
+  "overfit16_initial": 25.96035897731781,
+  "overfit16_final": 0.9710604324936867,
+  "scope": "training only with actual typed conditions (raw temperature coding), engineering check only"
 }
