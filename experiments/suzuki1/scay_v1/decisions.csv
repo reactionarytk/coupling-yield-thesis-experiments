@@ -1,0 +1,31 @@
+key,estimate,trigger,selected,gain,wins,kernel,P5,reason
+product_scaffold_1,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+product_scaffold_1,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+product_scaffold_2,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+product_scaffold_2,RF,True,A0,0.0,0,A3_20,False,below gain or consistency threshold
+product_scaffold_3,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+product_scaffold_3,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+product_scaffold_4,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+product_scaffold_4,RF,True,A0,0.0,0,A3_10,False,below gain or consistency threshold
+product_scaffold_5,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+product_scaffold_5,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+boryl_unseen_1,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_1,RF,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_2,F2,True,A2,0.22495769964818368,4,A3_5,True,advance
+boryl_unseen_2,RF,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_3,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_3,RF,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_4,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_4,RF,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+boryl_unseen_5,F2,True,A2,0.24073920758703515,4,A3_5,True,advance
+boryl_unseen_5,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_1,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_1,RF,True,A0,0.0,0,A3_10,False,below gain or consistency threshold
+leaving_unseen_2,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_2,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_3,F2,True,A0,0.0,0,A3_5,False,below gain or consistency threshold
+leaving_unseen_3,RF,False,A0,0.0,0,,False,no development trigger
+leaving_unseen_4,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_4,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_5,F2,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
+leaving_unseen_5,RF,True,A0,0.0,0,A3_50,False,below gain or consistency threshold
