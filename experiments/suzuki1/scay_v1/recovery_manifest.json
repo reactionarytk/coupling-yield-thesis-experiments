@@ -1,0 +1,132 @@
+{
+  "experiment": "SCAY-v1",
+  "base": "d92c6153fcf0c0b3247827d8426e965f89266fca",
+  "evaluation": "fab1ebf814dce4418db6a303ffe6c0c2c054c2e4",
+  "protocol_sha256": "f404b98851e3572d102a6389863f32779d6af65f75b746c0c78cdf8066f10632",
+  "source_index": "RSAY_Recovery_Manifest.json",
+  "source_index_sha256": "5e1925e968a880618fe3ec7eb34d0a60764d6b204413c3acf52ad26b0c193bd2",
+  "verified_inputs": [
+    {
+      "archive": "RSAY_P0.tar.gz",
+      "sha256": "836abec712a1f40d27354bbbae794894aff55c9bfe189ba8f70ad423e4b37f45",
+      "bytes": 10201856,
+      "members": 396
+    },
+    {
+      "archive": "RSAY_P1.tar.gz",
+      "sha256": "dfc2d8f92eabf4e225f6abb57fbd19516207f474fa6b9d60fd21ae4fc4fab8b4",
+      "bytes": 188772296,
+      "members": 213
+    },
+    {
+      "archive": "RSAY_P1_models_boryl_unseen.tar.gz",
+      "sha256": "54497fe1dd1caa08e9e3b854a8d69267ca84f1c152a21610478c41cf60da2042",
+      "bytes": 66703040,
+      "members": 5
+    },
+    {
+      "archive": "RSAY_P1_models_leaving_unseen.tar.gz",
+      "sha256": "067e0b26f52716062735bf816eba1b54e28bd3e4861854d3ef0d0f2db7828d6c",
+      "bytes": 66097097,
+      "members": 5
+    },
+    {
+      "archive": "RSAY_P1_models_product_scaffold.tar.gz",
+      "sha256": "fb941c9ef7ca102573e982770a42188da9692311c1c042f01117bacd57f783b1",
+      "bytes": 66032223,
+      "members": 5
+    },
+    {
+      "archive": "RSAY_P2.tar.gz",
+      "sha256": "09e4af08476343b9e16e055134ea0fb0fcea186923bdd0fcf20a727c9b6ef360",
+      "bytes": 77532047,
+      "members": 376
+    },
+    {
+      "archive": "RSAY_P3.tar.gz",
+      "sha256": "febbfc26d052123625fbe68c6ef07d00dfe3f397f374178cdc946b1ffb666dc6",
+      "bytes": 29882559,
+      "members": 260
+    },
+    {
+      "archive": "RSAY_P4.tar.gz",
+      "sha256": "82ac63134ee3a7b7f64e621ab0a902e538d3db01c811600627b27b575888dd69",
+      "bytes": 699942,
+      "members": 16
+    },
+    {
+      "archive": "RSAY_P5.tar.gz",
+      "sha256": "8debf944b14080b1352a0e7218cb25b7a7b6519f3fe8b2a07437c2e49c209009",
+      "bytes": 20612469,
+      "members": 16
+    },
+    {
+      "archive": "RSIFS11_private_inputs.tar.gz",
+      "sha256": "8a1f01d3a337fd7a54394ea797364d57cb695a4f4bbe34d9344ad54df60e4627",
+      "bytes": 6879146,
+      "members": 8
+    },
+    {
+      "archive": "RSIFS11_private_xTB.tar.gz",
+      "sha256": "05f10c20b7441135ec490ddb55b4275e3066f6fce9aa6f451611ec7cd8ef0f6b",
+      "bytes": 33287480,
+      "members": 3245
+    }
+  ],
+  "archives": [
+    {
+      "archive": "SCAY_P0cal.tar.gz",
+      "sha256": "a3207c2426bc83c77e5155f45d90d2a59d1539550745d9955b88766dad207d33",
+      "bytes": 17015161,
+      "members": 16,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P0dev.tar.gz",
+      "sha256": "d08eefe78eb1c57c45369485c174e9f882b08a3b96a623cd04050f7931412242",
+      "bytes": 6073089,
+      "members": 123,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P1.tar.gz",
+      "sha256": "f496ab95dd9e0f38ba1caafdc2a7dd292f679259f4ce2900b3037caa0cd99973",
+      "bytes": 2181,
+      "members": 2,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P2.tar.gz",
+      "sha256": "739594f79e03bdd02ce56843310abdd838091bb6a4f2390e71aca1f2fccb7f90",
+      "bytes": 158784,
+      "members": 15,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P3.tar.gz",
+      "sha256": "216f5f1a0874b3d73cddc3c4035a34ecf357f4599c08ee9befe6e558e72b4c03",
+      "bytes": 11016,
+      "members": 15,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P4.tar.gz",
+      "sha256": "6423fbc7adcc086290d74e6e7644c1759703bcd17dbbc1f0a391a184c09bd373",
+      "bytes": 8875749,
+      "members": 304,
+      "restored": true
+    },
+    {
+      "archive": "SCAY_P5.tar.gz",
+      "sha256": "9efcd29aef9c7ecec5c14a936e5fd62696d33d6843924ac005c0077b35e002f0",
+      "bytes": 864187,
+      "members": 17,
+      "restored": true
+    }
+  ],
+  "restore_root": "private/scay",
+  "unique_files": 432,
+  "tree_hash": "36d90fbd43924f605efa910671345462e03a86243ff2c309fdd3c9ad4cc2694f",
+  "tree_encoding": "SHA256 of json.dumps(relative_posix_filename_to_sha256, sort_keys=True) in UTF-8",
+  "readback": "All restored files match the original. See leakage_checks.json for prediction replay and README.md for commands. Access restricted to authorized owner."
+}

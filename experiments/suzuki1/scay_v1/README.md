@@ -41,3 +41,25 @@ cal 仅以各开发库推断独立池。原有训练和测试校验采用原始 
     python rank_ci.py
 
 只在 P5 特征及预测冻结后运行。estimate 或 model 的 RF 指原历史森林，Q 指 QRF 中位数或其对应概率。selector 表示产生名单的模型。候选估值表采用原 RF 名单为主，附带四组敏感性名单。未单列的排名预算只影响筛选实验。C0 为原值，C1 至 C4 对应协议，policy 为开发内选出的策略。A、B 是辅助消融，必须核对 folds、n 和 groups。Bias 统一为 y 减估值。候选误差区间按对照减待测，Bias 差保留正负。筛选表各预算按折取整，合并名单报告，AP 按总体分数计算。screening_bootstrap 的 absolute 为单模型区间，其余为待测减对照，Brier 方向相反。所有区间均为结构组配对百分位区间。yield_bands 不导出不足五条的真实产率细分组。
+
+## 已完成实验的快捷恢复与验收
+
+最终结果见 [REPORT.md](REPORT.md)。只回放时跳过所有拟合。系统依赖沿用 RSAY 的 Linux 软件环境，图表还需要 Noto CJK 字体。仓库外的授权目录记作 TOP，REPO 为本仓库的绝对路径。先根据本人私有 SCAY_Recovery_Manifest.json 定位 7 包及其上游 RSAY_Recovery_Manifest.json。将前者对应的包放到 $TOP/private/scay_read，后者清单和 RSAY 包放到 $TOP/private/rsay_read，另两份 RSIFS 包放到 $TOP/private/rsifs11_persistence_readback。历史包按 RSAY 说明恢复。只从本人已验证的快照加载模型。
+
+    set -eu
+    umask 077
+    export SCAY="$TOP/private/scay_restore/private/scay"
+    for stage in P0cal P0dev P1 P2 P3 P4 P5
+    do
+        python "$REPO/scripts/backup_private_experiment.py" restore --archive "$TOP/private/scay_read/SCAY_${stage}.tar.gz" --root "$TOP/private/scay_restore"
+    done
+    cd "$REPO/experiments/suzuki1/scay_v1"
+    export PYTHONPATH="$REPO/scripts:$REPO/experiments/suzuki1/rsay_v1:${PYTHONPATH:-}"
+    python check_restore.py
+    python verify.py
+    python validate.py
+    python evaluate_scay.py
+    python rank_ci.py
+    python plots.py
+
+使用上文 P0 中的 RSAY、SIM_DIR、输入输出及单线程设置。不要以 python -O 运行，验证器使用断言。公开摘要的 protocol_sha256 哈希文件原始字节，检查点协议签名则哈希键排序并紧凑序列化后的 JSON。P0dev 与 P4 重复保存 60 个相同基础预测文件。成员数不计归档内部的清单文件。重放后用 git diff 检查汇总。若要从头复算请改用新的私有 SCAY 路径，保留验收副本不动。

@@ -1,0 +1,13 @@
+{
+  "protocol": "f82926f569deec3fe03f4a9a92e6db6a4628c4216e9140fd8c6dc00f2c591e98",
+  "outer_disjoint": 15,
+  "validation_banks_disjoint": 60,
+  "half_partitions_verified": 120,
+  "candidate_lists_replayed": 1890,
+  "estimate_vectors_replayed": 2001,
+  "policies_checked": 30,
+  "rank_duplicate_and_boundary_tests": true,
+  "selection_readers": "adaptive.select: p1 trigger, proxy, base and oof. No independent calibration or outer responses.",
+  "final_intercept": "SCAY shapes from development. Calibration selects no method. C1-C3 and terminal median offsets use calibration outcomes.",
+  "limitation": "Fixed Suzuki1 splits used previously. Proxy expert training sizes differ. Historical prediction verification used only pre-existing metrics."
+}
