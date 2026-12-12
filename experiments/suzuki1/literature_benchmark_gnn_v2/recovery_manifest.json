@@ -93,9 +93,45 @@
         "LB2_P45pilot_private.json"
       ],
       "member_count": 13
+    },
+    {
+      "archive": "LB2_Ye7_private.zip",
+      "sha256": "d5e7f1b133fb77bdd4b235d83afa6a475e741120aa1c923cc49bcc9041908a2b",
+      "size": 97634619,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json",
+        "LB2_P45pilot_private.json",
+        "LB2_P4mid_private.json",
+        "LB2_snapshot3_private.json"
+      ],
+      "member_count": 1
+    },
+    {
+      "archive": "LB2_N0fold5_private.zip",
+      "sha256": "0c416b14ab00fb4450b5c50f6446076714929174f62fd1720918fca4afb1bdbc",
+      "size": 29177109,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json",
+        "LB2_P4mid_private.json",
+        "LB2_P45pilot_private.json",
+        "LB2_snapshot3_private.json",
+        "LB2_Ye7_private.json"
+      ],
+      "member_count": 7
     }
   ],
   "verified_readbacks": {
+    "LB2_Check4": {
+      "sha256": "6511577bd76670a8e93ebbc6c9ba7fd8197635687dd1dccd7da6ac77fd61a30c",
+      "commit": "41bcae8b526fea7116234e52fd8debdbcbd09d2a",
+      "restored_files": 71,
+      "patch_matches_git": true,
+      "zip_matches_allow_checkout_eol": true
+    },
     "LB2_dev_gn0": {
       "sha256": "47a00544c7327a4a73f4b89116cbc6f836e555f9ee2a5288f18642795c848f7a",
       "members": 1,
@@ -105,6 +141,13 @@
       "sha256": "de0dab999c03380742dadff5138fe382c8dcbbb00d5fd9f1f36fb0a62dbb0e67",
       "members": 1,
       "byte_restore": true
+    },
+    "LB2_N2protocol": {
+      "sha256": "6a33bf543f2f6841d33d3251b16235c71f9537c755c03cab32576ee4adf4fe9e",
+      "commit": "44debf8066e6f7544251927f2052246be068d463",
+      "restored_files": 73,
+      "patch_matches_git": true,
+      "zip_matches_allow_checkout_eol": true
     },
     "LB2_P3pilot": {
       "sha256": "9c90e64b7bb3350b0a125e5f128a1d842ff0941b1fad0f86fe39e8f319e9d1f2",

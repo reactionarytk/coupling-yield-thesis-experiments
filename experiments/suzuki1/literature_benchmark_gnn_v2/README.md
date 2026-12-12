@@ -62,3 +62,6 @@ n2_protocol.json 是在部分 N0 记录已有结果后单列的探索性扩展�
 
 独立阅读版使用 `python $exp/brief.py backup/LB2_report.html` 生成。图表内嵌在网页中，不含逐记录信息。
 N2protocol 独立记录输入信息扩展的开发对照。N0 和 Y 的原定设置不变，N2 尚未评价。
+
+
+LB2 N0fold5 N0 已完成前 5 个外层折，按协议分别统计，不跨方向合并。
