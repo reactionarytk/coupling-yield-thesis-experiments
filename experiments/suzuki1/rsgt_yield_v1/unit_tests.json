@@ -1,0 +1,27 @@
+{
+  "renumber_max_error": 8.940696716308594e-08,
+  "rotation_translation": true,
+  "xyz_bond_lengths": true,
+  "pad_mask": true,
+  "batch_independent": true,
+  "atom_tokens": true,
+  "missing_site_3d": true,
+  "deterministic": true,
+  "finite": true,
+  "gradient_L1": {
+    "atom": 8.788539588451385,
+    "edge": 0.43909773975610733,
+    "layers": 25.665104737505317,
+    "condition": 2.243383726105094,
+    "radial": 0.012341170106083155,
+    "query": 0.1103829387575388,
+    "kv": 4.604353651404381,
+    "norm": 0.3445409834384918,
+    "delta": 15.628115728497505,
+    "site": 18.590856045484543,
+    "head": 100.42314144968987
+  },
+  "overfit16_initial": 36.43428981304169,
+  "overfit16_final": 0.1290271757170558,
+  "scope": "training only with synthetic condition identity, engineering check only"
+}
