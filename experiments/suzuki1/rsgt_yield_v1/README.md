@@ -1,0 +1,5 @@
+# Suzuki1 RSGT-Yield v1
+
+以 57738aa 为基准，读取经核验的 RSAY 与第三章私有归档，见 ../rsay_v1/README.md 和 ../scay_v1/README.md。沿用其中环境变量，RSG 指向独立的仓库外私有目录。用 CPU 版 PyTorch 2.6.0 与原生张量实现，不依赖 DGL。设 OMP_NUM_THREADS、MKL_NUM_THREADS、OPENBLAS_NUM_THREADS 为 1。PYTHONPATH 包含仓库 scripts、experiments/suzuki1/rsay_v1 以及原 RSAY 依赖。禁用 python -O。
+
+P0 运行 python geometry.py 和 python prepare_graphs.py。已有 xyz 文件跳过。禁止对非本人可信来源使用 pickle。沿用 RSAY 已归档的拟合折角色及模板，逐折验证训练与查询记录。只在给定目标物与重建图完全匹配时使用对应信息，允许同一目标的对称原子保留未映射状态。结构回退保留全体预测记录。

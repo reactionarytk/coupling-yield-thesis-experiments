@@ -1,0 +1,11 @@
+{
+  "outer_split_hashes": 45,
+  "inner_hashes": 120,
+  "disjoint": true,
+  "fold_role_boundaries": 75,
+  "target": "supplied target proxy; round-trip and reconstructed single edit; no outcome in features",
+  "raw_map_ids": false,
+  "calibration": "never fitted",
+  "condition_vocabulary": "fit partition only",
+  "split_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e"
+}

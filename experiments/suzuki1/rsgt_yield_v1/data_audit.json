@@ -1,0 +1,615 @@
+{
+  "source": {
+    "protocol_sha256": "d196f3166feffe8c2b3ba39f27371a4c56c57bdb6de2bb47b0860f39bb3b5e1b",
+    "reference": "5f4108c832aef158ed114676798b1b9ede5fec0e",
+    "verified_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e",
+    "outer_hashes": 45,
+    "bank_hashes": 120,
+    "original_rows": 4684,
+    "historical_chapter2_success": 4610,
+    "prediction_rows": 4627,
+    "unique_record_ids": 4627,
+    "unique_reaxys_reaction_ids": 4627,
+    "yield_gte_80": 1285,
+    "unique_substrates": 3243,
+    "xtb_success": 3219,
+    "bilateral_xtb": 4583,
+    "molecule_status": {
+      "ok": 3219,
+      "radical_or_disconnected": 24
+    },
+    "cache_signature": [
+      "ETKDGv3-seed524-MMFF94s-or-UFF-GFN2-singlepoint-v2",
+      "2023.09.6",
+      "debf27a9e0fa4bfb5ca75aafe4b90d8211f08ec2f4a482f375a4987212eaa12a"
+    ],
+    "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+    "input_sha256": {
+      "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+      "source_cache.jsonl": "e6277d125924f0506b867667e07a905a0262ab6ffbe7a07ba2b7cf850328d03a",
+      "source_extraction_evidence.json": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+      "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+    },
+    "record_id_sha256": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+    "condition_audit": {
+      "CatalystSMILES": {
+        "raw_tokens": 55,
+        "malformed_token_occurrences": 20,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "SolventSMILES": {
+        "raw_tokens": 28,
+        "malformed_token_occurrences": 0,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "temperature": {
+        "point": 3805,
+        "range": 133,
+        "multiple": 115,
+        "missing": 574,
+        "unparsed": 0
+      }
+    },
+    "scaffold_split_sha256": "bd57815a3f2d5591d27f7d04efa8494c50eb40ddfc869f8a4948565554ead4db",
+    "archive": {
+      "round_trip": 4595,
+      "different_species": 30,
+      "unmapped": 2
+    }
+  },
+  "source_index": "19f89bb8d0e76920a4217cbccb2000def50f93a90a78e2365924aeb2b986da8f",
+  "family": "Suzuki1",
+  "exactly80": 96,
+  "min": 3.0,
+  "max": 100.0,
+  "ambiguous": 4,
+  "exact_input_repeats": 1,
+  "missing": {
+    "Reagent": 0,
+    "CatalystSMILES": 7,
+    "SolventSMILES": 45
+  },
+  "geometry": {
+    "product_MMFF94s": 4550,
+    "product_failed": 4,
+    "product_UFF": 5,
+    "product_ETKDG": 2,
+    "verified_edit": 4269,
+    "both_xyz": 4583,
+    "product_xyz": 4623
+  },
+  "mapped_product_atoms": 93818,
+  "total_product_atoms": 130572,
+  "roles": {
+    "product_scaffold_1-0": {
+      "n": 3886,
+      "learned": 3747,
+      "swap": 3,
+      "sites": 3738,
+      "verified": 3591
+    },
+    "product_scaffold_1-1": {
+      "n": 2960,
+      "learned": 2866,
+      "swap": 1,
+      "sites": 2862,
+      "verified": 2770
+    },
+    "product_scaffold_1-2": {
+      "n": 2960,
+      "learned": 2866,
+      "swap": 1,
+      "sites": 2862,
+      "verified": 2770
+    },
+    "product_scaffold_1-3": {
+      "n": 2960,
+      "learned": 2866,
+      "swap": 1,
+      "sites": 2862,
+      "verified": 2770
+    },
+    "product_scaffold_1-4": {
+      "n": 2960,
+      "learned": 2866,
+      "swap": 1,
+      "sites": 2862,
+      "verified": 2770
+    },
+    "product_scaffold_2-0": {
+      "n": 3886,
+      "learned": 3732,
+      "swap": 3,
+      "sites": 3724,
+      "verified": 3578
+    },
+    "product_scaffold_2-1": {
+      "n": 2960,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2845,
+      "verified": 2734
+    },
+    "product_scaffold_2-2": {
+      "n": 2960,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2845,
+      "verified": 2734
+    },
+    "product_scaffold_2-3": {
+      "n": 2960,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2845,
+      "verified": 2734
+    },
+    "product_scaffold_2-4": {
+      "n": 2960,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2845,
+      "verified": 2734
+    },
+    "product_scaffold_3-0": {
+      "n": 3886,
+      "learned": 3745,
+      "swap": 3,
+      "sites": 3738,
+      "verified": 3586
+    },
+    "product_scaffold_3-1": {
+      "n": 2961,
+      "learned": 2845,
+      "swap": 3,
+      "sites": 2838,
+      "verified": 2711
+    },
+    "product_scaffold_3-2": {
+      "n": 2961,
+      "learned": 2845,
+      "swap": 3,
+      "sites": 2838,
+      "verified": 2711
+    },
+    "product_scaffold_3-3": {
+      "n": 2961,
+      "learned": 2845,
+      "swap": 3,
+      "sites": 2838,
+      "verified": 2711
+    },
+    "product_scaffold_3-4": {
+      "n": 2961,
+      "learned": 2845,
+      "swap": 3,
+      "sites": 2838,
+      "verified": 2711
+    },
+    "product_scaffold_4-0": {
+      "n": 3886,
+      "learned": 3748,
+      "swap": 3,
+      "sites": 3740,
+      "verified": 3596
+    },
+    "product_scaffold_4-1": {
+      "n": 2961,
+      "learned": 2846,
+      "swap": 3,
+      "sites": 2840,
+      "verified": 2732
+    },
+    "product_scaffold_4-2": {
+      "n": 2961,
+      "learned": 2846,
+      "swap": 3,
+      "sites": 2840,
+      "verified": 2732
+    },
+    "product_scaffold_4-3": {
+      "n": 2961,
+      "learned": 2846,
+      "swap": 3,
+      "sites": 2840,
+      "verified": 2732
+    },
+    "product_scaffold_4-4": {
+      "n": 2961,
+      "learned": 2846,
+      "swap": 3,
+      "sites": 2840,
+      "verified": 2732
+    },
+    "product_scaffold_5-0": {
+      "n": 3886,
+      "learned": 3747,
+      "swap": 2,
+      "sites": 3742,
+      "verified": 3596
+    },
+    "product_scaffold_5-1": {
+      "n": 2961,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2848,
+      "verified": 2731
+    },
+    "product_scaffold_5-2": {
+      "n": 2961,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2848,
+      "verified": 2731
+    },
+    "product_scaffold_5-3": {
+      "n": 2961,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2848,
+      "verified": 2731
+    },
+    "product_scaffold_5-4": {
+      "n": 2961,
+      "learned": 2852,
+      "swap": 2,
+      "sites": 2848,
+      "verified": 2731
+    },
+    "boryl_unseen_1-0": {
+      "n": 3883,
+      "learned": 3740,
+      "swap": 0,
+      "sites": 3736,
+      "verified": 3587
+    },
+    "boryl_unseen_1-1": {
+      "n": 2958,
+      "learned": 2846,
+      "swap": 0,
+      "sites": 2843,
+      "verified": 2727
+    },
+    "boryl_unseen_1-2": {
+      "n": 2958,
+      "learned": 2846,
+      "swap": 0,
+      "sites": 2843,
+      "verified": 2727
+    },
+    "boryl_unseen_1-3": {
+      "n": 2958,
+      "learned": 2846,
+      "swap": 0,
+      "sites": 2843,
+      "verified": 2727
+    },
+    "boryl_unseen_1-4": {
+      "n": 2958,
+      "learned": 2846,
+      "swap": 0,
+      "sites": 2843,
+      "verified": 2727
+    },
+    "boryl_unseen_2-0": {
+      "n": 3883,
+      "learned": 3748,
+      "swap": 0,
+      "sites": 3743,
+      "verified": 3590
+    },
+    "boryl_unseen_2-1": {
+      "n": 2958,
+      "learned": 2862,
+      "swap": 0,
+      "sites": 2859,
+      "verified": 2742
+    },
+    "boryl_unseen_2-2": {
+      "n": 2958,
+      "learned": 2862,
+      "swap": 0,
+      "sites": 2859,
+      "verified": 2742
+    },
+    "boryl_unseen_2-3": {
+      "n": 2958,
+      "learned": 2862,
+      "swap": 0,
+      "sites": 2859,
+      "verified": 2742
+    },
+    "boryl_unseen_2-4": {
+      "n": 2958,
+      "learned": 2862,
+      "swap": 0,
+      "sites": 2859,
+      "verified": 2742
+    },
+    "boryl_unseen_3-0": {
+      "n": 3883,
+      "learned": 3735,
+      "swap": 0,
+      "sites": 3730,
+      "verified": 3585
+    },
+    "boryl_unseen_3-1": {
+      "n": 2958,
+      "learned": 2849,
+      "swap": 0,
+      "sites": 2846,
+      "verified": 2735
+    },
+    "boryl_unseen_3-2": {
+      "n": 2958,
+      "learned": 2849,
+      "swap": 0,
+      "sites": 2846,
+      "verified": 2735
+    },
+    "boryl_unseen_3-3": {
+      "n": 2958,
+      "learned": 2849,
+      "swap": 0,
+      "sites": 2846,
+      "verified": 2735
+    },
+    "boryl_unseen_3-4": {
+      "n": 2958,
+      "learned": 2849,
+      "swap": 0,
+      "sites": 2846,
+      "verified": 2735
+    },
+    "boryl_unseen_4-0": {
+      "n": 3883,
+      "learned": 3742,
+      "swap": 0,
+      "sites": 3737,
+      "verified": 3589
+    },
+    "boryl_unseen_4-1": {
+      "n": 2959,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2836,
+      "verified": 2734
+    },
+    "boryl_unseen_4-2": {
+      "n": 2959,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2836,
+      "verified": 2734
+    },
+    "boryl_unseen_4-3": {
+      "n": 2959,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2836,
+      "verified": 2734
+    },
+    "boryl_unseen_4-4": {
+      "n": 2959,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2836,
+      "verified": 2734
+    },
+    "boryl_unseen_5-0": {
+      "n": 3883,
+      "learned": 3743,
+      "swap": 0,
+      "sites": 3738,
+      "verified": 3587
+    },
+    "boryl_unseen_5-1": {
+      "n": 2959,
+      "learned": 2855,
+      "swap": 0,
+      "sites": 2851,
+      "verified": 2731
+    },
+    "boryl_unseen_5-2": {
+      "n": 2959,
+      "learned": 2855,
+      "swap": 0,
+      "sites": 2851,
+      "verified": 2731
+    },
+    "boryl_unseen_5-3": {
+      "n": 2959,
+      "learned": 2855,
+      "swap": 0,
+      "sites": 2851,
+      "verified": 2731
+    },
+    "boryl_unseen_5-4": {
+      "n": 2959,
+      "learned": 2855,
+      "swap": 0,
+      "sites": 2851,
+      "verified": 2731
+    },
+    "leaving_unseen_1-0": {
+      "n": 3883,
+      "learned": 3750,
+      "swap": 0,
+      "sites": 3745,
+      "verified": 3611
+    },
+    "leaving_unseen_1-1": {
+      "n": 2958,
+      "learned": 2854,
+      "swap": 0,
+      "sites": 2850,
+      "verified": 2748
+    },
+    "leaving_unseen_1-2": {
+      "n": 2958,
+      "learned": 2854,
+      "swap": 0,
+      "sites": 2850,
+      "verified": 2748
+    },
+    "leaving_unseen_1-3": {
+      "n": 2958,
+      "learned": 2854,
+      "swap": 0,
+      "sites": 2850,
+      "verified": 2748
+    },
+    "leaving_unseen_1-4": {
+      "n": 2958,
+      "learned": 2854,
+      "swap": 0,
+      "sites": 2850,
+      "verified": 2748
+    },
+    "leaving_unseen_2-0": {
+      "n": 3883,
+      "learned": 3732,
+      "swap": 0,
+      "sites": 3726,
+      "verified": 3564
+    },
+    "leaving_unseen_2-1": {
+      "n": 2958,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2838,
+      "verified": 2715
+    },
+    "leaving_unseen_2-2": {
+      "n": 2958,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2838,
+      "verified": 2715
+    },
+    "leaving_unseen_2-3": {
+      "n": 2958,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2838,
+      "verified": 2715
+    },
+    "leaving_unseen_2-4": {
+      "n": 2958,
+      "learned": 2841,
+      "swap": 0,
+      "sites": 2838,
+      "verified": 2715
+    },
+    "leaving_unseen_3-0": {
+      "n": 3883,
+      "learned": 3760,
+      "swap": 0,
+      "sites": 3755,
+      "verified": 3591
+    },
+    "leaving_unseen_3-1": {
+      "n": 2958,
+      "learned": 2858,
+      "swap": 0,
+      "sites": 2854,
+      "verified": 2725
+    },
+    "leaving_unseen_3-2": {
+      "n": 2958,
+      "learned": 2858,
+      "swap": 0,
+      "sites": 2854,
+      "verified": 2725
+    },
+    "leaving_unseen_3-3": {
+      "n": 2958,
+      "learned": 2858,
+      "swap": 0,
+      "sites": 2854,
+      "verified": 2725
+    },
+    "leaving_unseen_3-4": {
+      "n": 2958,
+      "learned": 2858,
+      "swap": 0,
+      "sites": 2854,
+      "verified": 2725
+    },
+    "leaving_unseen_4-0": {
+      "n": 3883,
+      "learned": 3736,
+      "swap": 0,
+      "sites": 3730,
+      "verified": 3582
+    },
+    "leaving_unseen_4-1": {
+      "n": 2959,
+      "learned": 2851,
+      "swap": 0,
+      "sites": 2845,
+      "verified": 2735
+    },
+    "leaving_unseen_4-2": {
+      "n": 2959,
+      "learned": 2851,
+      "swap": 0,
+      "sites": 2845,
+      "verified": 2735
+    },
+    "leaving_unseen_4-3": {
+      "n": 2959,
+      "learned": 2851,
+      "swap": 0,
+      "sites": 2845,
+      "verified": 2735
+    },
+    "leaving_unseen_4-4": {
+      "n": 2959,
+      "learned": 2851,
+      "swap": 0,
+      "sites": 2845,
+      "verified": 2735
+    },
+    "leaving_unseen_5-0": {
+      "n": 3883,
+      "learned": 3746,
+      "swap": 0,
+      "sites": 3741,
+      "verified": 3593
+    },
+    "leaving_unseen_5-1": {
+      "n": 2959,
+      "learned": 2865,
+      "swap": 0,
+      "sites": 2861,
+      "verified": 2749
+    },
+    "leaving_unseen_5-2": {
+      "n": 2959,
+      "learned": 2865,
+      "swap": 0,
+      "sites": 2861,
+      "verified": 2749
+    },
+    "leaving_unseen_5-3": {
+      "n": 2959,
+      "learned": 2865,
+      "swap": 0,
+      "sites": 2861,
+      "verified": 2749
+    },
+    "leaving_unseen_5-4": {
+      "n": 2959,
+      "learned": 2865,
+      "swap": 0,
+      "sites": 2861,
+      "verified": 2749
+    }
+  },
+  "build_seconds": 37.41352128982544,
+  "product_geometry_cpu_task_seconds": 393.9954490661621,
+  "quantum_recomputed": 0
+}

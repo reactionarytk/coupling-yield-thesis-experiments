@@ -1,0 +1,1 @@
+{"device":"cpu","width":32,"layers":3,"heads":4,"attention_layers":1,"dropout":0.12,"optimizer":"AdamW","lr":0.001,"weight_decay":0.01,"schedule":"cosine","batch":64,"epochs":16,"early_stop":false,"loss":"SmoothL1 beta 0.1","gradient_clip":2,"rbf":16,"cutoff":4,"neighbors":4,"bias":[2,1,0.5],"seeds":[524,525,526]}

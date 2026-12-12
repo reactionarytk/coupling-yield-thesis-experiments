@@ -1,0 +1,13 @@
+{
+ "base":"57738aa5c0df941fd5abed4e87da69f73e110a81",
+ "splits":"../role_site_feature_selection_v11/chapter4_feature_manifest.json",
+ "pool":"RSAY development only, no independent calibration. Three grouped 5-fold holdouts. Four internal grouped banks on first product scaffold development fold for convergence diagnostics. No tuning on shared data. All 15 final refits fixed duration independent of other folds.",
+ "primary":"product_scaffold full test MAE, 524 M4 vs historical RF. Practical gain 0.2 points plus positive paired interval. M3 and XGB core controls; other comparisons exploratory.",
+ "bootstrap":"3000 draws per direction resampling full structural groups within folds, seed 524 + protocol index. Re-rank top 10% within resampled fold via RSAY rank and round. Retain original RF mask for candidate valuation. High yield >=80.",
+ "seeds":[524,525,526],
+ "plan":"M3 M4 all seeds. Primary ablations seed 524 all folds. Further matched perturbations only if M4 beats GINE and RF by 0.2 on first four-bank development diagnostic; otherwise stop expansion. No seed selection.",
+ "arms":["M3","M4","noSpace","noLocal","noBias","noDelta"],
+ "input":"Verified chapter 2 slot and center proposals, product reconstruction and unambiguous atom correspondences only. ETKDGv3/524 MMFF94s or UFF 180. Limited xTB attributes; no quantum refits.",
+ "geometry":"within each molecule only; directed nonbonded top 4 within 4 angstrom per receiving atom, boundary ties included, 16 Gaussian RBF, centers 0..4 gamma 4. Retain nonlocal edges to isolate the site contribution.",
+ "fairness":"Re-run original RF and XGB with pooled local and 3D summaries. M3 same molecular and condition sources, parameter-matched 2D graph control. Compare identical outer indices."
+}
