@@ -10,3 +10,5 @@
 - SCAY P3 · 五个估值器的 C0 至 C4 校正已锁定，开始严格分组二级验证。前序 d48ace7。恢复见 experiments/suzuki1/scay_v1/README.md。
 
 - SCAY P4 · 锁定自适应策略，30 份决策中仅含硼未见 F2 两折通过，限这两折进行 P5。前序 b2b1a3a。恢复见 experiments/suzuki1/scay_v1/README.md。
+
+- SCAY P5 · 已冻结全部外层估值，仅含硼未见第二和第五折开展匹配位点消融。前序 1513f43。恢复见 experiments/suzuki1/scay_v1/README.md。
