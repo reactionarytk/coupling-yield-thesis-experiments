@@ -1,10 +1,10 @@
 stage,status,reason
 P3,pilot_complete,"8/8 capacity settings, scaffold_1 inner 1 only"
-P4 guided,pending,"0/1 matched banks improved >=0.2 vs both, require 3/4"
+P4 guided,stop,"0/2 paired successes vs both; 3 banks already failed at least one threshold, require 3/4"
 P4/P5 F2,complete,4/4 completed banks
 P4/P5 G0,complete,4/4 completed banks
-P4/P5 G1,pending,3/4 completed banks
-P4/P5 F4,pending,1/4 completed banks
+P4/P5 G1,complete,4/4 completed banks
+P4/P5 F4,pending,2/4 completed banks
 P4/P5 F5,pending,1/4 completed banks
 P6,not_run,"Literature and development evidence incomplete. No transfer, FiLM or hyperparameter choice from tests."
 P7/P8 new mechanisms,not_run,"Requires competitive development results. No guided attention, 3D or site expansion yet."

@@ -65,7 +65,9 @@ def contrasts():
  decision('P3','pilot_complete','8/8 capacity settings, scaffold_1 inner 1 only')
  n=a[(a.model=='G1')&a.reference.isin(['G0','G-FFN'])].groupby('bank').gain.agg(['min','count'])
  n=n[n['count']==2];win=int((n['min']>=.2).sum())
- decision('P4 guided','pending' if len(n)<4 else ('eligible' if win>=3 else 'stop'),f'{win}/{len(n)} matched banks improved >=0.2 vs both, require 3/4')
+ results=a[(a.model=='G1')&a.reference.isin(['G0','G-FFN'])]
+ impossible=int(results[results.gain<.2].bank.nunique())
+ decision('P4 guided','stop' if impossible>1 else 'pending' if len(n)<4 else ('eligible' if win>=3 else 'stop'),f'{win}/{len(n)} paired successes vs both; {impossible} banks already failed at least one threshold, require 3/4')
  for name in ['F2','G0','G1','F4','F5']:
   z=dev[dev.model.str.endswith('_'+name)]
   decision('P4/P5 '+name,'complete' if len(z)==4 else 'pending',str(len(z))+'/4 completed banks')
@@ -97,7 +99,7 @@ def publish():
  draw(perf,'MAE','external','全产率 MAE（产率百分点，越低越好）');draw(app,'precision','selection','各折前 10% 的达标比例（%，越高越好）')
  fold=frame('completed_fold_metrics');screen=frame('completed_fold_screening');val=frame('completed_fold_fixed')
  main=frame('paired_bootstrap');tmp=frame('partial_intervals')
- ci=pd.concat([main,tmp],ignore_index=True)
+ ci=main.copy() if tmp.empty else pd.concat([main,tmp],ignore_index=True)
  ci=ci[(ci.reference=='RF')&(ci.metric=='MAE')&ci.arm.isin(['M4','Y1','Y0','Y2','N0','F2'])]
  ci=ci.drop_duplicates(['protocol','arm','folds'])
  f,ax=pl.subplots(figsize=(9,.4*len(ci)+1.9))
