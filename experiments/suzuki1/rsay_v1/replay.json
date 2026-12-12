@@ -1,0 +1,20 @@
+{
+  "legacy": [
+    2866,
+    2373,
+    2338,
+    1559
+  ],
+  "strict": [
+    2862,
+    2369,
+    2335,
+    1557
+  ],
+  "order": [
+    "valid",
+    "top_tied",
+    "both_separate",
+    "both_joint"
+  ]
+}

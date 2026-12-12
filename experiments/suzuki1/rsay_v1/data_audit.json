@@ -1,0 +1,60 @@
+{
+  "protocol_sha256": "d196f3166feffe8c2b3ba39f27371a4c56c57bdb6de2bb47b0860f39bb3b5e1b",
+  "reference": "5f4108c832aef158ed114676798b1b9ede5fec0e",
+  "verified_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e",
+  "outer_hashes": 45,
+  "bank_hashes": 120,
+  "original_rows": 4684,
+  "historical_chapter2_success": 4610,
+  "prediction_rows": 4627,
+  "unique_record_ids": 4627,
+  "unique_reaxys_reaction_ids": 4627,
+  "yield_gte_80": 1285,
+  "unique_substrates": 3243,
+  "xtb_success": 3219,
+  "bilateral_xtb": 4583,
+  "molecule_status": {
+    "ok": 3219,
+    "radical_or_disconnected": 24
+  },
+  "cache_signature": [
+    "ETKDGv3-seed524-MMFF94s-or-UFF-GFN2-singlepoint-v2",
+    "2023.09.6",
+    "debf27a9e0fa4bfb5ca75aafe4b90d8211f08ec2f4a482f375a4987212eaa12a"
+  ],
+  "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+  "input_sha256": {
+    "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+    "source_cache.jsonl": "e6277d125924f0506b867667e07a905a0262ab6ffbe7a07ba2b7cf850328d03a",
+    "source_extraction_evidence.json": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+    "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+  },
+  "record_id_sha256": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+  "condition_audit": {
+    "CatalystSMILES": {
+      "raw_tokens": 55,
+      "malformed_token_occurrences": 20,
+      "lower_case_collision_keys": 0,
+      "affected_records": 0
+    },
+    "SolventSMILES": {
+      "raw_tokens": 28,
+      "malformed_token_occurrences": 0,
+      "lower_case_collision_keys": 0,
+      "affected_records": 0
+    },
+    "temperature": {
+      "point": 3805,
+      "range": 133,
+      "multiple": 115,
+      "missing": 574,
+      "unparsed": 0
+    }
+  },
+  "scaffold_split_sha256": "bd57815a3f2d5591d27f7d04efa8494c50eb40ddfc869f8a4948565554ead4db",
+  "archive": {
+    "round_trip": 4595,
+    "different_species": 30,
+    "unmapped": 2
+  }
+}
