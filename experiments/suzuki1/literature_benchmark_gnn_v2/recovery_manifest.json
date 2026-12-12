@@ -138,6 +138,41 @@
         "LB2_N0fold5_private.json"
       ],
       "member_count": 3
+    },
+    {
+      "archive": "LB2_Ypilot_private.zip",
+      "sha256": "7ac534c981150364117444bb9044fc885c42d7c0bef3799fa760b257247f44a7",
+      "size": 84098710,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json",
+        "LB2_P4mid_private.json",
+        "LB2_P45pilot_private.json",
+        "LB2_snapshot3_private.json",
+        "LB2_Ye7_private.json",
+        "LB2_N0fold5_private.json",
+        "LB2_G1stop_private.json"
+      ],
+      "member_count": 9
+    },
+    {
+      "archive": "LB2_YpilotFull_private.zip",
+      "sha256": "c10445a76a305140eaacfeb0d06468fcb3aeb0be58fee2457892173d88f4bca0",
+      "size": 97698320,
+      "restored": true,
+      "predecessors": [
+        "LB2_G1stop_private.json",
+        "LB2_N0fold5_private.json",
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json",
+        "LB2_P45pilot_private.json",
+        "LB2_P4mid_private.json",
+        "LB2_Ye7_private.json",
+        "LB2_Ypilot_private.json",
+        "LB2_snapshot3_private.json"
+      ],
+      "member_count": 1
     }
   ],
   "verified_readbacks": {
@@ -156,6 +191,18 @@
     "LB2_dev_Y0": {
       "sha256": "de0dab999c03380742dadff5138fe382c8dcbbb00d5fd9f1f36fb0a62dbb0e67",
       "members": 1,
+      "byte_restore": true
+    },
+    "LB2_G1stop": {
+      "sha256": "414e1cf4ea6b271e9023a81cacd1700aa715ba876a71f081c53603c6701edad1",
+      "commit": "e5cc4a19191fea637f60fafd39454dedc416316c",
+      "restored_files": 73,
+      "patch_matches_git": true,
+      "zip_matches_allow_checkout_eol": true
+    },
+    "LB2_G1stop_private": {
+      "sha256": "d2c2550d18c1fc22180391e484daa9099dd62f410f91ade58f793fb3821e4cb1",
+      "members": 3,
       "byte_restore": true
     },
     "LB2_N0fold5": {
