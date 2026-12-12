@@ -1,0 +1,17 @@
+{
+  "scope": "product_scaffold_1 inner group 1 ONLY. Exploratory after observed near-constant output. No change to any formal run.",
+  "reason": "Y1 validation prediction sd <0.01 yield points",
+  "probes": [
+    "input uniqueness and tokenizer ID boundaries",
+    "strict encoder load and weight changes",
+    "same weights pred SD with FP32 vs BF16",
+    "training-side scale and constant baseline"
+  ],
+  "arm": "Y0-D",
+  "reference": "Y0",
+  "differences": "change hidden_dropout_prob only from 0.7987 to pretrained config 0.1, changing the inherited classifier dropout too; hold attention dropout 0.1 fixed",
+  "epochs": 10,
+  "seed": 524,
+  "augment": false,
+  "stop": "one configuration, no selection or outer use. Keep all outcomes. No DA retuning from tests."
+}
