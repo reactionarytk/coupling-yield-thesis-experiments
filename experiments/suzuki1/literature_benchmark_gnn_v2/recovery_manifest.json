@@ -1,0 +1,42 @@
+{
+  "original": {
+    "RSGT_P0.tar.gz": {
+      "archive": "RSGT_P0.tar.gz",
+      "bytes": 13719062,
+      "sha256": "40eb1c73f76f89119939ca81266f1d60466aee622390c705c50ba3fe865f48a6",
+      "members": 4562,
+      "verified": true
+    },
+    "RSGT_P1.tar.gz": {
+      "archive": "RSGT_P1.tar.gz",
+      "bytes": 52326890,
+      "sha256": "1c8b7e1b254b36f1aed949ee1219c764c919d77ea3ad647f0ef850f015e398ba",
+      "members": 1,
+      "verified": true
+    },
+    "RSGT_P3_524.tar.gz": {
+      "archive": "RSGT_P3_524.tar.gz",
+      "bytes": 19496000,
+      "sha256": "a4350a072f2cf417d745963d5d93d389e6393df39c1c724ff5268a383db9250e",
+      "members": 30,
+      "verified": true
+    },
+    "RSGT_P3_525.tar.gz": {
+      "archive": "RSGT_P3_525.tar.gz",
+      "bytes": 19495457,
+      "sha256": "6c674b7790c40ac2334760ef57c019c25d9faa86c17b361d97b8b7ed762d6f09",
+      "members": 30,
+      "verified": true
+    },
+    "RSGT_P3_526.tar.gz": {
+      "archive": "RSGT_P3_526.tar.gz",
+      "bytes": 19486290,
+      "sha256": "30ea48123cae9d8816594bc5521870b1673217730f250ce866a4af98ee4ec5f8",
+      "members": 30,
+      "verified": true
+    }
+  },
+  "RSAY": "RSAY/p0/input.pkl + p5; see ../rsay_v1/recovery.json",
+  "reference": "private/rsgt",
+  "checkpoint": "private/N0_* and private/Y* outside repository, see separate backup receipts"
+}

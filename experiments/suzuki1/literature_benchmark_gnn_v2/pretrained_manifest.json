@@ -1,0 +1,21 @@
+{
+  "wheel": "rxnfp-0.1.0-py3-none-any.whl",
+  "source": "https://pypi.org/project/rxnfp/0.1.0/",
+  "package_license": "MIT per metadata; no separate redistribution of weights",
+  "overlap": "unknown",
+  "sha256": "c5c1e818add6f34539a6b29bc680c47c9e7311e9383d1b34ce901481e34b58cf",
+  "files": {
+    "rxnfp/tokenization.py": "682df5c07744384a09eb0c25d16941df66b1ec943d6f29051deba122e140e66a",
+    "rxnfp/models/transformers/bert_pretrained/config.json": "024d89cb6056e146e066ebbcd9d565d6968d53e82953570a8b110b26495d7d4b",
+    "rxnfp/models/transformers/bert_pretrained/pytorch_model.bin": "50a6ed263d33ae759affa82c1e85554cc5ea9f56145f5c7fb39b6c25d4356437",
+    "rxnfp/models/transformers/bert_pretrained/vocab.txt": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd"
+  },
+  "author_scripts": {
+    "07_testtime_augmentation.ipynb": "719b1ffc0208c8ec29b5a1188e81de71c353c8bb6135c3604fa36f7004ec0e3c",
+    "augmentation.py": "53ef1fe8f6b3231b3e320453dd2bcad823ab9ee6eb7948f8ea7df3b6f8061dd4",
+    "core.py": "5594d93d978b73a19e51834a7251ab6a86c70267322b3a02291244115e029357",
+    "launch_suzuki_miyaura_training.py": "587c62569260e411b3b14f002e97aedd4e392b57aac481445ee42297fced2998",
+    "LICENSE": "4cd19ee3f984c4cf21234b36d941f80fe7cbac61b4a104a558813cd3948857ce",
+    "repro_neurips_buchwald_hartwig_experiments.py": "db5f17e39ddab57a490626bf89e36a268dc82dd8c1bb1d7aaf572507059caf5e"
+  }
+}

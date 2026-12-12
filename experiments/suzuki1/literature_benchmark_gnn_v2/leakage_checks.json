@@ -1,0 +1,157 @@
+{
+  "outer_hashes": 45,
+  "inner_hashes": 120,
+  "checks": {
+    "product_scaffold_1": {
+      "n": [
+        2960,
+        741,
+        926
+      ],
+      "manifest_sha256": "4330915389f3d11e92368ae3add7984cbd93cb32f142b686340e87e142329a6c",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "product_scaffold_2": {
+      "n": [
+        2960,
+        741,
+        926
+      ],
+      "manifest_sha256": "5f878fe94236c01bed03a886ff9e7c1040dae22537f81c18c4456853e98892b4",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "product_scaffold_3": {
+      "n": [
+        2961,
+        741,
+        925
+      ],
+      "manifest_sha256": "e960b0e060bfa4e9febf5615a0025366887bb82fffb0eb1229ac74c235302224",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "product_scaffold_4": {
+      "n": [
+        2961,
+        741,
+        925
+      ],
+      "manifest_sha256": "0af234112b40d09d347243448398a24aadc6d38328496ff9da75088511569a32",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "product_scaffold_5": {
+      "n": [
+        2961,
+        741,
+        925
+      ],
+      "manifest_sha256": "55302626b5a1288450c240e22c4f3e11c5067eecea16b6269a3736cdae25e787",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "boryl_unseen_1": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "2e1b0ba4f66fc84f789f231f7e935777f769dce78914a185ee9dfef27ea74583",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "boryl_unseen_2": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "16edf26e355b92992f4544e50a2c9dece2ebc97cd279b6f6276bb4ec29905ef3",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "boryl_unseen_3": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "3397654e6239f7b61dc208b831af6512a0bfd8df487e8ea816f425939873557b",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "boryl_unseen_4": {
+      "n": [
+        2959,
+        740,
+        924
+      ],
+      "manifest_sha256": "9fd4cef37889cd0062cb30d07d811400d39bfacf0e182c7a650759802d0e36fa",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "boryl_unseen_5": {
+      "n": [
+        2959,
+        740,
+        924
+      ],
+      "manifest_sha256": "20c0b6f7b1d980e5e8ce5b30ac0d880ac0ee073b9c56aa502aae2cc55690d926",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "leaving_unseen_1": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "fd85487f50d3d3ecc24d98237695a9bc2113a8d26a89853e2351d1eb5f9e739d",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "leaving_unseen_2": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "6be2b8840a6876f30ee50db7db6cce99df4c7eb89f13794f495f8154ca50c1e0",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "leaving_unseen_3": {
+      "n": [
+        2958,
+        740,
+        925
+      ],
+      "manifest_sha256": "6ad4b9a07808c6dcaec1c1ca60f0c62a6791e1d42596d94560d06525e6e51d63",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "leaving_unseen_4": {
+      "n": [
+        2959,
+        740,
+        924
+      ],
+      "manifest_sha256": "144c1876cfc1049d659695dde2b952eee5f243f78995158fa7e90723424027f4",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    },
+    "leaving_unseen_5": {
+      "n": [
+        2959,
+        740,
+        924
+      ],
+      "manifest_sha256": "02ce657f29c8f11f886bfc16bb989519a788dc3f7e10b092b689c7642ef115b1",
+      "duplicate_pairs_dev_test": 0,
+      "group_overlaps": 0
+    }
+  },
+  "limitation": "target supplied a priori is a retrospective assumption; mapping not an N0/Y input"
+}

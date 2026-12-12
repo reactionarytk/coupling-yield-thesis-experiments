@@ -1,0 +1,23 @@
+{
+  "source": "rxn4chemistry/rxn_yields@d9e6b87ce1b881978490d68bfc00021e3b48127a",
+  "training": "repro_neurips_buchwald_hartwig_experiments.py randomized-only arm (rotated, fixed precursor order), BH recipe transferred to Suzuki1. No search; use fixed epoch 10. Development engineering first internal bank then fixed final on development pool. Validation banks not used to change fixed settings.",
+  "initialization": "rxnfp 0.1.0 bert_pretrained, SmilesTokenizer and author randomize_rxn; load every pretrained encoder tensor; new regression head; no public HTE finetuned weights",
+  "length": 300,
+  "dropout": 0.7987,
+  "batch": 16,
+  "epochs": 10,
+  "lr": 0.00009659,
+  "seed": 524,
+  "train": {
+    "Y0": 1,
+    "Y1": 15
+  },
+  "test": {
+    "Y0": 1,
+    "Y1": 1,
+    "Y2": 10
+  },
+  "Y2": "mean before clipping, rotated, on Y1 weights",
+  "mixed_precision": "bfloat16 if supported, dynamic batch padding, AdamW with no decay for bias/LayerNorm and zero warmup linear decay; log truncation rates",
+  "fixed": "all molecules from normalized fields joined with dots, order boryl/leaving/catalyst/solvent>>desired product. Omit text reagent and temperature. Pretraining overlap unknown. No test labels before evaluation."
+}

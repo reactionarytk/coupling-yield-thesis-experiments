@@ -1,0 +1,52 @@
+{
+  "version": "Suzuki1-LB2.0",
+  "base": "86a6f20b5f1666df7454233ad126121b9fe8601f",
+  "seed": 524,
+  "manifest": "../role_site_feature_selection_v11/chapter4_feature_manifest.json",
+  "boundary": "4 internal banks per dev set. No calibration. First product scaffold internal bank for engineering; 3x5 formal folds dev only. Primary scaffold MAE vs historical RF, others exploratory, all developmental.",
+  "N0": "author model+loss, fixed A/B, valid catalysts,solvents as disjoint fields, empty if missing, product; batch128 drop_last, AdamW .001 wd .05 clip 5, warmup10 cosine500 min1e-5, patience15 on group validation MAE MC5, final MC30. N1 identical. Refit dev at rounded median best epoch of 4 banks, same LR horizon.",
+  "Y": "rxnfp bert_pretrained and author vocab required; Y0,Y1,Y2. Freeze DA recipe before fitting. Split then augment.",
+  "diagnostics": {
+    "models": [
+      "M3",
+      "M4"
+    ],
+    "hidden": [
+      32,
+      128
+    ],
+    "epochs": [
+      16,
+      100
+    ],
+    "patience": 15,
+    "selection": "inner MAE",
+    "G": [
+      "G0",
+      "G1",
+      "G1-FFN"
+    ],
+    "F": [
+      "Morgan-MLP",
+      "Morgan-G0",
+      "Morgan-G1",
+      "Morgan-FFN"
+    ],
+    "conditional": "no guided attention unless G1 improves both G0 and FFN by 0.2 pp on >=3/4 internal folds; no expansion unless within .3 of RF and strongest verified literature comparator across >=3/4 development folds",
+    "fixes": "log all repairs. At most two optimization changes per family prior to full restart."
+  },
+  "metrics": {
+    "bootstrap": 3000,
+    "paired": "structure groups within outer folds, RF list retained for valuation; re-rank each sample for screening",
+    "high": 80,
+    "threshold_inclusive": true,
+    "rank": "phase2_calibration.ranks",
+    "fractions": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "k": "max(1,round(n*fraction))",
+    "severe": ">10 pp"
+  }
+}

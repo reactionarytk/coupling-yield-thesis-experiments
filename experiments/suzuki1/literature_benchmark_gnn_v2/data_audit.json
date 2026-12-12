@@ -1,0 +1,64 @@
+{
+  "raw": 4684,
+  "N": 4627,
+  "high": 1285,
+  "exact80": 96,
+  "ambiguous": 4,
+  "substrates": 3243,
+  "xtb_success": 3219,
+  "bilateral": 4583,
+  "missing_graphs_by_slot": [
+    0,
+    0,
+    27,
+    45,
+    0
+  ],
+  "input_hashes": {
+    "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+    "source_cache.jsonl": "e6277d125924f0506b867667e07a905a0262ab6ffbe7a07ba2b7cf850328d03a",
+    "source_extraction_evidence.json": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+    "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+  },
+  "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+  "ids_hash": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+  "pkl": "e1f11a249dbb46acd68a410aa07be17c1e4cd7a5f5ae291c012ee2f6ca68f3d0",
+  "unique_input_tuples": 4626,
+  "manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e",
+  "historical_GNAN": {
+    "n": 4627,
+    "mae": 16.874401401123837,
+    "folds": {
+      "1": {
+        "budget_epochs": 18,
+        "selected_epoch": 18,
+        "n_fit": 2960,
+        "n_val": 741
+      },
+      "2": {
+        "budget_epochs": 18,
+        "selected_epoch": 14,
+        "n_fit": 2960,
+        "n_val": 741
+      },
+      "3": {
+        "budget_epochs": 18,
+        "selected_epoch": 18,
+        "n_fit": 2961,
+        "n_val": 741
+      },
+      "4": {
+        "budget_epochs": 18,
+        "selected_epoch": 18,
+        "n_fit": 2961,
+        "n_val": 741
+      },
+      "5": {
+        "budget_epochs": 18,
+        "selected_epoch": 18,
+        "n_fit": 2961,
+        "n_val": 741
+      }
+    }
+  }
+}
