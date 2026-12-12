@@ -1,0 +1,66 @@
+{
+  "source": "../scay_v1/recovery_manifest.json",
+  "source_sha256": "19f89bb8d0e76920a4217cbccb2000def50f93a90a78e2365924aeb2b986da8f",
+  "protocol_sha256": "7804520eda17216dff3ab4475fd584c9309e39f639820df2bd9157e66eaf403e",
+  "config_sha256": "bbd5c56fcac0fd03f062b2e97cb7191498296baa7a5e23b25692bcc2d1e767d3",
+  "relative_root": "private/rsgt",
+  "archives": [
+    {
+      "archive": "RSGT_P0.tar.gz",
+      "bytes": 13719062,
+      "sha256": "40eb1c73f76f89119939ca81266f1d60466aee622390c705c50ba3fe865f48a6",
+      "members": 4562,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P1.tar.gz",
+      "bytes": 52326890,
+      "sha256": "1c8b7e1b254b36f1aed949ee1219c764c919d77ea3ad647f0ef850f015e398ba",
+      "members": 1,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P2.tar.gz",
+      "bytes": 5116618,
+      "sha256": "9af8a399f2f070b5b9a4d0c0c826edd43091d6c1240c20dac09aa16eb835cd1c",
+      "members": 8,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P3_524.tar.gz",
+      "bytes": 19496000,
+      "sha256": "a4350a072f2cf417d745963d5d93d389e6393df39c1c724ff5268a383db9250e",
+      "members": 30,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P3_525.tar.gz",
+      "bytes": 19495457,
+      "sha256": "6c674b7790c40ac2334760ef57c019c25d9faa86c17b361d97b8b7ed762d6f09",
+      "members": 30,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P3_526.tar.gz",
+      "bytes": 19486290,
+      "sha256": "30ea48123cae9d8816594bc5521870b1673217730f250ce866a4af98ee4ec5f8",
+      "members": 30,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_P5.tar.gz",
+      "bytes": 38403610,
+      "sha256": "af87d2ed953f1fcc87d19a5aa3353f9e69940bd03bd5d565fd78818628c5c95c",
+      "members": 60,
+      "verified": true
+    },
+    {
+      "archive": "RSGT_trees.tar.gz",
+      "bytes": 56398615,
+      "sha256": "f97524bd0065d274019a3d24a282555f5bc59e2b999c301024718a18563bab07",
+      "members": 15,
+      "verified": true
+    }
+  ],
+  "tests": "restored_*.csv; geometry and tensors verified by SHA-256 for all members"
+}

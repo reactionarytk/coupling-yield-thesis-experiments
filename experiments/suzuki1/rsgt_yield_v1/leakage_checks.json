@@ -7,5 +7,17 @@
   "raw_map_ids": false,
   "calibration": "never fitted",
   "condition_vocabulary": "fit partition only",
-  "split_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e"
+  "split_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e",
+  "outer_gnn": 90,
+  "outer_ablation": 60,
+  "dev_gnn": 8,
+  "projected_tree": 30,
+  "restored_models": 188,
+  "max_replay_difference": 0.0,
+  "checks_rerank_and_AP": 50,
+  "primary_and_control_intervals": 957,
+  "all_modules_intervals_include_zero": true,
+  "blind_reconstruction": "all active correspondences reproduce with target and two substrates; not a test of proposal recall",
+  "temperature": "mean and std from valid training temperatures",
+  "term": "fixed epochs; no outer tuning"
 }
