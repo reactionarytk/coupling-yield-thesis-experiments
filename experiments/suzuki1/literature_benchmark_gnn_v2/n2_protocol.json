@@ -1,0 +1,13 @@
+{
+  "name": "N2 optional conditional GNAN adaptation",
+  "scope": "After N0 preregistration and partial N0 outcomes. Exploratory first product_scaffold_1 development pool only. No external confirmation, no change to N0/Y.",
+  "banks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "input": "N0 molecular slots + original phase2 typed vector, vocabulary fit on bank training set only. Standardize temperatures on observed training temperatures. Missing values at train mean plus flags.",
+  "fusion": "Residual context shift shared across the four component tokens. Linear to 32, SiLU, Linear to 1024 no bias initialized to zero. Retain four role one-hot slots and shared readout head.",
+  "frozen": "Fixed inherited optimizer, MC dropout, stopping and author loss. One setting. Compare validation MAE with N0 on the same four groups. No search. No transfer to external tests."
+}
