@@ -1,0 +1,19 @@
+{
+ "name":"SCAY-v1", "source":"d92c6153fcf0c0b3247827d8426e965f89266fca","data_reference":"5f4108c832aef158ed114676798b1b9ede5fec0e",
+ "split":"../role_site_feature_selection_v11/chapter4_feature_manifest.json", "rsay":"../rsay_v1/protocol.json",
+ "seed":524,"seed_formula":"RSAY 524+100*fold+bank; extra within-half gate proxy seed adds 1000. Bootstrap seed 524 + protocol index in RSAY order",
+ "pools":"3 x 5 original outer folds. Four development validation banks, two group-disjoint halves inside each bank fit. Calibration labels only estimate final offsets. No response-based test decisions.",
+ "threshold":80,"inclusive":true,"selectors":["RF","RFclass","XGBclass","Q","F1","F2","target"],"fractions":[0.05,0.1,0.2],
+ "ordering":"RSAY ranks within each pool. Top max(1,round(n*f)); unsigned row key multiplied by golden ratio constant for ties. Regression rank for RF, P(Y>=80) otherwise.",
+ "primary":{"protocol":"product_scaffold","selector":"RF","fraction":0.1,"estimator":"F2","comparison":"C2 MAE minus dev-selected adaptive policy MAE (A0 if stopped). RF prespecified parallel secondary. H1 C1 vs C2. H3 B2 vs B1 and B3 if reached."},
+ "baselines":["RF","Q","F1","F2","F4"],"corrections":{"C0":"identity","C1":"all calibration median","C2":"matched selected calibration median","C3":"selected calibration mean","C4":"two equal selected rank bins, pooled development OOF bin medians + selected calibration median residual after bin prediction"},
+ "development":"Generate strict RF and gate OOF per bank. For each validation group, residual fitting data use only its bank fit, split into two cross-predicted halves. Where gates needed for those halves, reserve one GroupKFold(4) partition inside each half fit to learn proxy gate on fresh held-out experts; fix proxy retrieval at leaving priority L0 .4 K20 tau .1. Reuse archived G weights. No bank validation labels in any upstream train step. Use nested candidate library offsets as validation proxies, never independent calibration labels.",
+ "p4_trigger":"For each outer fit and RF/F2 separately, same sign nonzero median residual contrast in >=3 of 4 development validation banks with absolute median bank contrast >=1 pp in at least one prespecified state median split. Exploratory screen only.",
+ "state":["selector percentile","estimator point","P80 (Q for RF)","q90-q10 (Q for RF)","absolute Q and R3 median gap"],
+ "methods":{"A0":"C2","A1":"C4 with bin deviation multiplied by n/(n+20)","A2":"standardized QuantileRegressor q=.5 alpha=.05 highs","A3":"standardized mean squared distance, all candidates Gaussian h=1, effective count shrink to pool median, kappa grid, no extrapolation beyond 1 SD outside any fitted coordinate; fallback to median if ESS<3. No-shrink diagnostic same fallback."},
+ "kappa":[5,10,20,50],"offset":"All nonconstant shapes get one matched median residual intercept. Offsets before clipping [0,100].",
+ "decision":"Choose minimum pooled strict validation MAE improvement >=.2 pp vs A0 and >=3 positive banks, order A1,A2,A3 with increasing kappa to break ties, else A0. Practical reference only. If any passes run P5 with kernel at best development kappa; report on eligible folds only. Otherwise stop. No test changes.",
+ "p5":"B0 kernel state, B1 + two global maxima and joint, B2 + two L0 site maxima and valid flag, B3 matched both-side near control (same fit and query masks as B2), B4 B2 no shrink. No J. Fixed role slots. Secondary.",
+ "inference":"3000 within-fold group draws with replacement. Fixed selected rows for estimation; re-rank by multiplicity for screening hits and precision. Percentile paired 95% CI, no refit. Positive gain favors proposed. Other comparisons exploratory.",
+ "sensitivity":"Screen all budgets. C0-C4 sensitivity for S3-S6 lists at 10 percent. Bias=r=y-pred, severe if abs(r)>10; bins <=30, (30,60], (60,80), [80,90), >=90."
+}
