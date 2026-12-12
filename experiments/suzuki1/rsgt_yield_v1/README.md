@@ -7,3 +7,5 @@ P0 运行 python geometry.py 和 python prepare_graphs.py。已有 xyz 文件跳
 P1 运行 python tensors.py 和 python engineering.py。检查点写到 RSG/runs，临时 .part 每四轮原子替换，最后将权重、优化器、调度器、随机状态、历史和预测写入 .pt。恢复时加载相同签名的中间状态或跳过已完成项。
 
 P2 运行 WORKERS=8 python experiment.py dev 和 python development.py。仅第一个骨架折开发集四折，同折 SCAY 原 RF 与 RSAY 150 树 XGB。未达追加位点扰动门槛，冻结配置不调整。P3 分别执行 python experiment.py seed524、seed525、seed526，每个命令使用相同脚本名。P5 运行 python experiment.py ablate。每次重跑仅续训未完成的同配置任务。禁止以不同源代码版本复用目录。
+
+主种子完成后运行 python summarize.py 1。完成全部种子及消融后运行 python trees.py 和 python summarize.py 3 abl tree。RFplus 与 XGBplus 在既有共同输入上追加分子内节点、边、径向基的均值及标准差，以及仅在中心双重核验通过时可用的局部汇总。它们属于额外信息对照，不等价于原子级图输入。早期试跑的树模型未完全屏蔽重建失败记录的中心电荷，在计算评价前已隔离，使用 extra 目录的修正版。
