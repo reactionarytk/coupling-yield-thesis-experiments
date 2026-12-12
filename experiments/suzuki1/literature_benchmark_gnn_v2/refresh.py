@@ -153,5 +153,7 @@ def publish():
  '## 数据及复现范围',
  '4684 条原始反应中，4627 条用于预测，高产率 1285 条，其中恰为 80% 的有 96 条。保留独立校正池，模型选择限于开发池。GNAN 与 Yield-BERT 使用可解析的催化剂及溶剂分子，未纳入 RF 所用的文本试剂或温度，因此跨模型差异包含条件信息覆盖差异。两个作者实现均作了 Suzuki1 适配。',
  '[容量及工程审计](historical_audit.md) · [文献适配](literature_reproduction_audit.md) · [复现说明](README.md) · [训练进度](training_status.csv)']
+ from brief import summary
+ text.insert(2,summary())
  (H/'REPORT.md').write_text('\n\n'.join(text)+'\n',encoding='utf8')
 if __name__=='__main__':publish()

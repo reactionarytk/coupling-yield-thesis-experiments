@@ -89,6 +89,11 @@ def outer():
     if budget==.1 and name not in ['N0','Y0','Y1','Y2']:
      ref=refm[(refm.protocol==protocol)&(refm.model==name)].iloc[0]
      assert abs(vals['MAE']-ref.MAE)<1e-5 and ref.hits==app[-1]['hits'] and abs(ref.fixed_MAE-fixed[-1]['MAE'])<1e-5,(protocol,name)
+ sd=pd.DataFrame(seeds)
+ sd['model']=sd['model'].str.split('_').str[0]
+ sd['mean_seed_MAE']=sd.groupby(['protocol','model']).MAE.transform('mean')
+ sd['sd_seed_MAE']=sd.groupby(['protocol','model']).MAE.transform('std')
+ seeds=sd.to_dict('records')
  for n,l in [('overall_metrics',perf),('fold_metrics',folds),('seed_metrics',seeds),('high_yield_metrics',app),('fixed_candidate_metrics',fixed)]:put(n,l)
  print('verified rows',len(perf),len(folds),len(seeds))
 if __name__=='__main__':
