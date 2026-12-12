@@ -4,3 +4,5 @@
 - SCAY P0 · 核对 105 组命中并复现固定名单 MAE，已补足校正池和 60 份开发折外预测。前序 17b9115。恢复见 experiments/suzuki1/scay_v1/README.md。
 
 - SCAY P1 · 候选状态初筛通过 F2 十五折和 RF 十四折，保留未通过折回退，下一步冻结各预算名单。前序 e11ce24。恢复见 experiments/suzuki1/scay_v1/README.md。
+
+- SCAY P2 · 固定七种筛选器三档预算的独立名单，下一阶段拟合强基线。前序 05f7afb。恢复见 experiments/suzuki1/scay_v1/README.md。
