@@ -5,3 +5,5 @@
 P0 运行 python geometry.py 和 python prepare_graphs.py。已有 xyz 文件跳过。禁止对非本人可信来源使用 pickle。沿用 RSAY 已归档的拟合折角色及模板，逐折验证训练与查询记录。只在给定目标物与重建图完全匹配时使用对应信息，允许同一目标的对称原子保留未映射状态。结构回退保留全体预测记录。
 
 P1 运行 python tensors.py 和 python engineering.py。检查点写到 RSG/runs，临时 .part 每四轮原子替换，最后将权重、优化器、调度器、随机状态、历史和预测写入 .pt。恢复时加载相同签名的中间状态或跳过已完成项。
+
+P2 运行 WORKERS=8 python experiment.py dev 和 python development.py。仅第一个骨架折开发集四折，同折 SCAY 原 RF 与 RSAY 150 树 XGB。未达追加位点扰动门槛，冻结配置不调整。P3 分别执行 python experiment.py seed524、seed525、seed526，每个命令使用相同脚本名。P5 运行 python experiment.py ablate。每次重跑仅续训未完成的同配置任务。禁止以不同源代码版本复用目录。

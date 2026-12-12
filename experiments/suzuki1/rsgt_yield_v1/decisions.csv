@@ -1,0 +1,2 @@
+stage,criterion,gain_M3,gain_RF,matched_secondary,next_step
+P2,M4 at least 0.2 better than both M3 and RF,0.7213154183078458,-1.520555007455048,False,"15 outer folds x 3 seeds + primary ablations, no tuning"
