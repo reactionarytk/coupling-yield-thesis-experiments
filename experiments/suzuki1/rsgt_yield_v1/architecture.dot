@@ -1,0 +1,18 @@
+digraph G {
+ graph[rankdir=TB,fontname="Noto Sans CJK SC",pad=0.25,bgcolor="white",nodesep=.35,ranksep=.45,dpi=145]
+ node[shape=box,style="filled,rounded",fillcolor="#eaf3f6",color="#b1cdd4",fontname="Noto Sans CJK SC",fontsize=11,margin=".18,.12",fontcolor="#173f50"]
+ edge[color="#5b7887",arrowsize=.65]
+ a[label="两侧底物与指定目标产物\n二维原子、化学键和近似构象"]
+ b[label="按拟合折学习角色与父模板\n核验中心、断键、成键及原子对应"]
+ c[label="计划条件\n类别、温度与缺失标记"]
+ {rank=same;a;b;c}
+ d[label="共享 3 层图编码器\n化学键消息与分子内空间消息 · 原子状态 32 维",fillcolor="#d4ede6"]
+ e[label="4 头原子交叉注意力\n产物查询两侧底物"]
+ f[label="全局均值\n96 维"]
+ g[label="局部邻域与属性\n32 维"]
+ h[label="中心状态差与键变化\n32 维"]
+ j[label="条件编码\n32 维"]
+ {rank=same;f;g;h;j}
+ k[label="拼接 192 维 → 64 维 → 单个产率估值",fillcolor="#125d62",fontcolor="white"]
+ a->d;b->d;b->e[label="   ",style=dashed];d->e;c->j;e->{f g h}; {f g h j}->k
+}

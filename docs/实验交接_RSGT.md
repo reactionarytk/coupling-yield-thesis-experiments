@@ -12,3 +12,5 @@ research/suzuki1-rsgt-yield-v1。使用新增阶段私有快照恢复，不覆�
 - RSGT P3b · 第二种子完成 15 折，含硼方向相对二维模型的差值改变符号，按计划继续。前序 1254dd9。恢复见 experiments/suzuki1/rsgt_yield_v1/README.md。
 
 - RSGT P3c · 三种子共 90 个外层模型已完成，核对 4269 条目标结构对应，保存主种子配对区间。前序 40d073b。恢复见 experiments/suzuki1/rsgt_yield_v1/README.md。
+
+- RSGT P4 · 扩展树对照与 3000 次分组配对评价完成，恢复 98 份图模型及 30 份树模型，预测完全一致。前序 20ad39c。恢复见 experiments/suzuki1/rsgt_yield_v1/README.md。

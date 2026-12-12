@@ -54,6 +54,7 @@ def fit(key,i,mode,seed,arr,tag):
     signature=sha([CONFIG,key,i,mode,seed,ids[a].tolist(),ids[b].tolist()])
     if tmp.exists():
         prev=torch.load(tmp,weights_only=False)
+        state=prev  # A final-round save may still be awaiting inference.
         assert prev['signature']==signature
         model.load_state_dict(prev['state']);opt.load_state_dict(prev['opt'])
         schedule.load_state_dict(prev['scheduler']);torch.set_rng_state(prev['rng'])
