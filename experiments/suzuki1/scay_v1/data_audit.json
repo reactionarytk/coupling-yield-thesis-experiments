@@ -1,0 +1,315 @@
+{
+  "source": {
+    "protocol_sha256": "d196f3166feffe8c2b3ba39f27371a4c56c57bdb6de2bb47b0860f39bb3b5e1b",
+    "reference": "5f4108c832aef158ed114676798b1b9ede5fec0e",
+    "verified_manifest_sha256": "7a74d73b952cd1e4e5c673f8e156c925ad7a2bf93c36fd5ee5a7e6e3e078c32e",
+    "outer_hashes": 45,
+    "bank_hashes": 120,
+    "original_rows": 4684,
+    "historical_chapter2_success": 4610,
+    "prediction_rows": 4627,
+    "unique_record_ids": 4627,
+    "unique_reaxys_reaction_ids": 4627,
+    "yield_gte_80": 1285,
+    "unique_substrates": 3243,
+    "xtb_success": 3219,
+    "bilateral_xtb": 4583,
+    "molecule_status": {
+      "ok": 3219,
+      "radical_or_disconnected": 24
+    },
+    "cache_signature": [
+      "ETKDGv3-seed524-MMFF94s-or-UFF-GFN2-singlepoint-v2",
+      "2023.09.6",
+      "debf27a9e0fa4bfb5ca75aafe4b90d8211f08ec2f4a482f375a4987212eaa12a"
+    ],
+    "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+    "input_sha256": {
+      "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+      "source_cache.jsonl": "e6277d125924f0506b867667e07a905a0262ab6ffbe7a07ba2b7cf850328d03a",
+      "source_extraction_evidence.json": "a92a296f286e8fe12a129c1e423ecd62c88842a465d7dc47e08faf5c9ca4f153",
+      "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+    },
+    "record_id_sha256": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+    "condition_audit": {
+      "CatalystSMILES": {
+        "raw_tokens": 55,
+        "malformed_token_occurrences": 20,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "SolventSMILES": {
+        "raw_tokens": 28,
+        "malformed_token_occurrences": 0,
+        "lower_case_collision_keys": 0,
+        "affected_records": 0
+      },
+      "temperature": {
+        "point": 3805,
+        "range": 133,
+        "multiple": 115,
+        "missing": 574,
+        "unparsed": 0
+      }
+    },
+    "scaffold_split_sha256": "bd57815a3f2d5591d27f7d04efa8494c50eb40ddfc869f8a4948565554ead4db",
+    "archive": {
+      "round_trip": 4595,
+      "different_species": 30,
+      "unmapped": 2
+    }
+  },
+  "protocol_hash": "f82926f569deec3fe03f4a9a92e6db6a4628c4216e9140fd8c6dc00f2c591e98",
+  "at80": 96,
+  "minimum": 3.0,
+  "maximum": 100.0,
+  "ambiguous": 4,
+  "splits": [
+    {
+      "key": "product_scaffold_1",
+      "dev": 2960,
+      "cal": 741,
+      "test": 926,
+      "groups": [
+        1300,
+        325,
+        402
+      ],
+      "hashes": [
+        "f46eca0d513cf47ef7a02dd7c8e5aa09fb88e3aaffd6a54f503535eafb5127f2",
+        "d33aa088e4ef80bdb07563329d06734169eb02cd0627083e47e72df9a918c24c",
+        "da2a6b63a3cb8409e681dc6dfd93787e8e0dea3f4e3b441baff19930d0eacbda"
+      ]
+    },
+    {
+      "key": "product_scaffold_2",
+      "dev": 2960,
+      "cal": 741,
+      "test": 926,
+      "groups": [
+        1301,
+        319,
+        407
+      ],
+      "hashes": [
+        "c83ebdab984316b7d29308760620993cc84a45a18b5d207bb72fca3c80ee7ba1",
+        "4eb980db6da9dd9c1ff8d3f1b56ac3406954d3f5374264af615b8a00e1aadeef",
+        "eb341a20114293fdd7d8b989efde503dce4db5c1bf46f4f4ace7f352f9bf5481"
+      ]
+    },
+    {
+      "key": "product_scaffold_3",
+      "dev": 2961,
+      "cal": 741,
+      "test": 925,
+      "groups": [
+        1302,
+        319,
+        406
+      ],
+      "hashes": [
+        "adf1cdb2c1a96b7bc2e655580bf47e604d9c91129051c62a7767632c45b80f30",
+        "c308b627c461c6119c374f0df51f52d19d3b60ae77023694abd52c2fcf0fe47b",
+        "0684c6370411c2d5594a032c9f62fe87ac60f4af2b3a680c6cebafdfd55218a6"
+      ]
+    },
+    {
+      "key": "product_scaffold_4",
+      "dev": 2961,
+      "cal": 741,
+      "test": 925,
+      "groups": [
+        1302,
+        319,
+        406
+      ],
+      "hashes": [
+        "db69754b6c73b7d51b912a8cb5dd5b66f048e5b53fb3794f43a30c6378c58d86",
+        "c120da6066553eab8c3bdb4be2456e603658163f7ce8bf8bb62b52eeac8865f5",
+        "69c4510a4db5a3190b1fd19bbfffbfa11383a8d6f4ff6c62cc28fe687d40b3df"
+      ]
+    },
+    {
+      "key": "product_scaffold_5",
+      "dev": 2961,
+      "cal": 741,
+      "test": 925,
+      "groups": [
+        1302,
+        319,
+        406
+      ],
+      "hashes": [
+        "c417801ef176c1a11aa8c2d67cb667aac1cd6f8c1ee0e18b1f179534c7ef8d60",
+        "098f9196b55815499c00f903078783c7489de9d86bf3e3e25e296c32cd28f82b",
+        "c525662a4c2397e7aad98400fc8b5acb73e4591b51485cf274cef8a07f9abc56"
+      ]
+    },
+    {
+      "key": "boryl_unseen_1",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        704,
+        174,
+        218
+      ],
+      "hashes": [
+        "939de0af5726d234d65e217fe5f0e7398c73a6140005898a2bde0d7690d50582",
+        "d71a9dbf53299775cf51bcf865cd6a597249bac85de31d75154505dd2922342b",
+        "c21649d6edf5a1f46d000439d642d4c021b5861dae366eb8ba30fad619df1547"
+      ]
+    },
+    {
+      "key": "boryl_unseen_2",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        704,
+        173,
+        219
+      ],
+      "hashes": [
+        "da3daee53f444937f3bb85f8c31d7a5ad8f7e23f460e9d96b9ac6b3e56f883f0",
+        "376ead8ff418151affd7a540c8b672fab89112ac3714fa2eeb4fc2d2906d4b68",
+        "862b6cd3accd86086253b0f624ccf553c64d5f72fa4945af2dec2457ecbed9b6"
+      ]
+    },
+    {
+      "key": "boryl_unseen_3",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        703,
+        173,
+        220
+      ],
+      "hashes": [
+        "50ca18d36c274b0496c0aa2ffdb8524fdd5cfb938ecf70b512c90b1b74f3a8c3",
+        "7e39245d144bc1e423786fd61edba7b3a365c3c3c0786422c7d0ac77e8b861ef",
+        "ae7a51903ba1e028652825be0b7a01293e076909606cb2685d41b797984f452c"
+      ]
+    },
+    {
+      "key": "boryl_unseen_4",
+      "dev": 2959,
+      "cal": 740,
+      "test": 924,
+      "groups": [
+        704,
+        173,
+        219
+      ],
+      "hashes": [
+        "c0deb4e63890c517a84ef0a8e04afaa88f860b05e11bebf1197c64430d11b1e4",
+        "3fa4a9ea9b4409806a9ff8782cb41be7aed54185a716bd5b9982a3a5c0dfaf80",
+        "4f5dcfa5984deb3d59d0ec54e413c78ce9645e1572c4ce18ec73fe748065f181"
+      ]
+    },
+    {
+      "key": "boryl_unseen_5",
+      "dev": 2959,
+      "cal": 740,
+      "test": 924,
+      "groups": [
+        703,
+        173,
+        220
+      ],
+      "hashes": [
+        "3df5fd4e182a248e6fcd948efc0444d862b3858fc952441e85a55f7ab08e01b7",
+        "8e6a9c60f117e25fc92e788625ef62beeb754560d6799387d8e333c3ae65cee4",
+        "0ec247a6495f39b7a66df2a8bc63484bde3c83c9d2d72789ebe87bd5198b5c7e"
+      ]
+    },
+    {
+      "key": "leaving_unseen_1",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        1372,
+        343,
+        428
+      ],
+      "hashes": [
+        "76c37f35f2c0a1083a87a6f2feea504b762db3ce6c01eecd7abc254880603914",
+        "299784485c0605a02ce0a6b083108e83b8dc85615134706576d1cd3e6ea66006",
+        "98b2e6c2a814f7a8c3d7e5edf12e1a752bc967ce0f10bebdaf5db18edf01d281"
+      ]
+    },
+    {
+      "key": "leaving_unseen_2",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        1372,
+        342,
+        429
+      ],
+      "hashes": [
+        "e719b9006f0bfcc1b77063b2243734b7209314fb2ad4ca07a1bece8de9c8eac1",
+        "4dec28a5d27ee77d57cdce874dc3487d2fb762989b03080a11ced4de2a4f650f",
+        "dffdb5179e0731d5b3b0a0fdfb252718c37f01aed0783b2920fc1f4e98d11462"
+      ]
+    },
+    {
+      "key": "leaving_unseen_3",
+      "dev": 2958,
+      "cal": 740,
+      "test": 925,
+      "groups": [
+        1372,
+        342,
+        429
+      ],
+      "hashes": [
+        "d20a00911819eb60dc32a807f9361d7e95ab8c6ca227f948d738442cc14d1d5d",
+        "035414c6738e1dff6a8a74a69863021ec0c221f38031bae978a6c8a1d815325f",
+        "9a9313037beaa8473295518f013be24052dd1ad64c0a5bba23d396c81ae8f731"
+      ]
+    },
+    {
+      "key": "leaving_unseen_4",
+      "dev": 2959,
+      "cal": 740,
+      "test": 924,
+      "groups": [
+        1373,
+        342,
+        428
+      ],
+      "hashes": [
+        "f3b25d8aae6e3f582a4ce3f98a87fed207bc437bab003dc3882fe40cfb889566",
+        "e834fe29b544de24567dd5a95e4d0c832fae72b517ab808448cf43f0c582acb4",
+        "b7b0215090318df8ee184ee70f29f6fde31ca17c6a9cd92ef21db2c9368461ff"
+      ]
+    },
+    {
+      "key": "leaving_unseen_5",
+      "dev": 2959,
+      "cal": 740,
+      "test": 924,
+      "groups": [
+        1372,
+        342,
+        429
+      ],
+      "hashes": [
+        "ba1e3b988f2b2721045b23011dfdaa9d93ed9e321ec26762c6b9c4ada7263c6d",
+        "f54b32130069882cfc55d9b2e23b98d6ce171545d2518153ba75621024f5ee79",
+        "b787ccff849a22f3ea1339b82c441324cdaa0180f99fcb289f0a199ce800d1d1"
+      ]
+    }
+  ],
+  "historical_metrics_verified": true,
+  "coverage": {
+    "test": "all restored",
+    "calibration": "15 fresh predictions, no refits",
+    "dev": "archived global and local experts, RF grid and classifier completion, gated bank predictions from fit-only halves; no independently tuned RF OOF needed or used. Target bank diagnostic uses fit-only surrogate gamma."
+  }
+}

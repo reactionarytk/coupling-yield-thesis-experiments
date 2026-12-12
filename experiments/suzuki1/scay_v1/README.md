@@ -1,2 +1,13 @@
 # SCAY-v1 · Suzuki1 选择后估值
 以 d92c615 为起点，维持 RSAY 原三池、角色来源和指定目标场景。只保存汇总结果。完整预测、模型与记录索引位于仓库外。恢复先参照 ../rsay_v1/README.md。见 protocol.json 的锁定规则。未修改正式论文。
+
+## P0 恢复
+使用 Linux 和 RSAY 验收环境。设置 TOP 为工作目录，SCAY 为单独私有目录。RSAY、SUZUKI1_INPUT_DIR、SUZUKI1_OUTPUT_DIR 按原恢复协议设置。SIM_DIR 指向原始结构相似度缓存 scratch，缺失时可在 RSAY 目录运行 python -c 'import structures as s; s.init()' 重建。输入需来自已核验的本人归档。将 ../rsay_v1、仓库 scripts 和运行环境加入 PYTHONPATH。
+
+    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 WORKERS=6
+    python scay.py
+    python infer.py cal
+    python infer.py dev
+    python verify.py
+
+cal 仅以各开发库推断独立池。原有训练和测试校验采用原始 RSAY 归档。开发验证的辅助 target 用该验证池之外的内层拟合预测确定附加权重，属于诊断近似。外层与独立池始终使用原冻结 target。原有调参 RF 两个固定候选都有开发预测，合并四折选择的胜出配置不属于严格折外预测，不用于残差学习。新生成原 RF 与分类器开发预测，未重训外层基础模型。
