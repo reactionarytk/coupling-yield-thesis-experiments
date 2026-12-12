@@ -1,0 +1,30 @@
+{
+  "dataset": "product_scaffold_1, four inner groups only",
+  "models": [
+    "G0",
+    "G1",
+    "G-FFN",
+    "F2",
+    "F4",
+    "F5",
+    "F-FFN"
+  ],
+  "mapping": "G0 shared GINE; G1 G0 + product-to-substrate 4-head atom attention; G-FFN G0 + capacity control. F2 Morgan only; F4 G0+Morgan, F5 G1+Morgan, F-FFN G-FFN+Morgan. Single prediction head. RSGT auxiliaries off.",
+  "width": 128,
+  "epochs": 100,
+  "patience": 15,
+  "seed": 524,
+  "batch": 64,
+  "lr": 0.001,
+  "adamw_decay": 0.01,
+  "schedule": "cosine anneal to 0",
+  "loss": "smooth L1 beta=.1 on [0,1]",
+  "selection": "minimum validation MAE, development-only",
+  "conditions": "same typed conditions and temperature normalization as capacity study. Morgan 3 x 1024 bits, chiral, radius 2, fixed chemistry order. GINE 3 steps, no site, 3D, prior or quantum inputs.",
+  "comparisons": [
+    "G1 vs G0 and G-FFN",
+    "F4 vs F2 and G0",
+    "F5 vs F4 and F-FFN"
+  ],
+  "stops": "see protocol.json. All comparisons must use the same inner group; no paired test claims from development."
+}

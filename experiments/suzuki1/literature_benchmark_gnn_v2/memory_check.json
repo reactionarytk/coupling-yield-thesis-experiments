@@ -1,0 +1,7 @@
+{
+  "max_output": 2.905726432800293e-07,
+  "loss_abs": 3.4570693969726562e-06,
+  "gradient_rel": 1.1829458344436716e-05,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "formula": "sum_j x_j (b + sum_k e_jk W_k) = (sum_j x_j)b + sum_k (sum_j e_jk x_j) W_k"
+}
