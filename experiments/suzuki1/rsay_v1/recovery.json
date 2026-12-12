@@ -1,0 +1,102 @@
+{
+  "archives": [
+    {
+      "archive": "RSAY_P0.tar.gz",
+      "sha256": "836abec712a1f40d27354bbbae794894aff55c9bfe189ba8f70ad423e4b37f45",
+      "bytes": 10201856,
+      "members": 396,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P1.tar.gz",
+      "sha256": "dfc2d8f92eabf4e225f6abb57fbd19516207f474fa6b9d60fd21ae4fc4fab8b4",
+      "bytes": 188772296,
+      "members": 213,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P1_models_boryl_unseen.tar.gz",
+      "sha256": "54497fe1dd1caa08e9e3b854a8d69267ca84f1c152a21610478c41cf60da2042",
+      "bytes": 66703040,
+      "members": 5,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P1_models_leaving_unseen.tar.gz",
+      "sha256": "067e0b26f52716062735bf816eba1b54e28bd3e4861854d3ef0d0f2db7828d6c",
+      "bytes": 66097097,
+      "members": 5,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P1_models_product_scaffold.tar.gz",
+      "sha256": "fb941c9ef7ca102573e982770a42188da9692311c1c042f01117bacd57f783b1",
+      "bytes": 66032223,
+      "members": 5,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P2.tar.gz",
+      "sha256": "09e4af08476343b9e16e055134ea0fb0fcea186923bdd0fcf20a727c9b6ef360",
+      "bytes": 77532047,
+      "members": 376,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P3.tar.gz",
+      "sha256": "febbfc26d052123625fbe68c6ef07d00dfe3f397f374178cdc946b1ffb666dc6",
+      "bytes": 29882559,
+      "members": 260,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P4.tar.gz",
+      "sha256": "82ac63134ee3a7b7f64e621ab0a902e538d3db01c811600627b27b575888dd69",
+      "bytes": 699942,
+      "members": 16,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSAY_P5.tar.gz",
+      "sha256": "8debf944b14080b1352a0e7218cb25b7a7b6519f3fe8b2a07437c2e49c209009",
+      "bytes": 20612469,
+      "members": 16,
+      "verified": true,
+      "root": "private/rsay"
+    },
+    {
+      "archive": "RSIFS11_private_inputs.tar.gz",
+      "sha256": "8a1f01d3a337fd7a54394ea797364d57cb695a4f4bbe34d9344ad54df60e4627",
+      "bytes": 6879146,
+      "members": 8,
+      "verified": true,
+      "root": "private/suzuki1"
+    },
+    {
+      "archive": "RSIFS11_private_xTB.tar.gz",
+      "sha256": "05f10c20b7441135ec490ddb55b4275e3066f6fce9aa6f451611ec7cd8ef0f6b",
+      "bytes": 33287480,
+      "members": 3245,
+      "verified": true,
+      "root": "private/suzuki1"
+    }
+  ],
+  "total_members": 4545,
+  "replay": {
+    "outer_fits": 15,
+    "P1_per_fold_fields": 24,
+    "P3_tables": 195,
+    "P5_per_fold_arms": 46,
+    "P4_max_weight_deviation": 2.483124816876625e-12,
+    "thresholds_unchanged": true
+  },
+  "script": "scripts/backup_private_experiment.py restore --root RECOVERY --archive ARCHIVE"
+}

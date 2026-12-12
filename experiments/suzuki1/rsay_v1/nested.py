@@ -11,6 +11,12 @@ def recover(key,i,a,groups):
         x,z=get(name)
         db.info((key,i+10,x,z))
         return x,z
+    # Same-platform fresh runs can save the exact two-way split directly.
+    u,v=next(GroupKFold(2).split(a,groups=groups[a]))
+    hu,hv,*_=get(f'p0/roles/{key}-{i+10}.pkl')
+    if sha(db.ids[a[u]].tolist())==hu and sha(db.ids[a[v]].tolist())==hv:
+        put(name,(a[u],a[v]))
+        return a[u],a[v]
     tr=db.supports((key,i))[0]
     t,v,*_=db.supports((key,i+10))
     tt,vv,*_=db.supports((key,i+20))

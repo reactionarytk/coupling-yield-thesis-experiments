@@ -54,3 +54,26 @@ Windows 恢复时，二级 GroupKFold 等大小组排序与原环境不一致。
     WORKERS=4 python replay_gates.py
 
 前两步生成外层评价与配对区间。后两步在已恢复的归档上核验模型、输入、哈希，重算训练内观测和权重。采用完整 P1 包，不需要另跑 recover_p1.py。p5_performance.csv 的 pooled 为逐折选定名单后汇总，AP 按汇合后的全部分数计算。三种协议分别报告，校正池未用于拟合、调参或测试。paired_bootstrap.csv 的 ae、crps、brier、locked 是基准减待测，hits 与 precision 是待测减基准。ll 和 lh 是整分子支持低且局部支持低或高。每个协议分别用种子 524、525、526，每折抽与原有组数相等的有放回结构组，权重按组出现次数计算。每次各折重新以 round(0.1n) 计算名额并按分数和预定记录键打破平局。固定历史 RF 名单估值仅对共同入选记录按组计权。各次重抽样不重训模型。区间为逐项百分位区间，非同时置信带。
+
+## 验收与恢复
+
+[实验报告](REPORT.md) · [配对比较](paired_bootstrap.csv) · [恢复清单](recovery.json)
+
+11 份私有归档逐个比对 SHA-256 并检查全部 4,545 个成员。私有 RSAY_Recovery_Manifest.json 给出授权位置和文件标识，勿提交 Git。依次将其中列出的归档恢复至同一个空目录，在仓库根目录用 Python 3.12 运行下列命令，逐个替换归档路径。只对本人持有并通过校验的备份执行反序列化。
+
+    python scripts/backup_private_experiment.py restore --root "$RECOVERY" --archive "$ARCHIVE"
+    export RSAY="$RECOVERY/private/rsay"
+    export SUZUKI1_INPUT_DIR="$RECOVERY/private/suzuki1/input"
+    export SUZUKI1_OUTPUT_DIR="$RECOVERY/private/suzuki1/work"
+    export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 WORKERS=4
+    cd experiments/suzuki1/rsay_v1
+    python -m unittest test_rsay test_scores test_retrieval test_paired
+    python restore_check.py
+    python gate.py
+    python replay_gates.py
+    python evaluate.py
+    python paired.py
+    python input_audit.py
+    python effects.py
+
+云端验收环境为 Linux，Python 3.12.16、NumPy 1.26.4、SciPy 1.17.1、pandas 2.2.3、scikit-learn 1.6.1、RDKit 2023.9.6、XGBoost 2.1.4、drfp 0.3.6、openpyxl 3.1.5、matplotlib 3.10.8。完整恢复不需重新运行 P0–P2。若从头训练，单独指定新的私有工作目录。在首次训练的同一 Linux 环境通过 rsay.tasks 生成二级索引并按 p3/indices/{key}-{bank}.pkl 保存。或者通过 nested.py 的结构签名匹配并逐对校验哈希。哈希不符时不可混用缓存。多进程全量重训使用 Linux fork。
