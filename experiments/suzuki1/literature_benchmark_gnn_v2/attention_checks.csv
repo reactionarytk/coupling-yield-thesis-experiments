@@ -1,0 +1,3 @@
+arm,control,parameters,control_parameters,min_keys,min_queries,padding_diff_pp,cross_reaction_diff_pp,other_predictions_change_pp
+G1,G-FFN,240452,240452,27,26,0.0,0.0,15.983447074890137
+F5,F-FFN,1077188,1077188,27,26,0.0,0.0,10.822511672973633

@@ -1,0 +1,95 @@
+{
+  "N0": "author model+loss, fixed A/B, valid catalysts,solvents as disjoint fields, empty if missing, product; batch128 drop_last, AdamW .001 wd .05 clip 5, warmup10 cosine500 min1e-5, patience15 on group validation MAE MC5, final MC30. N1 identical. Refit dev at rounded median best epoch of 4 banks, same LR horizon.",
+  "Y": {
+    "source": "rxn4chemistry/rxn_yields@d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "training": "repro_neurips_buchwald_hartwig_experiments.py randomized-only arm (rotated, fixed precursor order), BH recipe transferred to Suzuki1. No search; use fixed epoch 10. Development engineering first internal bank then fixed final on development pool. Validation banks not used to change fixed settings.",
+    "initialization": "rxnfp 0.1.0 bert_pretrained, SmilesTokenizer and author randomize_rxn; load every pretrained encoder tensor; new regression head; no public HTE finetuned weights",
+    "length": 300,
+    "dropout": 0.7987,
+    "batch": 16,
+    "epochs": 10,
+    "lr": 9.659e-05,
+    "seed": 524,
+    "train": {
+      "Y0": 1,
+      "Y1": 15
+    },
+    "test": {
+      "Y0": 1,
+      "Y1": 1,
+      "Y2": 10
+    },
+    "Y2": "mean before clipping, rotated, on Y1 weights",
+    "mixed_precision": "bfloat16 if supported, dynamic batch padding, AdamW with no decay for bias/LayerNorm and zero warmup linear decay; log truncation rates",
+    "fixed": "all molecules from normalized fields joined with dots, order boryl/leaving/catalyst/solvent>>desired product. Omit text reagent and temperature. Pretraining overlap unknown. No test labels before evaluation."
+  },
+  "small": {
+    "dataset": "product_scaffold_1, four inner groups only",
+    "models": [
+      "G0",
+      "G1",
+      "G-FFN",
+      "F2",
+      "F4",
+      "F5",
+      "F-FFN"
+    ],
+    "mapping": "G0 shared GINE; G1 G0 + product-to-substrate 4-head atom attention; G-FFN G0 + capacity control. F2 Morgan only; F4 G0+Morgan, F5 G1+Morgan, F-FFN G-FFN+Morgan. Single prediction head. RSGT auxiliaries off.",
+    "width": 128,
+    "epochs": 100,
+    "patience": 15,
+    "seed": 524,
+    "batch": 64,
+    "lr": 0.001,
+    "adamw_decay": 0.01,
+    "schedule": "cosine anneal to 0",
+    "loss": "smooth L1 beta=.1 on [0,1]",
+    "selection": "minimum validation MAE, development-only",
+    "conditions": "same typed conditions and temperature normalization as capacity study. Morgan 3 x 1024 bits, chiral, radius 2, fixed chemistry order. GINE 3 steps, no site, 3D, prior or quantum inputs.",
+    "comparisons": [
+      "G1 vs G0 and G-FFN",
+      "F4 vs F2 and G0",
+      "F5 vs F4 and F-FFN"
+    ],
+    "stops": "see protocol.json. All comparisons must use the same inner group; no paired test claims from development."
+  },
+  "capacity": {
+    "reference": {
+      "device": "cpu",
+      "width": 32,
+      "layers": 3,
+      "heads": 4,
+      "attention_layers": 1,
+      "dropout": 0.12,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "schedule": "cosine",
+      "batch": 64,
+      "epochs": 16,
+      "early_stop": false,
+      "loss": "SmoothL1 beta 0.1",
+      "gradient_clip": 2,
+      "rbf": 16,
+      "cutoff": 4,
+      "neighbors": 4,
+      "bias": [
+        2,
+        1,
+        0.5
+      ],
+      "seeds": [
+        524,
+        525,
+        526
+      ]
+    },
+    "width": [
+      32,
+      128
+    ],
+    "schedule": "16 fixed final vs 100 cosine best validation patience 15",
+    "seed": 524,
+    "selection": "first inner group of product_scaffold_1 only"
+  }
+}

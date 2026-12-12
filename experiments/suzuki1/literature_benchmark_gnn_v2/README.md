@@ -4,3 +4,42 @@ P0 冻结协议，核对数据及全部划分。GNAN 首折开发训练已启动
 P1 归档并核对两个作者实现及预训练参数。旧 GNAN 仅为 C 级。新实验独立保存开发组检查点。
 P2a GNAN 完成首个外层折，四组开发与独立测试分开。早停与容量实验、Y1 和精简模型继续运行。
 P3pilot 完成首次开发组八项容量对照和检查点读回。GNAN 骨架前两折可配对，仍不足五折。详见 historical_audit.md。
+
+
+## 断点恢复
+
+使用本人的受限输入及可信模型文件。新进程均从 benchmark_v2 目录启动。环境参考 environment.json。RSAY 指向含 p0 和 p5 的目录。不要在已有训练进程仍写入时重启同一任务。以下命令按 PowerShell 编写，先激活 rdkitlearning。
+
+```powershell
+$exp='repo/experiments/suzuki1/literature_benchmark_gnn_v2'
+$env:PYTHONUTF8='1'
+$env:HF_HOME=(Resolve-Path private).Path
+$env:HF_HUB_OFFLINE='1'
+$env:OMP_NUM_THREADS='2'
+$env:PYTHONPATH=(Resolve-Path $exp).Path
+python $exp/data.py
+python $exp/restore_audit.py
+python $exp/yield_input.py
+python $exp/gn_lowmem.py 15
+python $exp/yield_train.py 1 1 Y0 Y1
+python $exp/yield_train.py 15 0 Y0 Y1
+python $exp/capacity.py 1
+python $exp/instrument.py
+python $exp/small.py 4
+python $exp/control_test.py
+python $exp/score.py outer
+python $exp/paired_eval.py
+python $exp/partial.py
+python $exp/refresh.py
+python $exp/receipts.py
+```
+
+GNAN 需支持 CUDA 的 DGL、作者源码和 tree.json。Yield-BERT 需 private/rxnfp 下的预训练目录与分词器、private/y_auth 下的作者增强工具。参阅 literature_reproduction_audit.md。原始代码和受限参数不随公开包分发。Y1 每轮保存完整优化器、调度器和随机状态。Y2 复用 Y1。迭代步数等于已完成轮数乘每轮批次数，中断的当前轮从上轮末尾重做。内层早停仅用于对应开发池，Y 系列固定 10 轮，不凭验证或测试上最有利的轮次改动结果。
+
+小模型可在内存充足时用 bank_worker.py 4 独立计算第 4 组。该进程写入 private/bank4，只有完成时才发布到标准位置，并拒绝覆盖已有文件。未用此入口时只需 small.py 4。编号 F2 等在开发表与历史 RSAY 表分别解释。原始种子检查点与恢复版本均保存在 Git 目录外。
+
+### 备份与验证
+
+本地历史基底为 86a6f20b5f1666df7454233ad126121b9fe8601f。未取得远端读回 SHA 前，所有本次提交均按本地提交处理。公开发布包内含累积补丁、增量 Git bundle 和可直接阅读的公开文件。恢复需先获取历史基底。在干净副本上从 bundle 的 HEAD 建新分支或应用补丁，二者选一。restore_test.py 接受 backup/restore 下的文件名，验证下载的包及按基底应用补丁后的逐文件内容。
+
+私有增量包位于工作区 backup，逐个包的成员和哈希保存在同名 JSON，并在压缩包内写入 manifest.json。先按 recovery_manifest.json 中顺序验证整体摘要，运行 archive.py verify 对应路径，再解到新的受限目录。勿覆盖运行中的检查点。先检查命令日志、文件时间及 training_status.csv，后者仅代表最后一次汇总时的状态。archive.py 仅在指定新的阶段名和要归档的文件模式时创建快照。训练进程不依赖 GitHub 可用性。P45pilot 首个开发组的七项精简对照完成。原子注意力与等参数前馈已检查。GNAN 骨架三折。新增公开包恢复测试和六张图。

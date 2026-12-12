@@ -38,5 +38,73 @@
   },
   "RSAY": "RSAY/p0/input.pkl + p5; see ../rsay_v1/recovery.json",
   "reference": "private/rsgt",
-  "checkpoint": "private/N0_* and private/Y* outside repository, see separate backup receipts"
+  "checkpoint": "private/N0_* and private/Y* outside repository, see separate backup receipts",
+  "LB2_private": [
+    {
+      "archive": "LB2_P2a_private.zip",
+      "sha256": "b3d8d810849e0638b332883a95c7bf27da28a5bf5d222c67d730604253749977",
+      "size": 418098951,
+      "restored": true,
+      "predecessors": [],
+      "member_count": 16
+    },
+    {
+      "archive": "LB2_P3a_private.zip",
+      "sha256": "e5750622bd4cd80ac79701ee8edd5bc29298749bce3d97a5c56019e882381f73",
+      "size": 222667030,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json"
+      ],
+      "member_count": 7
+    },
+    {
+      "archive": "LB2_P4mid_private.zip",
+      "sha256": "22b9de040f084ddd77e41849f29bfbb3cf602bf8540203aeb2bc4b4b31711605",
+      "size": 256436621,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json"
+      ],
+      "member_count": 9
+    },
+    {
+      "archive": "LB2_P45pilot_private.zip",
+      "sha256": "4b76b523dfa6593fb3a19af8f04c26f4c2b13fa2252f556292df6d7c43c57858",
+      "size": 126414590,
+      "restored": true,
+      "predecessors": [
+        "LB2_P2a_private.json",
+        "LB2_P3a_private.json",
+        "LB2_P4mid_private.json"
+      ],
+      "member_count": 3
+    }
+  ],
+  "verified_readbacks": {
+    "LB2_dev_gn0": {
+      "sha256": "47a00544c7327a4a73f4b89116cbc6f836e555f9ee2a5288f18642795c848f7a",
+      "members": 1,
+      "byte_restore": true
+    },
+    "LB2_dev_Y0": {
+      "sha256": "de0dab999c03380742dadff5138fe382c8dcbbb00d5fd9f1f36fb0a62dbb0e67",
+      "members": 1,
+      "byte_restore": true
+    },
+    "LB2_P3pilot": {
+      "sha256": "9c90e64b7bb3350b0a125e5f128a1d842ff0941b1fad0f86fe39e8f319e9d1f2",
+      "commit": "aa1ea2a0a29ea37db0862ed448f9a2e64ac69a3c",
+      "restored_files": 48,
+      "patch_matches_git": true,
+      "zip_matches_allow_checkout_eol": true
+    },
+    "LB2_dev_cap": {
+      "sha256": "9623e81e1b6afcb72bf72fe75140f86595a4445aa3970c744cd154c98907040e",
+      "members": 10,
+      "byte_restore": true
+    }
+  },
+  "restore_instructions": "Use trusted local backup/ sidecars with the same stem. Verify SHA-256 and extract the member versions in predecessor order into a new private workspace. Never replace live runs. Restart from completed epochs using README. The archive list includes only earlier snapshots available at commit time."
 }

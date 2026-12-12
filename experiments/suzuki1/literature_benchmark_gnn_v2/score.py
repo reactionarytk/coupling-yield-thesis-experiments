@@ -41,7 +41,7 @@ def development():
  put('capacity_diagnostics',cap);put('learning_curves',curves);put('development_metrics',dev)
  put('literature_baseline_metrics',[r for r in dev if r['model'] in ('Y0','Y1','Y2','N0')])
  put('representation_metrics',[r for r in dev if r['model'].startswith('small')])
- put('cross_attention_metrics',[r for r in dev if r['model'].startswith('small')])
+ put('cross_attention_metrics',[r for r in dev if r['model'].startswith('small') and r['model'].split('_')[-1]!='F2'])
 def gather():
  h=read(R/'model_config.yaml')
  for k,(a,c,b,g,bank) in plans.items():
