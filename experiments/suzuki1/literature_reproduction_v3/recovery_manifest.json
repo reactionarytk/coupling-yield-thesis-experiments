@@ -180,5 +180,61 @@
       "test": "dbf9b8b17738e39d8188061e42536ffecf5da9d9d754bf35f252aa2b10fc86be",
       "disjoint": true
     }
-  ]
+  ],
+  "private_backups": {
+    "replay": {
+      "archive": "backup\\lb3\\replay_private.zip",
+      "restore_under": "benchmark_v2",
+      "members": {
+        "private/lb3/GNAN_author_weights_0.npz": {
+          "sha256": "cc410cb9dacf30c06e7c1551cce059c1db0fe733e586d7de1703f984f020ca93",
+          "bytes": 9293
+        },
+        "private/lb3/GNAN_author_weights_1.npz": {
+          "sha256": "f38f68e7082e7b35d77fd9c484792edcaf0584a067789149af2cfd303475205f",
+          "bytes": 9306
+        },
+        "private/lb3/GNAN_author_weights_2.npz": {
+          "sha256": "f2cc58b7e6f2a82f8deebc292ef47ae1d408e47d9b1fa53fad73cc4e8f7f58cf",
+          "bytes": 9305
+        },
+        "private/lb3/GNAN_author_weights_3.npz": {
+          "sha256": "1b539f5a3010e0bb611cde66465796b486d9610694ec5c88435e1c6791a4622a",
+          "bytes": 9307
+        },
+        "private/lb3/GNAN_author_weights_4.npz": {
+          "sha256": "d100547fabfebaf936c60909d094644f2a65007cc3f862ad047121171ba3deea",
+          "bytes": 9311
+        },
+        "private/lb3/GNAN_author_weights_5.npz": {
+          "sha256": "5ed038ace1e01e99bae4c49459c4949e2456cf17ed1e9ac2939b9685177999b4",
+          "bytes": 9295
+        },
+        "private/lb3/GNAN_author_weights_6.npz": {
+          "sha256": "4b8b1466140e6016b806db03bc8ef1d26d4fbd06005b0f7561380dd26503a691",
+          "bytes": 9304
+        },
+        "private/lb3/GNAN_author_weights_7.npz": {
+          "sha256": "86f5419a64e0329880ac6c8786f2bfd6ce1b2920a54f34217037fc50d338e35d",
+          "bytes": 9299
+        },
+        "private/lb3/GNAN_author_weights_8.npz": {
+          "sha256": "5f1c6b8fc10a5aff5502764fdacf8623b7e4c4bfaca830bb92c1e5607c44e7d6",
+          "bytes": 9287
+        },
+        "private/lb3/GNAN_author_weights_9.npz": {
+          "sha256": "d6ca02b8c7ad2a6008d6739145bc0e61ae398d0344042e3c31c19bc67cae6978",
+          "bytes": 9300
+        },
+        "private/lb3/fresh_0.pt": {
+          "sha256": "69d5839dc0a484ee8cbd7ca96b5a61eb8cb09f8dc5ae22fd135a4c9879787bd1",
+          "bytes": 41128098,
+          "epoch": 10,
+          "updates": 310
+        }
+      },
+      "sha256": "ed79a312efd20434a8ef500514731e9ea81311415b42c5bbc45e69d66db9b0a5",
+      "readback": true
+    }
+  }
 }
