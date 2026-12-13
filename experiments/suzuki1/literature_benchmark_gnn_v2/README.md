@@ -107,3 +107,10 @@ python "$X/brief.py" backup/Suzuki1_LB2_progress.html
 
 
 LB2 CPUReplay　已建立独立 CPU 重放和正式划分核验。首个开发组失活率对照、其他两种结构留出的 GNAN 正在训练，未完成项不报外层成绩。
+
+### 同名单开发诊断
+
+设置 SCAY 指向私有 scay 目录，默认 ../private/scay。保留其中的 base、oof 以及 private/rsgt/runs/dev、private/finished。执行 cloud_rollup.py 后运行 python "$X/dev_report.py"，最后运行 brief.py。matched_dev.py 对首组和四个开发组分别生成公开汇总，不读取外层测试产率调参。GNAN 首个开发组只有上一阶段汇总，缺少原预测时不填补固定名单指标。不同技术路线中的 F2、F4 采用不同命名空间，开发诊断中的 Morgan-MLP 对应精简模型 F2。各组均以点预测排序。
+
+
+LB2 DevMatched　补全开发池同记录诊断。纯 Morgan 在固定 RF 名单上 MAE 为 9.131，普通动态融合为 8.865。七种精简架构均未达到三组竞争力扩展标准。
