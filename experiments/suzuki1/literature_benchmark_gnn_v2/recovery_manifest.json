@@ -300,5 +300,141 @@
       "members": 3,
       "byte_restore": true
     }
-  }
+  },
+  "cloud_cpu": [
+    {
+      "archive": "LB2_Cloud28_private.zip",
+      "sha256": "29540ce921afc1d966523e35ce45d6e9697e78317e0ad55eccb8c10634e8f041",
+      "size": 32109812,
+      "members": {
+        "private/Y1_development_predictions_only.pt": {
+          "bytes": 18240,
+          "sha256": "566d11bb7ba0154a4260e85ef2c300b0ad05c1ab625e1c1276657505be0fafb0"
+        },
+        "private/small_2_F-FFN.pt": {
+          "bytes": 17329526,
+          "sha256": "a230380d19518b0cd134f01b4397154fcc9615b948140c3f82f49a2332f3e902"
+        },
+        "private/small_2_F5.pt": {
+          "bytes": 17328692,
+          "sha256": "42f799db01a114c1aeda28dbf5ff193583413a9ba24b312754206442bd530dfd"
+        }
+      },
+      "restored": true,
+      "relative_root": "lb2",
+      "predecessors": [],
+      "readback": {
+        "sha256": "29540ce921afc1d966523e35ce45d6e9697e78317e0ad55eccb8c10634e8f041",
+        "members": 3,
+        "byte_restore": true
+      }
+    },
+    {
+      "archive": "LB2_CPUstart_private.zip",
+      "sha256": "9b66ad5b985201c69ecfd1e8ab1ae1d957796165e9009379e3baa81d42ea6583",
+      "size": 246050604,
+      "members": {
+        "private/Ycontrol_cpu/Y0_product_scaffold_1_1.pt": {
+          "bytes": 107145020,
+          "sha256": "0fdfefa1b9ca0f019157e6e947f6685217392e54cfb22bc22955d56e694ab212"
+        },
+        "private/Yprobe_cpu/Y0_product_scaffold_1_1.pt": {
+          "bytes": 107144764,
+          "sha256": "a6e058287cacc70708bbaa6e098271b7b11d5b9359ac785626ec6931b969495c"
+        },
+        "private/cpuN0/N0_boryl_unseen_1_1.pt": {
+          "bytes": 54834354,
+          "sha256": "76cbe215d76a27f3b7ac1149a70bd737188f3e23f3c7eed974192c21db1fb37c"
+        }
+      },
+      "restored": true,
+      "relative_root": "lb2",
+      "predecessors": [
+        "LB2_Cloud28_private.json"
+      ],
+      "readback": {
+        "sha256": "9b66ad5b985201c69ecfd1e8ab1ae1d957796165e9009379e3baa81d42ea6583",
+        "members": 3,
+        "byte_restore": true
+      }
+    },
+    {
+      "archive": "LB2_DevCPU_private.zip",
+      "sha256": "1aff5bdf9dd8de0032e76986804dd8c944d43e03c67a705e4c81c20f78889ced",
+      "size": 148611360,
+      "members": {
+        "private/Yprobe_cpu/Y0_product_scaffold_1_1.pt": {
+          "bytes": 107145852,
+          "sha256": "37126e0fec86f4f7b6a8cc3d4522b9770f82744a5163dcaa92a4c17b836354ea",
+          "epochs": 10,
+          "done": true
+        },
+        "private/cpuN0/N0_boryl_unseen_1_1.pt": {
+          "bytes": 54840370,
+          "sha256": "3ef9a086a7db928c8dea8d00af9f57e774d2c0ff237fae4491b8b28bb68aa66d",
+          "epochs": 57,
+          "done": true,
+          "selected_epoch": 42,
+          "signature": "d89dc2459daadf5527aab780249c0c67d3f26025acae4622a6b5c954c57658a1"
+        },
+        "private/dropout.log": {
+          "bytes": 2087,
+          "sha256": "daa8ff22b8bf73491026cf6d8c55fca11ef4c9c5b15564448455276867a01701"
+        }
+      },
+      "restored": true,
+      "relative_root": "lb2",
+      "predecessors": [
+        "LB2_CPUstart_private.json",
+        "LB2_Cloud28_private.json"
+      ],
+      "readback": {
+        "sha256": "1aff5bdf9dd8de0032e76986804dd8c944d43e03c67a705e4c81c20f78889ced",
+        "members": 3,
+        "byte_restore": true
+      }
+    },
+    {
+      "archive": "LB2_CPUResult_private.zip",
+      "sha256": "6ec8d9c80b3cc1396e66e2f70ef499c69152de88b3e281b4f720c34931bf3c69",
+      "size": 148549120,
+      "members": {
+        "private/Ycontrol_cpu/Y0_product_scaffold_1_1.pt": {
+          "bytes": 107146108,
+          "sha256": "ecd5c10e1fc90a6434b733f62decf6b8444e15218360ab4807ff3778af7cc0d9",
+          "epochs": 10,
+          "done": true
+        },
+        "private/control.log": {
+          "bytes": 1898,
+          "sha256": "40d7afc9d6585b1a84bca477b0969c6fd74bf366ee62e63cc2b3b39370261060"
+        },
+        "private/cpuN0/N0_boryl_unseen_1_2.pt": {
+          "bytes": 54841650,
+          "sha256": "78756e52d5dcca53949959045469d83714e850a820ae86c08f7d3eb4109f2550",
+          "epochs": 67,
+          "done": true,
+          "selected_epoch": 52,
+          "signature": "149d425824ca4520df24dbf8669a35a78596869719b1976e9dbc79a183f374f7"
+        },
+        "private/gncpu.log": {
+          "bytes": 2366,
+          "sha256": "0f495f20e6d447d0a765e63b5ba04fa9e04d23863f68ae11660c832003f1e42a"
+        }
+      },
+      "restored": true,
+      "relative_root": "lb2",
+      "predecessors": [
+        "LB2_CPUstart_private.json",
+        "LB2_Cloud28_private.json",
+        "LB2_DevCPU_private.json"
+      ],
+      "readback": {
+        "sha256": "6ec8d9c80b3cc1396e66e2f70ef499c69152de88b3e281b4f720c34931bf3c69",
+        "members": 4,
+        "byte_restore": true
+      }
+    }
+  ],
+  "cpu_restore": "Extract into lb2 in listed order, on a clean destination. Trusted private checkpoints only. Restore historical RSAY, RSGT and SCAY inputs and author code separately. Keep CPU and Windows paths separate."
 }

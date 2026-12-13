@@ -8,3 +8,5 @@ P4/P5 F4,complete,4/4 completed banks
 P4/P5 F5,complete,4/4 completed banks
 P6,not_run,"Literature and development evidence incomplete. No transfer, FiLM or hyperparameter choice from tests."
 P7/P8 new mechanisms,not_run,"Requires competitive development results. No guided attention, 3D or site expansion yet."
+CPU dropout,diagnostic_complete,"1 bank, unaugmented FP32 only. No retuning of Y1 or replacement of epoch 10."
+P4/P5 expansion,stop,0/7 models met the within-0.3 requirement in at least 3/4 matched banks vs RF and GNAN. Y1 outer results outstanding.

@@ -26,7 +26,7 @@ def checkpts():
   if not z['done']:continue
   assert len(z['hist'])==10
   r=z['pred'];assert np.isfinite(r).all()
-  rows.append(dict(model=arm,scope='development',bank=1,dropout=drop,precision='fp32',epochs=10,pred_sd=r.std(),target_sd=y[b].std(),train_MAE=z['hist'][-1]['train'],**metrics(r,y[b]),**screen(r,y[b],top(r,ids[b],.1))))
+  rows.append(dict(model=arm,scope='development',bank=1,dropout=drop,arithmetic='fp32',epochs=10,pred_sd=r.std(),target_sd=y[b].std(),train_MAE=z['hist'][-1]['train'],**metrics(r,y[b]),**screen(r,y[b],top(r,ids[b],.1))))
  if len(rows)!=2:return []
  put('dropout_cpu_comparison',rows);put('dropout_cpu_curves',curves)
  fig,axs=plt.subplots(1,2,figsize=(9.6,3.5),sharey=True)

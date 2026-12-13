@@ -1,0 +1,18 @@
+[
+  {
+    "archive": "LB2_DevCPU_private.zip",
+    "n": 740,
+    "signature": "c709389e2378807bba525653bd15128831335bedecfe87c2941b728331d63ecd",
+    "max_abs_difference": 0.0,
+    "optimizer_steps": 1390,
+    "checkpoint_sha256": "37126e0fec86f4f7b6a8cc3d4522b9770f82744a5163dcaa92a4c17b836354ea"
+  },
+  {
+    "archive": "LB2_CPUResult_private.zip",
+    "n": 740,
+    "signature": "fa59737d8ab5a9f927c6c020ba2322ab9125bed267e7f1e1d2cbafa4f6a57b6f",
+    "max_abs_difference": 0.0,
+    "optimizer_steps": 1390,
+    "checkpoint_sha256": "ecd5c10e1fc90a6434b733f62decf6b8444e15218360ab4807ff3778af7cc0d9"
+  }
+]

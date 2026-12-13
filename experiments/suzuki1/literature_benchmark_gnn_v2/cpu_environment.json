@@ -1,0 +1,19 @@
+{
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "cuda": false,
+  "packages": {
+    "transformers": "4.49.0",
+    "tokenizers": "0.21.1",
+    "dgl": "2.1.0",
+    "torchdata": "0.7.1",
+    "numpy": "1.26.4",
+    "rdkit": "2023.9.6",
+    "pandas": "2.2.3"
+  },
+  "torch_threads": {
+    "GNAN": 1,
+    "Y0": 4
+  },
+  "cpu_affinity": 9
+}

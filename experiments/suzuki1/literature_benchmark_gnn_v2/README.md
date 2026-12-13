@@ -114,3 +114,28 @@ LB2 CPUReplay　已建立独立 CPU 重放和正式划分核验。首个开发�
 
 
 LB2 DevMatched　补全开发池同记录诊断。纯 Morgan 在固定 RF 名单上 MAE 为 9.131，普通动态融合为 8.865。七种精简架构均未达到三组竞争力扩展标准。
+
+### CPU 末轮核验及报告重建
+
+每条命令从 lb2 启动，沿用上方的环境变量。原始 Windows 设备和云端运行依赖分别见 environment.json 和 cpu_environment.json。私有压缩包须按 recovery_manifest.json 的 cloud_cpu 顺序在干净工作目录恢复，避免用早期文件覆盖后续结果。backup/restore 放独立读回的压缩包。若缺少同名侧车 JSON，可用 cloud_cpu 各条记录按 archive 字段把 .zip 后缀替换为 .json 后保存到 backup。完整依赖还包括原 RSAY、SCAY 和 RSGT 归档、经核查的作者代码、分词器和预训练权重。Y1_development_predictions_only.pt 只有用于复算的预测，不能代替训练检查点。
+
+```bash
+export SCAY="$PWD/../private/scay"
+python "$X/restore_test.py" LB2_Cloud28_private.zip LB2_CPUstart_private.zip LB2_DevCPU_private.zip LB2_CPUResult_private.zip
+python "$X/cpu_manifest.py"
+python "$X/cpu_readback.py"
+python "$X/cloud_rollup.py" transfer
+python "$X/dev_report.py"
+python "$X/cpu_release.py" backup/Suzuki1_LB2_CPU_rebuilt.html
+```
+
+按上述次序生成报告。文本模型必须在两组均完成第 10 轮后汇总。CPU 推断的数值容差是 0.001 个产率百分点。检查点包含参数、优化器、学习率调度器和随机状态。私有包恢复时须使用本人可信的原始归档。公开包不含逐条产率、入选名单、映射或模型参数。
+
+若只有 Git 公开包，先在已有基准 86a6f20 的仓库从 bundle 的 HEAD 导入到新分支，或在同一基准上应用二进制补丁，二者任选其一。可直接阅读内层 public.zip 中的汇总和方法。远端分支只有在 SHA 读回一致后方可视为已上传。
+
+本次 CPU 归档中的 DevCPU 保存低失活率末轮和含硼未见第一折第一验证组，CPUResult 保存高失活率末轮和第二验证组。两组 GNAN 分别在第 57 和 67 轮结束，尚缺第三、四组和整开发池重拟合。按上方命令从第六个外层划分恢复，已完成组通过签名验证后自动跳过。不得选择 Windows 与 CPU 中较好的结果。增强版只有首个开发组预测及汇总，缺完整末段时仍需按原协议从公开预训练参数启动正式外层训练。
+
+云端环境没有 CUDA。当前每个 GNAN 完整检查点约 55 MB，文本模型末轮文件约 107 MB。完整迁移需为检查点和备份预留独立存储，分批读回核验，严禁将受限内容放入公开包。DevMatched 公共补丁已基于 86a6f20 验证，复原 93 个文件。该阶段及此后推送状态须通过远端 SHA 单独确认。
+
+
+LB2 CPUResult　两组未增强 Y0 在 CPU 上完成 10 轮。低失活率使首组验证 MAE 从 16.346 降至 15.082，依然高于 RF。两个私有包已读回，两次各 740 条复算与保存值完全一致。含硼未见第一折已备份前两个 GNAN 验证组。尚无增强版完整外层结果。
