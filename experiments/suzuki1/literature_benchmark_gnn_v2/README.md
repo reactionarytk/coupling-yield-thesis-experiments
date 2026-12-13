@@ -86,3 +86,24 @@ YprobeAudit 确认验证组分词输入各不相同。全精度复核仍然输�
 
 
 LB2 Cloud28　完成 28 组精简对照。骨架 GNAN 五折与 28 项配对结果已在云端独立复算。Y1 仅恢复首开发组预测，缺完整权重及优化器。
+
+### CPU 续跑
+
+在 lb2 上一级保留原 runtime、private/rsay_restore/private/rsay 与 private/rsgt。lb2 中使用 repo、private、backup、extra 和 author_gnan。需先还原 rxnfp-0.1.0 的分词器和 bert_pretrained 以及指定的作者增强源码，按 pretrained_manifest.json 核对 SHA-256。PyTorch 2.6.0 CPU、DGL 2.1.0、torchdata 0.7.1、Transformers 4.49.0、tokenizers 0.21.1。GraphBolt 扩展与 PyTorch 2.6 不匹配，本地非分布式 DGL 图不使用 GraphBolt。cpu_gnan.py 仅禁用该未调用的可选导入，保留标准 DGL 图算子并核对转换前后输出及梯度。
+
+```bash
+X=repo/experiments/suzuki1/literature_benchmark_gnn_v2
+export PYTHONPATH="$PWD/$X:$PWD/../runtime:$PWD/extra"
+export RSAY="$PWD/../private/rsay_restore/private/rsay"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 MKL_NUM_THREADS=1
+python -u "$X/dropout_cpu.py"
+python -u "$X/control_cpu.py"
+python -u "$X/cpu_gnan.py" 6 15
+python "$X/cloud_rollup.py" transfer
+python "$X/brief.py" backup/Suzuki1_LB2_progress.html
+```
+
+前三条训练命令彼此独立。仅在对应进程停止后用同一命令恢复，检查点保存在 private 的 Yprobe_cpu、Ycontrol_cpu、cpuN0。脚本按配置和划分摘要核对完成轮次，缺失的当前轮重新运行。两个文本模型只回放第一开发组，禁止将其当成全部外层成绩。CPU 路径替换设备、随机状态、签名及输出目录。GNAN 骨架记录沿用 Windows 结果，其他结构划分从第六折开始独立运行，不能从两台设备挑成绩更好的一版。
+
+
+LB2 CPUReplay　已建立独立 CPU 重放和正式划分核验。首个开发组失活率对照、其他两种结构留出的 GNAN 正在训练，未完成项不报外层成绩。

@@ -55,7 +55,7 @@ def html(dest):
  s=re.sub(r'(?<!!)\[([^\]]+)\]\([^)]*\)',r'\1',s)
  body=md.render(s)
  for name in re.findall(r'<img src="([^"]+)"',body):
-  assert name in ['intervals.png','external.png','selection.png','capacity_curves.png','attention.png','complement.png']
+  assert name in ['dropout_cpu.png','intervals.png','external.png','selection.png','capacity_curves.png','attention.png','complement.png']
   body=body.replace('src="'+name+'"','src="data:image/png;base64,'+base64.b64encode((H/name).read_bytes()).decode()+'"')
  css="""body{font:16px/1.8 "Microsoft YaHei",sans-serif;color:#253949;margin:3rem auto;max-width:1050px;padding:0 4%}h1{font-size:1.65rem;border-bottom:3px solid #156779;padding-bottom:.5rem}h2,h3,strong{color:#076474}h2{font-size:1.26rem;margin:2em 0 .8em}table{border-collapse:collapse;width:100%;font:14px/1.65 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}td,th{padding:.35em .5em;border-bottom:1px solid #d8e4e6;text-align:right}td:first-child,th:first-child{text-align:left}tr:nth-child(even){background:#f1f6f8}th{background:#1b5366;color:white}img{max-width:100%}tr,img{break-inside:avoid}h1,h2,h3{break-after:avoid}p{overflow-wrap:anywhere}@media print{body{font-size:11pt;margin:0;padding:0}table{font-size:8pt}img{max-height:70vh}}"""
  Path(dest).write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Suzuki1 第四章实验进度</title><style>'+css+'</style><body>'+body+'</body></html>',encoding='utf8')
