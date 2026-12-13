@@ -1,0 +1,3 @@
+dataset,split,status,epoch,updates,planned,train_MAE,lr,epochs_by_fold,test_MAE
+Perera,0,interrupted,30.0,930.0,500.0,8.75032046020132,0.0009959360568425,,
+Suzuki1,product_scaffold,v2_heldout_pooled_only,,,,,,43/27/35/33/28,15.66660311850405

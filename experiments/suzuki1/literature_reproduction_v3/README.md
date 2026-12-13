@@ -7,3 +7,13 @@ LB3 P0　GPU、历史检查点及十份划分核验通过。保留 Windows 分�
 
 
 LB3 P1replay　GNAN 十份作者权重重推断 MAE 5.96255，独立训练首折从断点恢复。
+在 benchmark_v2 下激活 rdkitlearning 后，以实验目录为 PYTHONPATH。保留已有授权源文件和私有目录。以下命令仅复算本次已完成范围，使用独立副本以保留原输出。
+
+    python v3/experiments/suzuki1/literature_reproduction_v3/bert_replay.py 1
+    python v3/experiments/suzuki1/literature_reproduction_v3/coverage.py
+    python v3/experiments/suzuki1/literature_reproduction_v3/summarize.py
+
+恢复时以 recovery_manifest.json 对照 replay、stop30、audit2 的私有归档 SHA-256 和成员哈希，按成员相对路径恢复到独立 benchmark_v2。训练需在获准环境下恢复，先核对 fresh_0.pt 的 930 次更新。公开包不含私有数据。远端状态以 backup/lb3/P1audit.json 为准。
+
+
+LB3 P1audit　十份GNAN权重和一份普通BERT复算，独立训练停于30轮，已保存结构覆盖诊断。增强版和正式预算对照待完成。

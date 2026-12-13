@@ -1,0 +1,55 @@
+{
+  "total": 4627,
+  "I0": "separate molecular slots, target incl.; GNAN and BERT lack typed reagent and temperature",
+  "I1": "same two substrate, target, parseable solvent and catalyst fields only, no extra typed data for any model",
+  "I2": "I1 plus typed fields, mask and fitted temperature encoding. Extended versions only.",
+  "historical": {
+    "RF": "3072 role and target bits, typed reagent/catalyst/solvent and temperature",
+    "M3": "2D role graphs + target and typed conditions",
+    "M4": "M3 plus 3D/charge, edits and site features",
+    "N0": "4 component graphs + target, no text reagent or temperature",
+    "Y0_Y1": "same molecular fields as N0 with original tokenizer, no text reagent or temperature, max length 300",
+    "conclusion": "same reaction assignment, information budget differs. No isolation of architecture from pretraining or condition channels.",
+    "P5_structure": {
+      "rows": 4627,
+      "width": 3072,
+      "radius": 2,
+      "binary": true,
+      "chiral": true,
+      "slots": [
+        "role_pair[0]",
+        "role_pair[1]",
+        "target"
+      ],
+      "differing_entries": 0,
+      "empty_slots": [
+        0,
+        0,
+        0
+      ],
+      "implementation_sha256": "649a9b32ac4fe0128e063304bb831c038986c5bc26b51d4e948a9bdf613c17c0"
+    },
+    "P5_condition": "DictVectorizer fit only on train, typed field unknown indicators on held out, training temperature scaling for neural branches. Tree input temperature not standardized."
+  },
+  "structured_reagent": "no source slot, no ligand/base assignments made",
+  "CatalystSMILES": {
+    "typed_present": 4620,
+    "molecular_present": 4600
+  },
+  "SolventSMILES": {
+    "typed_present": 4582,
+    "molecular_present": 4582
+  },
+  "Reagent": {
+    "typed_present": 4627,
+    "molecular_present": null
+  },
+  "temperature": {
+    "point": 3805,
+    "missing": 574,
+    "range": 133,
+    "multiple": 115
+  },
+  "unique_product_strings": 4618,
+  "unique_pairs": 4623
+}

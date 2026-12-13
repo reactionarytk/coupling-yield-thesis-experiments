@@ -235,6 +235,44 @@
       },
       "sha256": "ed79a312efd20434a8ef500514731e9ea81311415b42c5bbc45e69d66db9b0a5",
       "readback": true
+    },
+    "stop30": {
+      "archive": "backup\\lb3\\stop30_private.zip",
+      "restore_under": "benchmark_v2",
+      "members": {
+        "private/lb3/fresh_0.pt": {
+          "sha256": "04a98c322419dd015ca3b8b4b45340e31ec70b25804ffada560b6a2523dfedbe",
+          "bytes": 41131618,
+          "epoch": 30,
+          "updates": 930
+        },
+        "private/lb3/curve_0.csv": {
+          "sha256": "a014090e3819904b5b353fc47c508d86d2a33c95391e522dadeb5b72008b60d4",
+          "bytes": 2641
+        },
+        "private/lb3/fit0run.log": {
+          "sha256": "e62fbb949e4612b54b51c5d1ba928c7611978bce6fa365a138e43d8dba1f2bbc",
+          "bytes": 1068
+        }
+      },
+      "sha256": "b53634481d59a25d373fd1e7f530c87e79117f625ef52f2a7838d3cc1dd06f6f",
+      "readback": true
+    },
+    "audit2": {
+      "archive": "backup\\lb3\\audit2_private.zip",
+      "restore_under": "benchmark_v2",
+      "members": {
+        "private/lb3/BERTordinary_0.npz": {
+          "sha256": "13dc912bbe2959110ebc38243491d16dd71a645325b21689513701bef03a01e5",
+          "bytes": 16161
+        },
+        "private/lb3/random_ids.npz": {
+          "sha256": "11902cfcc4376baa4dd893467ed1b351242066ec1a6beadfc7dbb37d10838d3b",
+          "bytes": 83331
+        }
+      },
+      "sha256": "f61451b1190e61e08f92b241e73910cafccfed40173a931e6fd7c57f11575f4d",
+      "readback": true
     }
   }
 }

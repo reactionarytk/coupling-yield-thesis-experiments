@@ -25,10 +25,11 @@ with zipfile.ZipFile(f) as z:
    state=ck(io.BytesIO(b));m.update(epoch=state['epoch'],updates=state['updates'])
    assert state['sch']['last_epoch']==state['updates']
   elif key.endswith('.npz'):
-   r=np.load(io.BytesIO(b));assert np.isfinite(r['pred']).all()
+   r=np.load(io.BytesIO(b));assert (key.endswith('/random_ids.npz') and len(r.files)>0 and all(np.isfinite(r[k]).all() for k in r.files)) or np.isfinite(r['pred']).all()
 item=dict(archive=str(f),restore_under='benchmark_v2',members=members,sha256=hashfile(f),readback=True)
 f.with_suffix('.json').write_text(json.dumps(item,indent=2))
 r=load(H/'recovery_manifest.json')
 r.setdefault('private_backups',{})[tag]=item
 save('recovery_manifest.json',r)
 print(tag,len(members),item['sha256'])
+

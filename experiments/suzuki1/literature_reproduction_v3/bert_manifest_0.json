@@ -1,0 +1,13 @@
+{
+  "source": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+  "input_sha": "d2acd54d3958a5369346177834e6c2b16388813bb28b105181a252a15c4a79a8",
+  "source_files": {
+    "config.json": "03725475a324cbcfa44e539630775537cf0fb8ff79763222b030409f55aec16c",
+    "model_args.json": "5d3b2ccefe6268599e1f54a5075c9a9bb479ecafdff19d886669da614d527c1a",
+    "pytorch_model.bin": "cb07ee751527301fcf9e1d15bf45b17301443875c3e384501cfb0471a24d2e0c",
+    "eval_results.txt": "27faaed9942b480c6f4b6f9fb76bd036d58a38648a3a00cc8d9c245c4b050d47",
+    "vocab.txt": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd"
+  },
+  "pred_sha": "13dc912bbe2959110ebc38243491d16dd71a645325b21689513701bef03a01e5",
+  "mode": "ordinary ft; FP32; raw regression, no clipping; training sample SD"
+}

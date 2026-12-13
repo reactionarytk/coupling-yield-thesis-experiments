@@ -1,0 +1,9 @@
+stage,status,reason
+P0,audited,local hardware and historical artifacts checked; full Y1 resume not demonstrated
+P1,partial,GNAN 10 replays and ordinary BERT 1 replay; new GNAN interrupted after 30 epochs
+P2,pending,Suzuki1 budget contrast requires authorized training
+P3,partial,prior CPU dropout probe reviewed; ordinary author replay works; no DA acceptance
+P4,audit_only,conditions counted; matched models not trained
+P5,audit_only,random indices frozen; v2 support summaries only
+P6,pending,original training not verified
+P7,historical_only,no new Suzuki1 model comparison
