@@ -1,0 +1,8 @@
+{
+  "author_train": 4032,
+  "test": 1728,
+  "unique_reactions": 5760,
+  "split_count": 10,
+  "fit_only_normalization": true,
+  "suzuki1": "No Suzuki1 validation or test response used to train or tune HTE. Historical frozen checkpoints inventoried only."
+}

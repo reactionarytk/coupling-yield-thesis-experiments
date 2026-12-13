@@ -1,0 +1,63 @@
+{
+  "version": "LB3.0",
+  "seed": 524,
+  "GNAN": {
+    "author": "070fc4540999265f389ee9c08ae21c5a32057e09",
+    "splits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "train": 4032,
+    "test": 1728,
+    "epochs": 500,
+    "warmup": 10,
+    "cosine": 490,
+    "lr": 0.001,
+    "end_lr": 0.00001,
+    "batch": 128,
+    "drop_last": true,
+    "wd": 0.05,
+    "clip": 5,
+    "mc": 30,
+    "checkpoint": 10,
+    "primary": "Final epoch. Compare all ten (mean and population sd); archived weights separate from new fits. No test monitoring for selection.",
+    "suzuki1": "G0 historical; G1 500; G2 100 warmup10 cosine90; G3 matched G2 trajectory patience15; first internal bank only before expansion."
+  },
+  "BERT": {
+    "source": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "epochs": 15,
+    "batch": 16,
+    "length": 300,
+    "fit_standardize": "sample sd, train only",
+    "settings": [
+      [
+        0.7987,
+        0.00009659
+      ],
+      [
+        0.5848,
+        0.00005812
+      ],
+      [
+        0.1,
+        0.00005812
+      ],
+      [
+        0.1,
+        0.00003
+      ]
+    ],
+    "stop": "No DA until plain passes std>0.1 and positive validation R2; DA2 not original without specific source. Debug overfit only on first 16 training records.",
+    "DA": "Adapted 3,15 rotations, 10 test views, repeat unaugmented records for matched step control."
+  },
+  "splits": "three Suzuki1 v2 manifest protocols; random seeds 524,525,526, 70/30 exact duplicate grouping plus count matched. No Suzuki1 external evaluation before audit.",
+  "metrics": "scaffold MAE primary; >=80; 5/10/20% historical rounding and ties; 3000 grouped paired resamples seed 524; resample within fold with re-ranking, fixed RF lists for valuation. No new architecture."
+}

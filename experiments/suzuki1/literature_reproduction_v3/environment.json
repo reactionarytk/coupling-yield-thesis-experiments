@@ -1,0 +1,25 @@
+{
+  "python": "3.9.21",
+  "packages": {
+    "torch": "2.6.0+cu118",
+    "dgl": "1.1.2+cu118",
+    "rdkit": "2023.9.6",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1"
+  },
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cores": 24,
+  "ram": 16869285888,
+  "free_disk": 11778658304,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "gpu_free_total": [
+    7356809216,
+    8585216000
+  ],
+  "driver": "610.91",
+  "CUDA": "11.8",
+  "matmul": true,
+  "network": "local files only; Python socket audit hook; external telemetry disabled in task, no host-wide guarantee"
+}

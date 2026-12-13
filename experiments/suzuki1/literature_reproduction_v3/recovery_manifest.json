@@ -1,0 +1,184 @@
+{
+  "source": {
+    "gnan": "070fc4540999265f389ee9c08ae21c5a32057e09",
+    "bert": "d9e6b87ce1b881978490d68bfc00021e3b48127a"
+  },
+  "base": "0e48138fde515acd6f1f42335b306ffaf9da007b",
+  "windows": "489c4996cadb01101af884cc3ef7d708968bcf2f",
+  "bundle_sha256": "2aaa194e56e09585a7b40041417b2805dc1d257d80cae60a50048ebcdda90c86",
+  "pretrained": {
+    "wheel": "rxnfp-0.1.0-py3-none-any.whl",
+    "source": "https://pypi.org/project/rxnfp/0.1.0/",
+    "package_license": "MIT per metadata; no separate redistribution of weights",
+    "overlap": "unknown",
+    "sha256": "c5c1e818add6f34539a6b29bc680c47c9e7311e9383d1b34ce901481e34b58cf",
+    "files": {
+      "rxnfp/tokenization.py": "682df5c07744384a09eb0c25d16941df66b1ec943d6f29051deba122e140e66a",
+      "rxnfp/models/transformers/bert_pretrained/config.json": "024d89cb6056e146e066ebbcd9d565d6968d53e82953570a8b110b26495d7d4b",
+      "rxnfp/models/transformers/bert_pretrained/pytorch_model.bin": "50a6ed263d33ae759affa82c1e85554cc5ea9f56145f5c7fb39b6c25d4356437",
+      "rxnfp/models/transformers/bert_pretrained/vocab.txt": "399868a653e85549ce150af4a1f6cd2776240c6a3d951ced2120565f00f027fd"
+    },
+    "author_scripts": {
+      "07_testtime_augmentation.ipynb": "719b1ffc0208c8ec29b5a1188e81de71c353c8bb6135c3604fa36f7004ec0e3c",
+      "augmentation.py": "53ef1fe8f6b3231b3e320453dd2bcad823ab9ee6eb7948f8ea7df3b6f8061dd4",
+      "core.py": "5594d93d978b73a19e51834a7251ab6a86c70267322b3a02291244115e029357",
+      "launch_suzuki_miyaura_training.py": "587c62569260e411b3b14f002e97aedd4e392b57aac481445ee42297fced2998",
+      "LICENSE": "4cd19ee3f984c4cf21234b36d941f80fe7cbac61b4a104a558813cd3948857ce",
+      "repro_neurips_buchwald_hartwig_experiments.py": "db5f17e39ddab57a490626bf89e36a268dc82dd8c1bb1d7aaf572507059caf5e"
+    }
+  },
+  "author_code": {
+    "model.py": "a5a0b5166599cf717776c82f0a3d5436ab92ce0fff007b4855389121e162403a",
+    "run.py": "f65495b230c67f87475a1489210101f105dfefe5842d0db4017a501150b727fd",
+    "dataset.py": "7a3c216c3089af020e6570c523503a4703823f84bd014996e7618528f5553626",
+    "util.py": "7fe4b06dadfed61a50c77b98e759b397b6509d0b72e3a1bbc8dbb47f9d5d7c02",
+    "data/get_data.py": "eecbc180e923007304b055b98a96937eb1f4e9168473016da2d01e62cb49ba16"
+  },
+  "resume": {
+    "N0_product_scaffold_1_0.pt": {
+      "sha256": "f11ba6dbc79e5407293c7a1248d83f33ddd0006f1c9c5850358fae2cb4dd2ce5",
+      "epochs": 43,
+      "done": true,
+      "pred": true,
+      "signature": "5550fbd82bf8e291ece5b6d38251887ad1166186159debc6b41b25dfe39d1b7e",
+      "optimizer_steps": 989,
+      "scheduler": 989
+    },
+    "N0_product_scaffold_2_0.pt": {
+      "sha256": "d5cbea84e070184a575b2e730e88a4598015b6c55e1b387c2653d1d61cc89236",
+      "epochs": 27,
+      "done": true,
+      "pred": true,
+      "signature": "630f33f4f0bf8130ec82713dcfca20d8438bc908d20c525084bbd4eac3265854",
+      "optimizer_steps": 621,
+      "scheduler": 621
+    },
+    "N0_product_scaffold_3_0.pt": {
+      "sha256": "ff8c0d252d90876ab6abf907237a1fe2af71c5099b4c9fbcc1014c6647a79068",
+      "epochs": 35,
+      "done": true,
+      "pred": true,
+      "signature": "841eff813a2268675be890023070596254df8c4e4c9a70711d7d0ba8ba48d9f3",
+      "optimizer_steps": 805,
+      "scheduler": 805
+    },
+    "N0_product_scaffold_4_0.pt": {
+      "sha256": "c3f7cbc77c3fc0e980600850e39980f453bb9b277d1b75733881e23d15cde7ac",
+      "epochs": 33,
+      "done": true,
+      "pred": true,
+      "signature": "abbe09f94e0545dd7f60a4de025124b69e2d40c05be16a5f73bd7c48efe0e63b",
+      "optimizer_steps": 759,
+      "scheduler": 759
+    },
+    "N0_product_scaffold_5_0.pt": {
+      "sha256": "12d0d3633b4a5677bb57055186c13d7533dbc9ed7794899c6beeec6946fc96f8",
+      "epochs": 28,
+      "done": true,
+      "pred": true,
+      "signature": "96477a0650cad765a1cfb4cbe36a029d84d3248bef7c0a1dace2f526a0c58429",
+      "optimizer_steps": 644,
+      "scheduler": 644
+    },
+    "Y0_product_scaffold_1_0.pt": {
+      "sha256": "44aa50a3a943af92eefc4cf884b7ad3957888624d9786a4e97286fa1a966333c",
+      "epochs": 10,
+      "done": true,
+      "pred": true,
+      "signature": "2509f7c3cc1925b171a6a7fc20301042ec4f3965ed21801435497977cce4dcf9",
+      "optimizer_steps": 1850,
+      "scheduler": 1850
+    },
+    "Y1_product_scaffold_1_0.pt": {
+      "sha256": "8757b40321afefa2427a49033c71628811badf99e0e83517a97ee3f3490d9ea9",
+      "epochs": 1,
+      "done": false,
+      "pred": false,
+      "signature": "2509f7c3cc1925b171a6a7fc20301042ec4f3965ed21801435497977cce4dcf9",
+      "optimizer_steps": 2775,
+      "scheduler": 2775
+    }
+  },
+  "splits": [
+    {
+      "id": 0,
+      "input": "4a709212f9ae35f8fdd91017ab7838f18f329f21376fd27437efaf883e9a961e",
+      "weights": "052fdb13226000b5b3c4032120087c95208f637b2114d20f2ac5016173428286",
+      "train": "9f85753dc7f727227ee796c6b30b56041e9ccedae08307ced0e5777169c3610a",
+      "test": "bc3d5fe257fdf86b06fffa12c61eb0b4e87cfb6b17154d3f45c262c33c275c7b",
+      "disjoint": true
+    },
+    {
+      "id": 1,
+      "input": "4c4f934290c646984fa9fc3b2fa1507534efe6087b00411157892e32c584e9e0",
+      "weights": "6eff798214b43d7b73876aad6a5b224d29334e51b54864f5fd3da24b850bed34",
+      "train": "8fbf3fb1be769c84d220af3bf0f1833e1870437f27ac0169ed317dbf32c85326",
+      "test": "794e946969b95b9a23633fe2e3c187a8b00e2e4008dd383fd1ba64e484adb382",
+      "disjoint": true
+    },
+    {
+      "id": 2,
+      "input": "6928117d321be6d8777fdcb28dfe78c13add3f83183580a40ce31da46ce57cd9",
+      "weights": "a6cb9026e9b7c94400d7776545ec8248a48121e2045da0bdf6f626c156ead8cd",
+      "train": "d52f088b04eac165bc0aac21dc53753ee56beaa6ee6d56c95b479d913c906477",
+      "test": "f92a68352ac98d69a3ab70d8c55c2be43aeb874f5918f5522609926dae8dc666",
+      "disjoint": true
+    },
+    {
+      "id": 3,
+      "input": "4374b73d39009e6209122219687f91e9efe5e96ca37644c272fe34f6d7d3dd14",
+      "weights": "7d4adec3d245c4c50e60175a2d57cbf8e22d36e95a111468714e058f70ab3ac8",
+      "train": "cd47baa6bd7a9ff1095646ad2a9c1fdbcc4440bd0650779ea030ad3004ea2714",
+      "test": "cef3e0eb05beca3faacd8b321e5ce612226bd7438d8782881ba599fc11c3bbcb",
+      "disjoint": true
+    },
+    {
+      "id": 4,
+      "input": "0b65f96603f48bc6d724bc75c5029ea650e51c96d223384e62ce0cc99ac06a29",
+      "weights": "d730b317fe5bce659d5d233d39d0706ccb60ca7a874c069678a1f2588cc47403",
+      "train": "1b56202528741cddd2a605dab24daec94a0437e9476c14129c25512ec5f17080",
+      "test": "bcbea7199dc7304f3b47443ef20d0d566a8bb281abc9790a37e92226ed80beab",
+      "disjoint": true
+    },
+    {
+      "id": 5,
+      "input": "7f72add50aa6bed4a8e8887977eb0641a2d13af50440f9dcc48f2469a782d5c1",
+      "weights": "0929685fe847dd32a9b00bd64c74573875f162a994765d8a5c3dcbddd1d6eb33",
+      "train": "4a8eaaf633e70f907ab541540afd26a0dec19b04be465d22369315df7d72466e",
+      "test": "8fa213dff10b7e98c87b5413bc72bf144228cfa4bf5700cd9ef425b0011e896f",
+      "disjoint": true
+    },
+    {
+      "id": 6,
+      "input": "83f3c2038ec8dd18c6aafeabbf6af8c5a685bbaf86af2ea842e6163f9b39abcf",
+      "weights": "80a7028b633a9a9438e48b7a1690d6cf5117c2fca6c154777f2b4c253a2fc8c0",
+      "train": "b4ff8775444ccb53c514b4804203295fdb944c1015550ce48d25ac6a99c120d1",
+      "test": "26ac49c605c2d64bc8d68c6de9f8a36ff4cb386e9c070b51d783302d91c8213b",
+      "disjoint": true
+    },
+    {
+      "id": 7,
+      "input": "5dea29303223ca0b749dbea3339d6d76fa31daf0c79c3e531686fbaa07b032fd",
+      "weights": "9b02cfa0a1a4552571eff7a03e535ec7a9e2a9aac1c84bda8636875be7edc551",
+      "train": "c0e122359d73ee3c856f9745b2ad6c73097c681138bc2dc763118dafcc6f5be6",
+      "test": "43f443c2b8662e9acb74fac07dabfd8c5a18cfdd44011fa476b908b6d1fd3ad6",
+      "disjoint": true
+    },
+    {
+      "id": 8,
+      "input": "9abb7cbb95d9ddf6e35757ca6d4d6b5931256684e1841ef2ad47ac29aebdadc1",
+      "weights": "73c2d49197a8ce4ae9c6a523ac632f991d62cafefa9457fa30d000fbd27f5655",
+      "train": "78166b09eafc2159d7ded5b88720ec9967a7943dc533df26094d0fdbe2363875",
+      "test": "c3d944c78768bae844a9c4c201c18a7ad5af6deb7518bceadd0b6c5b2ec8ab40",
+      "disjoint": true
+    },
+    {
+      "id": 9,
+      "input": "325a870e301e38b61459c1a4015d5ac888ed158ccdb460c434ff9b76dee6eeca",
+      "weights": "e6841cfc76d09bd729a469e5a0f2ddca4a86eadd17bb89e15c0241a0a2941f8d",
+      "train": "3af7dd6f08073eb3248a81e0112f22fe84c9c0c5fd39654f7e06667a8ef14c1d",
+      "test": "dbf9b8b17738e39d8188061e42536ffecf5da9d9d754bf35f252aa2b10fc86be",
+      "disjoint": true
+    }
+  ]
+}
