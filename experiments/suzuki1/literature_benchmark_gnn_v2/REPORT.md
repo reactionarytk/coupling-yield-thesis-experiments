@@ -26,7 +26,7 @@
 
 **图表示加入指纹网络** 在已配对的 4 个开发组，F4 相对 F2 的平均 MAE 改善为 -0.173，其中 1 组改善。开发组结果只用于判断是否继续。
 
-**指纹融合中的注意力** 在已配对的 3 个开发组，F5 相对 F-FFN 的平均 MAE 改善为 +0.066，其中 1 组改善。开发组结果只用于判断是否继续。
+**指纹融合中的注意力** 在已配对的 4 个开发组，F5 相对 F-FFN 的平均 MAE 改善为 +0.045，其中 1 组改善。开发组结果只用于判断是否继续。
 
 **指纹与图联合模型对原 RF** 在已配对的 4 个开发组，F4 相对 RF 的平均 MAE 改善为 -0.394，其中 1 组改善。开发组结果只用于判断是否继续。
 
@@ -100,8 +100,8 @@
 |G-FFN|14.795|15.282|13.857|15.542|14.869|
 |F2|14.428|14.653|14.346|14.493|14.480|
 |F4|13.735|15.112|14.950|14.818|14.654|
-|F5|13.863|—|15.062|14.607|—|
-|F-FFN|14.365|—|14.763|14.603|—|
+|F5|13.863|15.402|15.062|14.607|14.733|
+|F-FFN|14.365|15.383|14.763|14.603|14.779|
 
 开发表的 F2 为纯 Morgan-MLP，F4 为 Morgan 与图表示在网络内部拼接，F5 再加入原子级注意力。这里的编号与外层表中的历史 RSAY 模型分开。G-FFN 和 F-FFN 是等参数量前馈对照。横线代表尚无完整结果。早停使用验证组，不据此估计泛化置信区间。
 
@@ -121,7 +121,7 @@
 |P4/P5 G0|complete|4/4 completed banks|
 |P4/P5 G1|complete|4/4 completed banks|
 |P4/P5 F4|complete|4/4 completed banks|
-|P4/P5 F5|pending|3/4 completed banks|
+|P4/P5 F5|complete|4/4 completed banks|
 |P6|not_run|Literature and development evidence incomplete. No transfer, FiLM or hyperparameter choice from tests.|
 |P7/P8 new mechanisms|not_run|Requires competitive development results. No guided attention, 3D or site expansion yet.|
 
@@ -132,3 +132,7 @@
 4684 条原始反应中，4627 条用于预测，高产率 1285 条，其中恰为 80% 的有 96 条。保留独立校正池，模型选择限于开发池。GNAN 与 Yield-BERT 使用可解析的催化剂及溶剂分子，未纳入 RF 所用的文本试剂或温度，因此跨模型差异包含条件信息覆盖差异。两个作者实现均作了 Suzuki1 适配。
 
 [容量及工程审计](historical_audit.md) · [文献适配](literature_reproduction_audit.md) · [复现说明](README.md) · [训练进度](training_status.csv)
+
+## 文本模型为何需要单列诊断
+
+作者脚本中的隐藏层失活率为 0.7987，预训练配置为 0.1。首个开发组的 740 条反应经截断和分词后仍有 740 个不同序列。真实产率标准差为 20.365，增强模型预测标准差仅 0.0022。使用相同权重全精度推断时为 0.0006。预测几乎没有区分度，不能将这次适配的表现视为模型能力上限。

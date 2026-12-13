@@ -1,0 +1,33 @@
+{
+  "base": "a721e0630fcca5e72042375af2ab50d5681f57f2",
+  "records": 4627,
+  "arms": [
+    "N0",
+    "RF",
+    "XGB",
+    "F2",
+    "M3",
+    "M4"
+  ],
+  "checks": [
+    "ids",
+    "no group intersection",
+    "development and test SHA",
+    "regression",
+    "fixed RF list",
+    "selection 5/10/20%"
+  ],
+  "paired_rows": 28,
+  "max_difference": 1.4210854715202004e-14,
+  "resamples": 3000,
+  "GNAN_complete_protocols": [
+    "product_scaffold"
+  ],
+  "Y1_prefix": {
+    "parts": 2,
+    "expected": 3,
+    "total_tensors": 201,
+    "recoverable": 178,
+    "usable": "bank 1 predictions and metrics only, not model or optimizer"
+  }
+}

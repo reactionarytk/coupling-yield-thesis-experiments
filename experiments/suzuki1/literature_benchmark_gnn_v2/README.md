@@ -77,3 +77,12 @@ Ycheck 发现 Y1 首个开发组预测标准差仅 0.0022。单独冻结分词�
 在 Y0 和 Y1 首个开发组均完成后，执行 `python $exp/yield_diagnostic.py`。Y0-D 只在第一开发组将 hidden_dropout_prob 调整为 0.1。保留同一批原始输入、训练划分、学习率及训练轮数，另存检查点到 private/Yprobe。原始适配与开发诊断分别报告。重组已获授权的 Y1 首开发组完整检查点时，把三个分包放在 backup/restore 下，运行 `python $exp/reassemble.py`。程序将比较每一段及全包的哈希并试解压验证。
 
 YprobeAudit 确认验证组分词输入各不相同。全精度复核仍然输出近常数。保留原权重及未增强失活率对照独立目录。
+
+### 云端交接
+
+公开恢复基准为 a721e0630fcca5e72042375af2ab50d5681f57f2。按其中的 README 恢复 15 组划分和 RSGT。将 snapshot3、N0fold5 和 G1stop 的受限归档在独立目录恢复至 private/finished。未取得 Windows 最新训练目录，云端没有覆盖本机文件。以 CPU、Python 3.12、PyTorch 2.6.0、RDKit 2023.09.6 和 NumPy 1.26.4 验证旧预测。先运行 recover_prefix.py 校验两个受信分包并仅读取完成的开发预测，缺少的 23 个权重张量不能用于训练或推断。完整分包到齐后使用 reassemble.py。dropout_cpu.py 用独立目录重放失活率诊断，FP32 路径与本机的混合精度分开处理。
+
+原汇总缺第二开发组 F5 和 F-FFN。对这两项分别运行 small.fit_small(small.plain(small.dataset('product_scaffold_1',2)), mode, 2)，沿用种子 524 和训练协议。随后执行 cloud_check.py check merge。该脚本按历史检查点签名及测试记录逐一验证，复算 3,000 次配对区间，保留原 26 组的完整汇总及曲线，只补入这两组结果。跨平台优化轨迹可能有差异。本地 Windows 训练日志显示第二组 F5 最佳误差约 15.339，完整权重未收到，统一补跑表使用 Linux 的 15.402。两者均保留，不以较优者替换。不要在只有部分归档时直接运行全量 score.py 覆盖汇总。
+
+
+LB2 Cloud28　完成 28 组精简对照。骨架 GNAN 五折与 28 项配对结果已在云端独立复算。Y1 仅恢复首开发组预测，缺完整权重及优化器。

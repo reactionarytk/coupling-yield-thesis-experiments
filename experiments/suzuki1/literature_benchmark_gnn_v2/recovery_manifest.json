@@ -249,5 +249,56 @@
       "byte_restore": true
     }
   },
-  "restore_instructions": "Use trusted local backup/ sidecars with the same stem. Verify SHA-256 and extract the member versions in predecessor order into a new private workspace. Never replace live runs. Restart from completed epochs using README. The archive list includes only earlier snapshots available at commit time."
+  "restore_instructions": "Use trusted local backup/ sidecars with the same stem. Verify SHA-256 and extract the member versions in predecessor order into a new private workspace. Never replace live runs. Restart from completed epochs using README. The archive list includes only earlier snapshots available at commit time.",
+  "cloud_28": {
+    "archive": "LB2_Cloud28_private.zip",
+    "sha256": "29540ce921afc1d966523e35ce45d6e9697e78317e0ad55eccb8c10634e8f041",
+    "size": 32109812,
+    "members": {
+      "private/Y1_development_predictions_only.pt": {
+        "bytes": 18240,
+        "sha256": "566d11bb7ba0154a4260e85ef2c300b0ad05c1ab625e1c1276657505be0fafb0"
+      },
+      "private/small_2_F-FFN.pt": {
+        "bytes": 17329526,
+        "sha256": "a230380d19518b0cd134f01b4397154fcc9615b948140c3f82f49a2332f3e902"
+      },
+      "private/small_2_F5.pt": {
+        "bytes": 17328692,
+        "sha256": "42f799db01a114c1aeda28dbf5ff193583413a9ba24b312754206442bd530dfd"
+      }
+    },
+    "restored": true,
+    "relative_root": "benchmark_v2",
+    "predecessors": []
+  },
+  "cloud_restore": {
+    "LB2_snapshot3_private.verified": {
+      "sha256": "b56c27ba971a1246d31514a0f9727768db50495c081970547eae945d4d8dd2a3",
+      "members": 13,
+      "byte_restore": true
+    },
+    "LB2_dev_Y0.verified": {
+      "sha256": "de0dab999c03380742dadff5138fe382c8dcbbb00d5fd9f1f36fb0a62dbb0e67",
+      "members": 1,
+      "byte_restore": true
+    },
+    "LB2_YprobeAudit.verified": {
+      "sha256": "a813d2c2093bfc815f20041e93014f55ef070f07a3fc09241aad95bf92322eee",
+      "commit": "a721e0630fcca5e72042375af2ab50d5681f57f2",
+      "restored_files": 78,
+      "patch_matches_git": true,
+      "zip_matches_allow_checkout_eol": true
+    },
+    "LB2_N0fold5_private.verified": {
+      "sha256": "0c416b14ab00fb4450b5c50f6446076714929174f62fd1720918fca4afb1bdbc",
+      "members": 7,
+      "byte_restore": true
+    },
+    "LB2_G1stop_private.verified": {
+      "sha256": "d2c2550d18c1fc22180391e484daa9099dd62f410f91ade58f793fb3821e4cb1",
+      "members": 3,
+      "byte_restore": true
+    }
+  }
 }
