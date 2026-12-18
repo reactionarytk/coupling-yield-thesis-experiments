@@ -4,3 +4,5 @@
 - BY P1 核验三档标签与195份分组拟合库，复用原坐标电子缓存。上阶段已核验 8adfbada。恢复入口见 budget_yield_v1/README.md。
 
 - BY P2 完成180组开发与嵌套预测，冻结预算决策、分档和拟合权重。上阶段已核验 2a19179f。恢复入口见 budget_yield_v1/README.md。
+
+- BY P3 锁定15个外层折无标签推断、采购清单与分档预测。上阶段已核验 f07777ec。恢复入口见 budget_yield_v1/README.md。
