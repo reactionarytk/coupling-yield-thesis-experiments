@@ -1,0 +1,4 @@
+{
+  "status": "Exploratory mechanism checks after P3. All protocols incl random and stress, unchanged .12 and midpoint as in exact. No tuning, no replacement leaderboard.",
+  "test": "Decompose J -> half condition -> half condition + matching diagonal without off-diagonal links -> true recipe kernel in fitting only -> same kernel in fitting and testing. Masked query is an ablation, not a deployment proposal. Match test groups and paired losses within shared/novel recipe. Report RF, BY and J vs W on same rows. Exclude new claims of independent confirmation."
+}

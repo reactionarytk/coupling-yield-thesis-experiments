@@ -1,0 +1,8 @@
+{
+  "stage": "P4",
+  "private_location": "ST_OUT/../backup/private_P4.zip",
+  "members": 90,
+  "sha256": "a57b3f58eb9f4613f349edf0e6bc5cf06c6ba07f532249893ba3a284a20efee0",
+  "readback": "all members verified",
+  "base": "PG_SOURCE, PG_OUT and BY_OUT private reference assets"
+}
