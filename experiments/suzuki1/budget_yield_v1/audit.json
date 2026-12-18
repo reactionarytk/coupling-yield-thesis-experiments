@@ -1,0 +1,32 @@
+{
+  "outer_pools_verified": 45,
+  "inner_pools_verified": 120,
+  "role_banks_verified": 75,
+  "calibration_overlap": 0,
+  "group_overlap": 0,
+  "checked_rows": 421,
+  "matrix_sha256": {
+    "A": "299c4ee762ebac69aaf4c902ccd52c8da14b378c3e6c03728ebf0c16bdd05963",
+    "B": "2036384872edfc81fc04bbb9f485c3346bdb16662ebe1ef863d23938b4df74df",
+    "P": "00ba2035c366666a5d2c021bb5158c581f80673ff0f87a89e62729c67869fe11",
+    "L200": "7f99282ed03407ffd815ac0f002d5fc6365bb0fe633a7686bd128b2f1f20cec7",
+    "L210": "336ebebaa70d47bcfb95e750214666e702e4e503acd2b5e6d3edbca4ca1115be",
+    "AB": "ff30d5115cc0feac26231e0a723599e99a144fe919701e3efcba9e13be6e4bae",
+    "C": "5a8fdbedd09119e8ea3fc031083aac48e8907b809b7e6ad678f2940f07add816"
+  },
+  "n": 4627,
+  "unique_molecules": 3243,
+  "bands": [
+    377,
+    2965,
+    1285
+  ],
+  "equal30": 31,
+  "equal80": 96,
+  "trained_banks": 195,
+  "reference_checks": 3243,
+  "source": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+  "protocol": "2412a1e7b806e8c103d940701a2f94e7169727e27e87cc8ac6bfe542c09eaf61",
+  "private_Q": "e25be72b4460d525cc5905888c0756f1eee3be9f3750351538b16687618bbaf6",
+  "other_settings": "No calibration or test rows in training. Nested train x validation hashes in split_hashes.json."
+}
