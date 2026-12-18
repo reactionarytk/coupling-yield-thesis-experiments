@@ -1,0 +1,8 @@
+{
+  "stage": "P4",
+  "private_location": "BY_OUT/../backup/private_P4.zip",
+  "members": 211,
+  "sha256": "2b7b8068fcea3b77e849193efb40cd6b1dd3966a500d05f8baad185b3a66fc81",
+  "readback": "all members verified",
+  "base": "PG_SOURCE: authorized RSAY p0 archive, molecule cache and PG_OUT geometry"
+}
