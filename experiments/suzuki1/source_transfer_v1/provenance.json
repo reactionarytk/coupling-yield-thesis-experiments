@@ -1,0 +1,27 @@
+{
+  "source_sha256": {
+    "suzuki1.csv": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+    "Suzuki_after 2020_4K.xlsx": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee"
+  },
+  "link_and_id_match": 4684,
+  "columns": [
+    "Reaction",
+    "Reactant1",
+    "Reactant2",
+    "Product1",
+    "Yield (numerical)",
+    "Reagent",
+    "Temperature"
+  ],
+  "export_rows": 4685,
+  "csv_rows": 4684,
+  "unused_source_rows": 1,
+  "unused_also_same_equation": 0,
+  "ambiguous_before_assignment": 2,
+  "matched_prediction_ids": 4627,
+  "assay_method": false,
+  "doi_or_patent_family": false,
+  "design_label": false,
+  "year_field": false,
+  "notes": "Links checked as strings, not dereferenced. No use of source ID, row number or label precision as a predictor."
+}

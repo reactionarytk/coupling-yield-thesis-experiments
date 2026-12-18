@@ -1,0 +1,18 @@
+{
+  "n": 4627,
+  "possible_pairs": 2359553,
+  "observed_pairs": 4623,
+  "pairs_with_multiple_recipes": 0,
+  "max_repeats": 2,
+  "max_y": 100.0,
+  "min_y": 3.0,
+  "zeros": 0,
+  "levels": 480,
+  "std": 21.223956044952477,
+  "rmse_needed_for_r2_06": 13.42320841226977,
+  "rmse_needed_for_r2_09": 6.711604206134885,
+  "adjacent_recipe_fraction": 0.7254647643752702,
+  "random_recipe_fraction": 0.003352659174224189,
+  "adjacent_scaffold_fraction": 0.4223951578037181,
+  "random_scaffold_fraction": 0.002962928079335833
+}

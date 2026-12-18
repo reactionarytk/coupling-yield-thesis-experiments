@@ -1,0 +1,16 @@
+field,missing,levels,singleton,largest
+Reagent,0,307,115,715
+CatalystSMILES,7,66,21,2045
+SolventSMILES,45,127,37,1104
+Temperature,574,79,25,946
+boron,0,1099,647,223
+leaving,0,2147,1478,52
+pair,0,4623,4619,2
+product,0,4618,4610,3
+scaffold,0,2027,1472,173
+recipe,0,955,428,64
+pair_recipe,0,4623,4619,2
+equation,0,4626,4625,2
+boron_recipe,0,3181,2639,28
+leaving_recipe,0,2381,1785,41
+scaffold_recipe,0,2432,1851,54
