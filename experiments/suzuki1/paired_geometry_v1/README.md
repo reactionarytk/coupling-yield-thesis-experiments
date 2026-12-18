@@ -42,3 +42,9 @@ python "$E/snapshot.py" replay
 - paired_bootstrap.csv 为组配对结果，gain = 前项 MAE 减后项 MAE，正值代表后者更好。interaction 为 E10−E11 再减 E00−E01。仅主比较预指定，其他探索性。
 - screening.csv 为回归排序及共同 RF 名单估值。controls.csv、donor_repeats.csv 和 control_counts.csv 报告探索性机制对照。错误配对先算每轮绝对误差再平均，不以十轮预测平均替代。
 - faults 与 integrity 是独立的无标签人工错误诊断，不参与预测器选择。哈希只检验归档后改动，不能证明原标注正确。
+
+## 追加核验
+
+主评价结束后，运行 `python "$E/invariance.py"` 验证片段交换、轴向参考反转、重算误差和探索性秩相关。运行 `python "$E/history.py"` 从原授权 PG_SOURCE/rsay/p5 的 15 份归档读回历史 RF 名单，需兼容的 pandas。两步均不改模型或选择参数。以本次 S1Pair17 原私有备份验收时可运行 `python "$E/verify.py" P4`。重放产生的新包使用对应阶段名和收据。
+
+原断点对源码字节和输入哈希敏感。为避免误用，请保留 Git 原始换行及编码，在干净副本中复现。程序通过哈希和索引比对子集，错误输入应中止，勿禁用 Python 的断言。公开文件中的哈希不能恢复私有数据。历史候选估值和本次筛选有不同 RF 配置及预算取整，结果分别在 history.csv 与 screening.csv。
