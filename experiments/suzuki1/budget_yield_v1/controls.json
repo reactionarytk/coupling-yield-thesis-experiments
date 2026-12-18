@@ -1,0 +1,7 @@
+{
+  "status": "Second post-hoc diagnostic, after P5. No endpoint or model selection changes. All 15 outer folds and both original ridge values, no new hyperparameters.",
+  "tests": [
+    ".40*S*C vs .20*(S*S+C*C) and .10*(S+C)^2, holding .30*S+.15*C+.15*A*B and midpoint predictor fixed. Second alternative retains half the cross term.",
+    "Training-only greedy refit removing each of site or QRF, or removing all explicit joint kernels and joint neighbors, vs exact full replay. Candidate pool size changes. Simple equal average of 36 point predictions."
+  ]
+}
