@@ -1,0 +1,51 @@
+{
+  "private_sha256": "a4fee2a91af91b28cb729ef5fe7c635967047d25e199137222637b0b59dfacef",
+  "verified_members": 241,
+  "split_checks": 195,
+  "prediction_replays": 15,
+  "source": "P6 archive in memory and authorized RSAY/PG sources",
+  "checks": {
+    "product_scaffold": {
+      "n": 4627,
+      "mae": 13.84510843457843,
+      "hits_and_budget": {
+        "high": [
+          349,
+          462
+        ],
+        "low": [
+          153,
+          462
+        ]
+      }
+    },
+    "boryl_unseen": {
+      "n": 4623,
+      "mae": 12.262803493128539,
+      "hits_and_budget": {
+        "high": [
+          377,
+          460
+        ],
+        "low": [
+          171,
+          460
+        ]
+      }
+    },
+    "leaving_unseen": {
+      "n": 4623,
+      "mae": 14.135202336716558,
+      "hits_and_budget": {
+        "high": [
+          330,
+          460
+        ],
+        "low": [
+          134,
+          460
+        ]
+      }
+    }
+  }
+}

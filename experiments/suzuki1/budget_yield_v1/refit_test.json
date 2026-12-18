@@ -1,0 +1,12 @@
+{
+  "fold": "product_scaffold_1",
+  "n": 926,
+  "fit_n": 2960,
+  "max_abs_diff": {
+    "pred": 0.0,
+    "experts": 0.0,
+    "states": 0.0,
+    "expense": 0.0,
+    "b0": 0.0
+  }
+}
