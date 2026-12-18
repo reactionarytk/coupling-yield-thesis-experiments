@@ -1,0 +1,16 @@
+{
+  "public_lines": 31439,
+  "public_unique": 27522,
+  "export_intersection": 70,
+  "raw_intersection": 70,
+  "prediction_intersection": 70,
+  "unique_csv_key_count": 4683,
+  "matched_key_multiplicities": {
+    "1": 4682,
+    "2": 1
+  },
+  "public_source": "https://github.com/rmrmg/SuzukiConditions/blob/master/dataPreparation/SuzukiCouplingReactionRXID.txt",
+  "public_blob_sha1": "47a10c3914ceb976e4e4a3f9d3174e7db5d4c52f",
+  "public_sha256": "e697299a378a4be9aeeb36141b526a3679d3754744b9e0b3b806d11717d6f64c",
+  "caveat": "Original extracted list before author filtering, ID-level match only. No article-level join."
+}

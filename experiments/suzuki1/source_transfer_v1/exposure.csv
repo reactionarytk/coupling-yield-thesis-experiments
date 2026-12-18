@@ -1,0 +1,7 @@
+protocol,n,same_run,same_recipe,same_scaffold,either_substrate_recipe,neither_recipe_nor_scaffold
+product_scaffold,4627,2821,3357,0,2531,1270
+boryl_unseen,4623,3298,3633,2524,2608,724
+leaving_unseen,4623,2516,3043,1854,1762,1201
+recipe,4627,189,0,1081,0,3546
+block,4627,0,1278,1035,376,2682
+random,4627,3814,4048,2946,3678,386

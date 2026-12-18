@@ -1,0 +1,4 @@
+{
+  "stage": "Supplement defined before new quantitative outer scoring. Development-only interpretation.",
+  "scope": "Verify raw Reaxys URLs and multiplicity of ambiguous keys, compare local IDs against public extraction list from Beker et al., DOI 10.1021/jacs.1c12005. No upload of local IDs. Aggregate previously fixed predictions outside public list (test restriction only, not retraining). Check adjacent run sharing, role-recipe sharing, jointly unseen recipe and scaffold, candidate dilution and composition. No actual source DOI available. No comparison against Beker et al. on 70 rows as if paired."
+}
