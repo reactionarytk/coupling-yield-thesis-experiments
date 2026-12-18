@@ -1,0 +1,6 @@
+{
+  "scope": "Post-hoc mechanism sensitivity after P4. No change to the locked procedure or hyperparameters, no replacement leaderboard. Not independent confirmation.",
+  "factorial": "Cross two changes in joint kernel. Replace .40 S*C by .20(S+C), replace .15 A*B by .075(A+B). Both, each, neither. Same training set and midpoint of KRR mean/median for both original ridge values; fallible interpretation includes kernel rescaling. Add symmetry, training-only role ordering vs fixed fallback using archived learned success and reversal flags, and correct local kernel via existing controls. No selecting a lambda. Recreate Kjoint to check agreement.",
+  "screening": "Additional paired test using actual point ensemble ranking vs historical, F2, score-specific rankers; risk-policy MAE at matched 25 and 50 percent coverage vs disagreement or point. Resample structure groups within fold and repeat ranking, all exploratory.",
+  "timing": "One pass, each outer scaffold batch rebuilds enabled G descriptors for full and value-25%, starting at cached coordinates with topology known, clear per-side descriptor caches. Report compute-only paired timing excluding training, embedding, xTB, cache loading and scheduling, no extrapolation to end-to-end."
+}

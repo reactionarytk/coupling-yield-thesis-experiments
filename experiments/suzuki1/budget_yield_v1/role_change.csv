@@ -1,0 +1,16 @@
+protocol,fold,swapped_train,swapped_query,learned_query,n
+product_scaffold,1,1,2,881,926
+product_scaffold,2,2,1,880,926
+product_scaffold,3,3,0,900,925
+product_scaffold,4,3,0,902,925
+product_scaffold,5,2,0,895,925
+boryl_unseen,1,0,0,894,925
+boryl_unseen,2,0,0,886,925
+boryl_unseen,3,0,0,886,925
+boryl_unseen,4,0,0,901,924
+boryl_unseen,5,0,0,888,924
+leaving_unseen,1,0,0,896,925
+leaving_unseen,2,0,0,891,925
+leaving_unseen,3,0,0,902,925
+leaving_unseen,4,0,0,885,924
+leaving_unseen,5,0,0,881,924
