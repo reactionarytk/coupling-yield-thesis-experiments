@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-18",
+  "status": "Exploratory addendum before scoring new outer predictions. Original endpoints and parameters unchanged.",
+  "risk": "Rank future absolute error using cheap 20-state standardized Ridge(100) trained on four independent out-of-group errors of fixed site0 mean. Compare coverage 25/50/75/100% ranked by low predicted error, low KNN-QRF disagreement and high point prediction. Report accepted and rejected MAE, high fraction, and historical RF on the identical accepted records. No ground truth at selection. Budget exclusions not comparable with full coverage. No threshold adaptation.",
+  "specialists": "Three separate training-band conditional joint KRR means with ridge 0.12. Hard or soft gate probabilities from dev Brier ensemble. True-label option diagnostic only. Use RSAY breaks for ranking. AP optimized only on development. Low analogous descending score P(Y<=30).",
+  "implementation": "Shared completion prioritizes newly enabled count then pending degree. Utility divides positive predicted gain equally among remaining prerequisite molecules, updates upon completion and may stop. Disagreement uses abs difference QRF median vs KNN mean. Model IDs use zero-based positions of ridge within frozen list. Point numbers index [mean,median,midpoint] within each solution."
+}
