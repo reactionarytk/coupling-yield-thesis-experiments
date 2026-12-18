@@ -1,0 +1,35 @@
+{
+  "version": "BY1.0",
+  "base": "45d266250ccb9435248bdb6fcee71acff8edb88e",
+  "reference": "RSAY d92c615, SCAY 57738aa, RSIFS 5f4108c. Prior experiments have exposed old test summaries. Development evidence only.",
+  "seed": 524,
+  "data": "Original all 4627 and 4623/4623 RSAY three 5-fold split tables. Given reactants, specified target, planned conditions. Fixed role order and verified centers as in PG. No outcome-dependent selection.",
+  "isolation": "Outer training is development only. Calibration unused. Four group folds for tuning. Each validation bank excluded while generating the two half-crossfit risk/gain training banks within its fit set. Outer deployment trained on four OOF banks. No external paid service.",
+  "quality": "Use archived PG paired coordinates plus diagnostics. Reuse original GFN2-xTB charges, HOMO, LUMO, gap and dipole only with their original conformer. New geometries do not inherit old charges. Strict Q requires both original force fields converged. Historical raw Q diagnostic allows unconverged originals. No new xTB/DFT.",
+  "protocols": [
+    "product_scaffold",
+    "boryl_unseen",
+    "leaving_unseen"
+  ],
+  "core": "All histories in the fit group set. A,B,P Tanimoto whole molecule kernels, C condition kernel from RSAY. S=.3A+.3B+.4P. additive=.65S+.35C. joint=.30S+.15C+.40S*C+.15A*B. L=mean of two L2 local Tanimotos masked by bank and unambiguous cut. site=.88joint+.12L. Unordered control uses average of four cross- and same-role similarities for A and B, with symmetric pair product. Also condition-free S.",
+  "ridge": [
+    0.12,
+    0.65
+  ],
+  "fixed_action_ridge": 0.12,
+  "heads": "Regularized kernel regression centered at train target average. Mean and CDF grid 0,5,...,100 including extra strict <80. Clip ordered CDF via cumulative maximum. 3-class probabilities low <=30, middle (30,80), high >=80. Ordered median linearly interpolated. Point choices mean, median and midpoint. Fixed QRF mean and median and kNN (top 20 joint tied boundary fractional, temperature .08) distribution included.",
+  "accuracy": "Primary new predictor: four-bank OOF greedy ensemble of cheap kernels, QRF and KNN with 12 equal steps, repeats allowed. MAE for point, 3-class Brier for probabilities, AP for separate high/low rankers. No test refit or tuning. Also best single and three specialists trained only on their train bands with a predicted, soft gate, plus explicit diagnostic nondeployable true-band oracle excluded from leaderboards.",
+  "actions": "Against fixed site kernel add 0.15 Gaussian pair kernel (exp(-mean squared train standardized differences /2)) from G=19 updated PG scalars or Q=original xTB center and neighbor charge stats plus 4 orbital/dipole per side. Separate pass raw Q. Fit on all development, unavailable predicts exact baseline. Blind state uses structural supports, seen indicators, cheap predictions, model disagreement and neighbor dispersion. Fixed Ridge(alpha=100) on paired held-out absolute loss reductions, no feature costs supplied to value model. Gain fit on all rows incl failures, no retrospective exclusion.",
+  "allocation": "Acquisition unit is one unique substrate per batch, equal-cost proxy, no warm cache for primary extra features. Fixed eligible sites and precomputed basic FF status allowed as initial metadata. Q same-coordinate use only. G counts 3D block acquisition on both substrates even if retrievable, costs not actual CPU. Separate geometry continuation audit charges only unconverged, cold and warm. Sunk training costs not saved. Aggregate predicted positive gain per unacquired substrate, baseline comparisons unique-frequency, random x10, model disagreement, dynamic completion by marginal number of usable pairs. Allow no spend for predicted nonpositive value.",
+  "budgets": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    1
+  ],
+  "gate": "Primary gain policy evaluation at 25% G. Require >=.20 full pp vs cheap, >=3 of 4 wins and positive vs frequency in development to deploy, else cheap. Always report frozen unguarded diagnostic. Same rule separately for Q. No further gates if fails.",
+  "endpoints": "Primary scaffold MAE cheap ensemble vs old RF and F2 separately. Compare F1, F4, old XGB, B0 and diagnostic kernels, PG. Secondary RMSE R2 bias, band MAE, confusion matrix, balanced accuracy, macro-F1, AP, Brier, high and low precision@10%, recall, lift, fixed historical RF list MAE. Use actual RSAY tie and round, retain misses. Thresholds <=30, >=80 inclusive. All secondary comparisons exploratory. No confirmatory inference.",
+  "bootstrap": "3000 fold-stratified structural group resamples; paired fixed OOF, resample all records and rerank top budget in each sampled fold; same locked RF list for valuation. 95% percentile. No comparisons of disjoint samples as method effects.",
+  "stopping": "No paid models or full DFT; no choosing new configurations after reading new outer results. Skip additional expensive branches if no signal. No changes to previous artifacts."
+}
