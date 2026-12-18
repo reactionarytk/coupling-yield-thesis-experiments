@@ -1,0 +1,79 @@
+{
+  "outer_pools_verified": 45,
+  "inner_pools_verified": 120,
+  "role_banks_verified": 75,
+  "calibration_overlap": 0,
+  "group_overlap": 0,
+  "protocol": "65c56b4dddead313885887fe5ced416c1a903790e2c98e0aec0b8e274214a369",
+  "binding": "3cc39f8ca9d58b60e5d295723c21b12ae4023110a07cec7818d6dfb2b55a4587",
+  "models": [
+    {
+      "protocol": "product_scaffold",
+      "model": "RF",
+      "n": 4627,
+      "unique": 4627,
+      "common": 3972,
+      "fallback": 655,
+      "all_groups": 2027,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    },
+    {
+      "protocol": "product_scaffold",
+      "model": "XGB",
+      "n": 4627,
+      "unique": 4627,
+      "common": 3972,
+      "fallback": 655,
+      "all_groups": 2027,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    },
+    {
+      "protocol": "boryl_unseen",
+      "model": "RF",
+      "n": 4623,
+      "unique": 4623,
+      "common": 3972,
+      "fallback": 651,
+      "all_groups": 1096,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    },
+    {
+      "protocol": "boryl_unseen",
+      "model": "XGB",
+      "n": 4623,
+      "unique": 4623,
+      "common": 3972,
+      "fallback": 651,
+      "all_groups": 1096,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    },
+    {
+      "protocol": "leaving_unseen",
+      "model": "RF",
+      "n": 4623,
+      "unique": 4623,
+      "common": 3972,
+      "fallback": 651,
+      "all_groups": 2143,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    },
+    {
+      "protocol": "leaving_unseen",
+      "model": "XGB",
+      "n": 4623,
+      "unique": 4623,
+      "common": 3972,
+      "fallback": 651,
+      "all_groups": 2143,
+      "fixed_candidates": 465,
+      "shared_fallback_verified": true
+    }
+  ],
+  "calibration_used": false,
+  "notes": "Refits use training-only condition vocabulary and RSAY bank-specific role approvals. Unlabelled reverse cuts, cached geometries and specified products are computed per row."
+}
