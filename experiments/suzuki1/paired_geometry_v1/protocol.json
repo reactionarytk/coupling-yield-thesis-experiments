@@ -1,0 +1,63 @@
+{
+  "id": "S1-PG-1.0",
+  "date": "2026-12-17",
+  "base": "d92c6153fcf0c0b3247827d8426e965f89266fca",
+  "archive": "../rsay_v1/data_audit.json",
+  "folds": "../role_site_feature_selection_v11/chapter4_feature_manifest.json",
+  "scenario": "Given reactants, intended target and planned conditions. Use fixed boron ordering, training-bank RSAY role flags + independent unique reverse cuts, no yield in geometry. No calibration rows fitted. Development 4 grouped banks per fold. No outer tuning.",
+  "feature": "Aryl C-B vs aryl C-Cl/Br/I. Retain heavy atoms at graph distance 1..3 after cutting off handle. Fixed center separation 1.48 Angstrom. Rotate 0..350 deg step 10. Sum max(0,1-d/(ri+rj))^2 across sides; M=mean, D=population SD. Not a barrier.",
+  "quality": "Continue only status 1 same FF 1000 extra steps; no xTB. Two seed batches 524 and 1524 up to 5 conformers, deduplicate, hash-sample 12 per available role/force field/rotors 0-2 vs 3+ stratum; diagnostic only.",
+  "baseline": "B0=3072 Morgan+typed conditions and temperature. B1=B0+two L0 local fingerprints and availability. U=B1+ortho counts, local heavy counts, X type, local vdW volume & forward fractions in 3.5 A sphere, products and maxima. Fixed grids. Constant padding for M,D in controls so RF dimension stays fixed.",
+  "arms": {
+    "E00": "U original",
+    "E01": "U original+M,D",
+    "E10": "U continued",
+    "E11": "U continued+M,D"
+  },
+  "scope": "Four arms fit common eligible development, predict common eligible queries, identical B1 fallback outside, B0 when no site. Also evaluate full-fit B0/B1. Fixed configurations and original splits. Inner MAE gains on common samples with identical zero gain on all fallback rows for full gain.",
+  "models": {
+    "RF": {
+      "n_estimators": 120,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "bootstrap": true
+    },
+    "XGB": {
+      "n_estimators": 150,
+      "max_depth": 5,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.65,
+      "tree_method": "hist",
+      "max_bin": 32,
+      "subsample": 1
+    }
+  },
+  "seeds": {
+    "inner": [
+      524
+    ],
+    "outer": [
+      524,
+      1524,
+      2524
+    ],
+    "aggregation": "mean predictions, matched seeds; also per seed deltas"
+  },
+  "inference": {
+    "primary": "product_scaffold all RF E10 - E11 MAE",
+    "secondary": [
+      "E00-E10",
+      "E00-E01",
+      "E01-E11",
+      "(E10-E11)-(E00-E01)",
+      "B0-E11",
+      "B1-E11",
+      "other protocols, XGB, common and coverage subgroups"
+    ],
+    "interval": "3000 paired within-fold group bootstrap, 2.5/97.5 percentiles, seed 524. Frozen predictions; secondary exploratory.",
+    "metrics": "MAE RMSE R2 bias; high yield >=80, per-fold 10% ceil, ties ID ascending, locked B0 RF list; three protocols overlap"
+  },
+  "stopping": "Per fold only: pooled full inner reduction >=0.20 pp & >=3 of 4 positives required to consider advanced transfer. Always run basic four arms. No thesis changes, no DFT, no complex gates.",
+  "controls": "Scaffold RF seed 524, exploratory. Ten mismatched partners from fit library by same role, X type, ortho count and closest size excluding same molecule; maintain applicable paired sample. Alternate leaving site on multihalide subset if possible; report count and type changes. Control for product 3D via target-only ETKDGv3, seed 524, low-cost shape. No selector. Report unavailable.",
+  "persistence": "Only public scripts, protocol, aggregates and figures here. Local private: PG_OUT. No publishing rows or molecule records."
+}
