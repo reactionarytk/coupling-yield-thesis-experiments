@@ -1,0 +1,16 @@
+{
+  "description": "Exploratory artificial row swaps, one per eligible original molecule. No verified natural labels. Baseline checks of array sizes and symbols cannot distinguish these swaps. No changes applied to predictors.",
+  "band": [
+    0.7,
+    1.35
+  ],
+  "counts": {
+    "success": 3219,
+    "other_n": 2621,
+    "other_detected": 2621,
+    "charge_only_swaps": 3219,
+    "charge_only_detected": 0,
+    "adjacent_n": 598,
+    "adjacent_detected": 598
+  }
+}

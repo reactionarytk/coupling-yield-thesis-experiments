@@ -1,0 +1,11 @@
+{
+  "n": 3243,
+  "manifest_sha256": "d745dd0ff42a1de77eae5a4397df3d9298f2fde65c6184f9a64c9be3403c2303",
+  "checks": {
+    "q_attempts": 3219,
+    "q_caught": 3219,
+    "xyz_attempts": 3219,
+    "xyz_caught": 3219
+  },
+  "purpose": "Post-snapshot byte integrity only; cannot discover wrong initial chemistry."
+}

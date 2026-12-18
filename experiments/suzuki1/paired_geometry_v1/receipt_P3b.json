@@ -1,0 +1,8 @@
+{
+  "stage": "P3b",
+  "private_location": "PG_OUT/../backup/private_P3b.zip",
+  "members": 177,
+  "sha256": "8c71a307ef31ef916b80152da8727cb7ab7f4bfd930b9c1c8250e46d7d07a4a2",
+  "readback": "all members verified",
+  "base": "PG_SOURCE: authorized RSAY p0 archive and original molecule cache"
+}
