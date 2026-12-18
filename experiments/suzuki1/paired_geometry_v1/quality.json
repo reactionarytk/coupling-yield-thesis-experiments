@@ -1,0 +1,25 @@
+{
+  "outer_pools_verified": 45,
+  "inner_pools_verified": 120,
+  "role_banks_verified": 75,
+  "calibration_overlap": 0,
+  "group_overlap": 0,
+  "n": 4627,
+  "molecules": 3243,
+  "rdkit": "2023.09.6",
+  "eligible": 3975,
+  "continued_molecules": 773,
+  "required": 773,
+  "before": 2450,
+  "after": 3972,
+  "affected": 1522,
+  "delta_p50_p95": [
+    9.912997484207153e-06,
+    0.0025366540998220505
+  ],
+  "rank_corr": 0.9996005433973957,
+  "heldout_roles": "checked per bank. mask above is for coverage reporting only",
+  "source_sha256": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+  "features_sha256": "f5e53ab00ccfb322dfa3d85a2f5e7cf14d1a78243cdaa6e7065f7067dee9933b",
+  "coordinates_sha256": "3bc1809b64513d27a682400acb40f7046f95eb12baf0a933404ebf10d91e9acf"
+}
