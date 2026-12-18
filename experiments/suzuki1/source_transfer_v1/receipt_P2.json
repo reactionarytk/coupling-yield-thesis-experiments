@@ -1,0 +1,8 @@
+{
+  "stage": "P2",
+  "private_location": "ST_OUT/../backup/private_P2.zip",
+  "members": 60,
+  "sha256": "163ed15876bd8566f0ff9c2911c5dfef758018d5b4c7f47ede1077268525374b",
+  "readback": "all members verified",
+  "base": "PG_SOURCE, PG_OUT and BY_OUT private reference assets"
+}
