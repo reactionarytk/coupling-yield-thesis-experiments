@@ -1,0 +1,22 @@
+{
+  "protocol": "e82dfed8bd77caa00b28f839628233a019cffb87519768ac53964252f32e1815",
+  "scoring": "be243f33ea4eb5f13dd40e34e0af3e0b757ecdfece044ce77a4a6172adc25874",
+  "lock": "084d01e571060d6ee8d60f3c84aa5d76842bd93664eba5857120418c309e9803",
+  "outputs": {
+    "performance": "ed26c978cce107b69320f892a13620cde4f3bdeea50b4f6999a4668f19d2140b",
+    "alarms": "89eb68be61a813f1c624f74e46f48ba8a6a6a40e418073a8815cdf611ae8bb31",
+    "selection": "bc3b02ba92a37ac356c7c8463c0223c13c8c487bbc66ca98d2429fa213d0bdef",
+    "folds": "f5ed34a1f8d11cebe7299b1a104ce8e4629cbed7904ba365faacbb07bdb24371",
+    "paired": "051cf3c057a8a9f7503e30884d3f871ea04b9a0c1361bf30a6efd4334aac8bbd"
+  },
+  "lists": {
+    "recipe": "9ccecbaa6e6fcf76803436a6f665734d7e647eec3ca35c5a6e75ea2f536c2fc8",
+    "product_scaffold": "1e6456bd91f6e178d9f25c642595c26ede23aecf0883ac0ed4b4aec9a8b73893",
+    "boryl_unseen": "80969e4e8fa3b10f8dc1b1005e81afe733a9d9b16fe3ff9b0290fbf51483380f",
+    "leaving_unseen": "967373e71fc86b9cbc7345fc83eae4bbb72d3f0bfe68bf4688dcfda5f38bd33c",
+    "block": "b7409195b7c4841875a5979f1118f92da96dca79400189d63240a5266cd258ce",
+    "random": "852082d9cb76d9762891376d83fb0cbf500925cdb148921876efcf12503b769c"
+  },
+  "test_folds": 30,
+  "group_resamples": 3000
+}

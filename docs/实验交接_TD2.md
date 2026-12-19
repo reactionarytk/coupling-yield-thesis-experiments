@@ -6,3 +6,5 @@ P1　完成条件分量重建和反应级联合模型实现，首个外层折通
 P2　冻结分组配对评分程序，完成前两类留出预测、阈值及首折遮蔽标签复算。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 0f096cf53f60470b213c5f7e46856e69adab91e6。
 
 P3　锁定30折全部基础预测与参数，完成60次误差修正及360次决策校准遮蔽复算。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 75cf70776bd727585d538a52faffb33cf202ba35。
+
+P4　完成六种划分配对评估，联合信息优于匹配加法，保留修正与筛选负结果。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 13669be3bad2e0be79b6fa8a5a48fa41545eb9b7。
