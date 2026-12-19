@@ -1,0 +1,14 @@
+{
+  "version": "S1-identity-1.0",
+  "source": "27e7b9b73d64dd4fbabba9bf06891928dc5bc4b9",
+  "purpose": "retrospective identity and representation audit, no training, no deletion",
+  "n": 4684,
+  "pred": 4627,
+  "technical": 4610,
+  "identity": "enumerate both orientations and every non-ring single C-B and C-Cl/Br/I pair in distinct substrates; join the two carbon atoms, check product graph first with then without stereochemistry; separate main organic component and full species checks",
+  "other": "check F and O-sulfonate handles separately; unconventional, multistep or unresolved reactions require original documentation. No mechanistic claims.",
+  "evidence": "cross-check Reaction vs component columns, prior extraction state and frozen prediction inputs. Raw unsanitized connectivity is diagnostic only. Do not infer from yield, row adjacency or model errors.",
+  "impact": "reuse frozen ST1 and RF out-of-fold predictions, pooled by protocol. Retain all original results. Only descriptive exclusion sensitivity, no retraining, no removal decision based on errors.",
+  "seed": "deterministic; no stochastic fit",
+  "privacy": "local only for per-row work and source identifiers"
+}
