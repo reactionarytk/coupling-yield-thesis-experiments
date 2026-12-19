@@ -4,3 +4,5 @@ P0　冻结新条件组合主检验、同输入交互对照、误差预警与双
 P1　完成条件分量重建和反应级联合模型实现，首个外层折通过分组与缓存校验。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 648c5a0760f2aa19002adb58e177009117ee1114。
 
 P2　冻结分组配对评分程序，完成前两类留出预测、阈值及首折遮蔽标签复算。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 0f096cf53f60470b213c5f7e46856e69adab91e6。
+
+P3　锁定30折全部基础预测与参数，完成60次误差修正及360次决策校准遮蔽复算。目录 experiments/suzuki1/transfer_decision_v2。私有恢复位于 524/S1Verify/backup。上一阶段读回 75cf70776bd727585d538a52faffb33cf202ba35。

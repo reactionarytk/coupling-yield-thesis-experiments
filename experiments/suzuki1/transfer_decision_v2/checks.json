@@ -1,0 +1,11 @@
+{
+  "eligible": 4627,
+  "clean": 4613,
+  "passed": 30,
+  "independent_calibration_refits": 360,
+  "masked_outer_point_correction_refits": 60,
+  "literal_rank_checks": 300,
+  "threshold_80_inclusive": true,
+  "bounds_verified": true,
+  "limit": "Masked replay conditional on frozen base outputs. No new validation cohort or re-training of legacy models."
+}
