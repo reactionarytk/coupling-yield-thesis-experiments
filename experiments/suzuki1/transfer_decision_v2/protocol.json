@@ -1,0 +1,29 @@
+{
+  "version": "TD2",
+  "date": "2026-12-19",
+  "parent": "68fe439a013d83f22426825f3c83cf5ad9e5070a",
+  "intent": "Exploratory independent of previous model tuning within fold, previously used dataset. No test-driven choices, do not change thesis.",
+  "data": "Read TT1 cohort, locks, groups and all original 30 clean test folds, no changes. Novel = zero same condition key in dev. Recipe primary. Scaffold & two unseen sides plus adjacent-block proxy and random as sensitivity. No DOI. No extra quantum, source indices or target-derived inputs.",
+  "split": "4 inner grouped validation folds to produce base OOF for residual calibrator. Fit final models on dev. Calibration labels only fit pre-specified decision calibration for frozen point and high scores. No tuning. Historical ST dev choices and test forecasts locked, RF reg as archived. All predictions frozen before test evaluation.",
+  "kernel": "Same A,B,P,C,S, AB, exact E, normalized reagent N and temperature T as ST1. D2 mean of all six pairwise products of the four original condition similarities including temperature. L=.50C+.25E+.15N+.10T. H=.50L+.50D2. K=.15S+.10H+.45SH+.10AB+.10ABH+.10SE. Change only D2 to C for Klinear. For Kadd replace SH, ABH, SE by their arithmetic mean operands, preserve AB. All three same .12 regularization, same midpoint of mean and CDF median. Independent common K_rob at .65. RF classifier same 100 trees leaf2 max_features .30 seed as regressor.",
+  "point": "Base K midpoint. Fit ridge (training z scores, alpha 200) on dev grouped OOF residuals (winsorized +/-30) with predicted levels, tail masses, consensus/spread across fixed K,rob and TT1 S,J,W; augmented adds component and joint support, imbalance, log count and novelty. Adjustments limited to +/-8. Main adaptive = augmented, controls no correction and basic. All methods use assumed planned product & conditions; clip 0..100.",
+  "calibration": "Separate fixed logistic calibration, standardize on cal, C=.05 max_iter=1000. Serious |error|>20 for each frozen estimator adaptive and ST, basic uses point, p80 and distribution summaries; full adds same fit-only support features. Calibrate p>=80 and p<50 separately from same state with same C. Compare basic and full including raw probability and ST, RF reg & classifier. No pool label shared with training or test in a fold. Raw K score 1-F(80-).",
+  "selection": "Each fold nearest even round at 10%, ancillary 5/20%. Hash tie per TT1. Event >=80. Severe downside <50. Full calibration vs unadjusted or basic. Separately utility score p80 - .5*pLow, exploratory loss exchange only; do not claim monetary value. Review most risky 20%; precision, recall, retained MAE etc; compare random expectation. Estimate on fixed RF list incl low.",
+  "primary_recipe": [
+    "Kadd to K MAE reduction",
+    "ST to adaptive MAE reduction",
+    "basic to full risk severe recall gain pp on adaptive",
+    "STprob to calibrated adaptive high hits gain at 10%"
+  ],
+  "diagnostics": [
+    "Klinear to K",
+    "RF to adaptive",
+    "generic to adaptive",
+    "raw to calibrated probabilities vs RF classifier and ST same cal",
+    "utility hits, low hits and utility",
+    "ST alarm vs its own controls",
+    "fixed RF list MAE",
+    "novel vs shared stress strata without causal attribution"
+  ],
+  "statistics": "3000 fold-stratified paired bootstrap at independent split group level seed 524, rerank budgets in resamples, 95% percentile conditional on fits, Holm across four primary two-sided bootstrap sign tail p approximations. Report directions and magnitudes. Engineering reference >=0.2 MAE, >=3 pp recall or >=5 hits with positive interval. No expansion on null, exploratory results not confirmatory."
+}
