@@ -1,0 +1,22 @@
+{
+  "original": 4684,
+  "eligible": 4627,
+  "quarantine": 14,
+  "unavailable": 57,
+  "clean": 4613,
+  "single": 4583,
+  "high": 1284,
+  "avg": 64.01172989377845,
+  "stereo_review": 24,
+  "double": 30,
+  "source": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+  "rdkit": null,
+  "old_split_verified": 30,
+  "inner_verified": 120,
+  "group_overlap": 0,
+  "clean_files": {
+    "Suzuki1_clean.csv": "5db424b1711ce10de969e8a207aad5badc591e485e4bbe1fb8057f1ba5f62428",
+    "Suzuki1_quarantine.csv": "4173457ae4ef956d259605f53308f15b719b3eea8f2779a752e66dd298fc77eb",
+    "Suzuki1_single.csv": "22b3b49e8ee254e4e7fc6d4ef48c20d3a329150d2dc69f454b0316063e4c30b4"
+  }
+}

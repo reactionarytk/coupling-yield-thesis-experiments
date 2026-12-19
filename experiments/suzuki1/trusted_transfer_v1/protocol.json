@@ -1,0 +1,41 @@
+{
+  "research": "S1-TT1",
+  "date": "2026-12-19",
+  "reference": "6e9f247f191cb509fc68e94e39eab38478740ca9",
+  "approved": "development only, no post-test model selection; no edits to originals",
+  "cohort": {
+    "exclude": [
+      "no_transferable_CB",
+      "isomer",
+      "atom_difference",
+      "radical_bond",
+      "tautomer"
+    ],
+    "base": 4627,
+    "clean": 4613,
+    "double_kept": 30,
+    "strict": "single connectivity only for scoring sensitivity; role ambiguous four retained as legacy order and omitted in historical one-side splits. No label repair.",
+    "audit_sha256": "99dd2f24dfee0d5485d37838084330e6c0379895fc222659b9f677526ae592e6"
+  },
+  "split": "six ST1 tasks, 5 outer, intersect original dev/cal/test and 4 group inner with clean, verify all index hashes. frozen prior ST1 MAE and RF vs refits on identical clean tests. No regrouping. Contiguous block is not source.",
+  "estimators": {
+    "RF": "ST1 recipe RF, 100 trees, leaf=2, max_features=.30, seed 524+100*fold",
+    "ST": "repeat original 11 kernels with 12-step greedy dev MAE and Brier only",
+    "components": "S, add, J, W use ST1, fixed mean-median midpoint",
+    "new": "g=0.5*C+0.25*reagent-family Jaccard+0.25*catalyst and solvent category Jaccard; G=joint(g); R=.8G+.1A*reagent+.1B*medium; swap exchanges A,B. Empty category no similarity. Compare role interactions as exploratory. ridge .12; fixed R deployment",
+    "residual": "R + .5 times top20 G-neighbor dev OOF mean residual, ties resolved by index within training, bootstrap not used for training; never query true labels. No source-independence claim."
+  },
+  "reliability": {
+    "base": "R dev OOF direct absolute error and abs error>20 via standardized ridge 100 and logistic C .1. basic = point, distribution score, model spread. plus training-only joint and separate supports, condition frequency and local yield dispersion. no validation-based hyperparameter tuning. Calibrate only absolute normalized 90% conformal scores on cal; no subgroup guarantee",
+    "review": "within fold top20%, round, deterministic tie, report severe recall/retained MAE/AP/Brier and random expectation; secondary 50% retention",
+    "screening": "per fold round(10%), ties by deterministic ID hash. y>=80 all, RF point, ST point/prob, R point/prob, R prob minus .25*risk. Same RF list for estimation. No label truncation."
+  },
+  "main": [
+    "clean vs original ST on scaffold",
+    "R vs clean ST on recipe",
+    "extended vs basic serious recall at 20% review on recipe",
+    "risk adjusted vs R probability high hits on recipe"
+  ],
+  "exploratory": "others including dual stress subgroup; report all directions, stop escalation if gain <.2 pp or uncertain. No claim of confirmatory significance",
+  "bootstrap": "3000 paired, groups within fold, rerank per fold for ranking and review, seed 524; conditional on fitted predictions"
+}
