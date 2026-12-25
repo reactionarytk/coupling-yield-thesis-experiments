@@ -8,7 +8,7 @@ q=np.load(H/'data.npz');y=q['y'];ids=q['ids'];keep=q['keep']
 spl=json.loads((D/'splits.json').read_text())
 digest=lambda x:hashlib.sha256(json.dumps(ids[x].tolist(),separators=(',',':')).encode()).hexdigest()
 td=Path(os.environ['TD_OUT']);locks=json.loads((D.parent/'transfer_decision_v2/lock.json').read_text())['fitfiles']
-pairs=[('Rea','Q9mean'),('Rea','Q9'),('Q9','K'),('NWcv','K'),('NW1','K'),('NWmean','Kmean'),('Kmean','K'),('Kadd','K'),('RF','K'),('K','ST'),('J','ST'),('RF','ST'),('equal','ST'),('single','ST'),
+pairs=[('Rea','DRFP'),('Rea','RXNFP'),('Rea','Q9mean'),('Rea','Q9'),('Q9','K'),('NWcv','K'),('NW1','K'),('NWmean','Kmean'),('Kmean','K'),('Kadd','K'),('RF','K'),('K','ST'),('J','ST'),('RF','ST'),('equal','ST'),('single','ST'),
  ('coarseLig','ST'),('fineLig','ST'),('coarse','ST'),('fine','ST'),('DRFP','ST'),('RXNFP','ST'),
  ('coarseLig','Xjoint'),('Xridge','Xmean'),('Xadd','Xjoint'),('Xmean','Xjoint'),
  ('papercoarseLig','Xjoint'),('papercoarseLig','ST'),('paperfineLig','ST'),('paperfine','ST'),('papercoarse','ST'),('DRFP','K'),('RXNFP','K'),
@@ -50,6 +50,13 @@ def getrows(k,tag):
         a,b=r['a'],r['b']
         assert np.array_equal(a,aux['a']) and np.array_equal(b,aux['b'])
         p={'Rea':r['Rea'],'Rea43':r['Rea43'],'Rea161':aux['Rea'],'Rea43_161':aux['Rea43']}
+        if k.startswith(('recipe_','R90_')):
+            for name in ['DRFP','RXNFP']:
+                f=H/('sub_'+name+'_'+k+'.npz')
+                if not f.exists():continue
+                with np.load(f) as sub:
+                    assert np.array_equal(a,sub['a']) and np.array_equal(b,sub['b']) and sub['rounds']==999
+                    p[name]=sub['p']
         if (H/('same9_'+k+'.npz')).exists():
             s=np.load(H/('same9_'+k+'.npz'))
             assert np.array_equal(a,s['a']) and np.array_equal(b,s['b'])
