@@ -8,7 +8,7 @@ q=np.load(H/'data.npz');y=q['y'];ids=q['ids'];keep=q['keep']
 spl=json.loads((D/'splits.json').read_text())
 digest=lambda x:hashlib.sha256(json.dumps(ids[x].tolist(),separators=(',',':')).encode()).hexdigest()
 td=Path(os.environ['TD_OUT']);locks=json.loads((D.parent/'transfer_decision_v2/lock.json').read_text())['fitfiles']
-pairs=[('Kadd','K'),('RF','K'),('K','ST'),('J','ST'),('RF','ST'),('equal','ST'),('single','ST'),
+pairs=[('Rea','Q9mean'),('Rea','Q9'),('Q9','K'),('NWcv','K'),('NW1','K'),('NWmean','Kmean'),('Kmean','K'),('Kadd','K'),('RF','K'),('K','ST'),('J','ST'),('RF','ST'),('equal','ST'),('single','ST'),
  ('coarseLig','ST'),('fineLig','ST'),('coarse','ST'),('fine','ST'),('DRFP','ST'),('RXNFP','ST'),
  ('coarseLig','Xjoint'),('Xridge','Xmean'),('Xadd','Xjoint'),('Xmean','Xjoint'),
  ('papercoarseLig','Xjoint'),('papercoarseLig','ST'),('paperfineLig','ST'),('paperfine','ST'),('papercoarse','ST'),('DRFP','K'),('RXNFP','K'),
@@ -23,6 +23,9 @@ def check(name,key,b):
         if name.startswith('paper'):
             assert int(z['epochs'])==30 and int(z['optimizer_start'])==0
             assert int(z['updates'])==30*((spl[key]['n_train']+19)//20)
+        if name=='solver':
+            assert float(z['maxdiff'])<1e-4
+            return {m:z[m] for m in ('NW1','NWcv','Kmean','NWmean')}
         if name=='bank':
             assert z['bank'].shape==(len(b),33)
             assert np.allclose(z['bank'][:,z['choices']].mean(1),z['ST'],atol=1e-4)
@@ -47,6 +50,10 @@ def getrows(k,tag):
         a,b=r['a'],r['b']
         assert np.array_equal(a,aux['a']) and np.array_equal(b,aux['b'])
         p={'Rea':r['Rea'],'Rea43':r['Rea43'],'Rea161':aux['Rea'],'Rea43_161':aux['Rea43']}
+        if (H/('same9_'+k+'.npz')).exists():
+            s=np.load(H/('same9_'+k+'.npz'))
+            assert np.array_equal(a,s['a']) and np.array_equal(b,s['b'])
+            p.update(Q9mean=s['Q9mean'],Q9=s['Q9'])
         if (H/('Common_'+k+'.npz')).exists():
             s=np.load(H/('Common_'+k+'.npz'))
             assert np.array_equal(a,s['a']) and np.array_equal(b,s['b'])
@@ -58,7 +65,7 @@ def getrows(k,tag):
             assert hashlib.sha256(file.read_bytes()).hexdigest()==locks[file.name]
             z0=np.load(file);assert np.array_equal(z0['idx'][-len(b):],b)
             p.update({m:z0[m][-len(b):] for m in ('K','Klinear','Kadd','ST','J','RF')})
-        for name in ['bank','fine','coarse','fineLig','coarseLig','paperfine','papercoarse','paperfineLig','papercoarseLig','RXNFP','DRFP']:
+        for name in ['bank','solver','fine','coarse','fineLig','coarseLig','paperfine','papercoarse','paperfineLig','papercoarseLig','RXNFP','DRFP']:
             p.update(check(name,k,b))
     assert set(a).isdisjoint(b) and keep[a].all() and keep[b].all()
     checks.append(dict(sample=tag,split=k,n_fit=len(a),n_test=len(b),fit=digest(a),test=digest(b),test_groups=len(np.unique(g))))
@@ -120,4 +127,6 @@ for tag in ['full','common']:
         score(tag,prot,[getrows(prot+'_'+str(j),tag) for j in range(1,6)])
 for name,r in [('metrics',agg),('fold_metrics',F),('paired',results),('checks',checks),('greedy_choices',selections)]:
     pd.DataFrame(r).to_csv(D/(name+'.csv'),index=False,float_format='%.7f')
+df=pd.DataFrame(results)
+df.loc[df.reference.isin(['NW1','NWcv','NWmean','Kmean','Q9'])|df.target.isin(['Q9','Q9mean'])].to_csv(D/'solver_paired.csv',index=False,float_format='%.7f')
 print(pd.DataFrame(agg).pivot(index=['sample','model'],columns='protocol',values='mae').round(3).to_string())

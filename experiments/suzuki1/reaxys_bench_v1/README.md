@@ -47,18 +47,31 @@ $env:CUDA_VISIBLE_DEVICES="-1"
 $e="S1Lit25/public/experiments/suzuki1/reaxys_bench_v1"
 & $py "$e/prepare.py"
 foreach ($v in 'fine','fineLig','coarse','coarseLig') { & $tf "$e/beker.py" $v }
-& $py "$e/beker_summary.py"
 & $tf "$e/beker_paper.py" 0 1
+& $py "$e/beker_summary.py"
+foreach ($v in 'fine','fineLig','coarse','coarseLig') { & $tf "$e/literal.py" $v }
+& $tf "$e/literal.py"
 & $py "$e/rea.py"
 & $rfpy "$e/forest023.py"
 & $py "$e/match.py" bank 0 1
 & $py "$e/match.py" common 0 1
+& $py "$e/solver.py"
+& $py "$e/same9.py"
 & $py "$e/fps.py" DRFP 0 1
 $env:CUDA_VISIBLE_DEVICES="0"
 & $py "$e/fps.py" RXNFP 0 1
 & $py "$e/evaluate.py"
+& $py "$e/verify.py"
 & $py "$e/backup.py" Final
 ~~~
+
+## 额外诊断和续算
+
+- [求解器对照](solver_plan.md)固定联合核与读出，用内层选择的核平滑作比较。另在同样的 9 列上把森林换成高斯核岭。这两项均在观察到部分主表后增补。
+- literal.py 另按公开脚本的做法逐次调用 30 次单轮 fit，保留逐轮验证前向计算及跨折 Adam 状态。只在 B80 检查调用方式和优化器状态，见 b80_diagnostic.csv。跨折状态会传递先前训练信息，该版本不进入正式结论。
+- 全部指纹先离线准备。中断后可在确认上个同名训练进程退出后按原命令重启，也可在两个缓存齐全时用 resume.py 分配未完成的折。*.claim 是计算中标志，只有确认原任务退出时才清理相应标志。所有完成的模型由临时文件原子改名，调度不改变随机种子、树数或拟合数据。
+- 验证脚本从缓存重新载入所有指纹模型，独立以矩阵运算复算前馈网络，根据原索引验证同折同记录，交叉检查合并统计和配对差。森林保存划分、描述符、参数和预测，重新预测新记录须在原环境重拟合。
+- 本地备份在 S1Lit25/backup 下。先对照 Final_private.json 校验同名 zip 的 SHA-256，在新的 S1Lit25 目录内恢复 private、refs 与日志，并逐项比对成员散列。原始工作簿和 TD2 上游环境仍需从既有授权副本提供。切勿把私有压缩包、逐条记录或路径清单提交到远端。
 
 ## 必须区分的口径
 
