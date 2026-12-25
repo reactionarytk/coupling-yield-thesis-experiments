@@ -1,0 +1,18 @@
+{
+  "raw": 4684,
+  "eligible": 4627,
+  "clean": 4613,
+  "positive": 1284,
+  "raw_sha256": "45aab000d3911a1e4aeb7e8c5712ab8b0532112866a08a3a14e12b7a38e0ea8c",
+  "sheet_sha256": "9c7f6b7f7c9705817b231cb074a432da67a222e0312cbaab44c51c938f55c9ee",
+  "parent_splits": "aef0e22d5c7470d0a708b3d05a5eddb5a6df0fa0544f8c6cbb0ab864bb5840fa",
+  "parent_models": "d32937e976d5be2083ab5668c6da894213128a6ba1b0b15ffa79f4e5edd38c7a",
+  "missing_temp_as_zero": 576,
+  "no_base_rule": 281,
+  "no_solvent": 32,
+  "base_other": 430,
+  "fine_other": 1197,
+  "coarse_other": 1435,
+  "known_ligand": 3951,
+  "ambiguous": 4
+}

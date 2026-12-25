@@ -1,0 +1,312 @@
+{
+  "product_scaffold_1": {
+    "n_train": 2951,
+    "n_test": 923,
+    "fit": "4c77e9f56b83df028bfbc378954375a29764e2c7ce5acc9f5bd49c5b8e696b40",
+    "test": "2c4dda9c8bc1d15738bf2b66b9d410adfbe749bb3cc28aa184ae9585069e7618",
+    "group_overlap": 0,
+    "calibration_excluded": "2a5e05a6963097d8ffdd7cd0acac764f0a8722818deba7ea8a02c35cb79f51cd"
+  },
+  "product_scaffold_2": {
+    "n_train": 2949,
+    "n_test": 924,
+    "fit": "15655f40ee946e6a9944af141eae5ef10de90103487c3e07a4a25a569bd8ff7c",
+    "test": "8bbd131db1e9a16ae9dad35fca50ab40617a10563dc049aa8d8be7e04aaa34fa",
+    "group_overlap": 0,
+    "calibration_excluded": "3eeffc835269bf39809b29bd4388328ba34a810e37f13c93216e7d18f8f28b55"
+  },
+  "product_scaffold_3": {
+    "n_train": 2949,
+    "n_test": 925,
+    "fit": "5649de4ff884496d0e8c8cda23f10fdd28bd41318adc4ad9284e06bfc1e60657",
+    "test": "0684c6370411c2d5594a032c9f62fe87ac60f4af2b3a680c6cebafdfd55218a6",
+    "group_overlap": 0,
+    "calibration_excluded": "353b562247948df74b98777ee45b315b9675ad81ccda209450113da2e47091a8"
+  },
+  "product_scaffold_4": {
+    "n_train": 2954,
+    "n_test": 920,
+    "fit": "512ad43d578d2f7c396d9bac8eca627662416cb0a78c2cdd038da5ed149b39aa",
+    "test": "64c0cc89906cfd4956636a03556bd7fdffec157802a6e94b70e489578512185b",
+    "group_overlap": 0,
+    "calibration_excluded": "57146191cd34d934c6a20f6441c79893f503ba44716d7f5b1fe6f84f79fcc26c"
+  },
+  "product_scaffold_5": {
+    "n_train": 2954,
+    "n_test": 921,
+    "fit": "7967f2752e4acaa794d9fb07e381100bcd4ce539e1817267afc044641408dfdd",
+    "test": "888717ef44c7f5bc0782d5987621e61deda8e119e4a340775df58b120173ffe0",
+    "group_overlap": 0,
+    "calibration_excluded": "45640d4c72a71f1fe32a0414710f65fa57a51ba1c10bb9c1dffd70c3df109bf4"
+  },
+  "boryl_unseen_1": {
+    "n_train": 2950,
+    "n_test": 923,
+    "fit": "fc3687ffabd0bfc904f36bc6f8ae7f341edf4fc505f6c73454589335f8852ab5",
+    "test": "228bb1c39017d0d06c6ad4828900517a932b68bb53ed17c9703e482d36beefbd",
+    "group_overlap": 0,
+    "calibration_excluded": "ba765d99b479c9b2a795002be877dab10a89281835c5cf653aaa7eb5f21a8854"
+  },
+  "boryl_unseen_2": {
+    "n_train": 2948,
+    "n_test": 923,
+    "fit": "e6f65258d82bf28245b7a093eac1bcf562a03ac37e6920bff4d66dda45ec3a05",
+    "test": "a75257fcbb05e18cf4a418776b0aa31773034e373a2d51a41fd2e9c100a6e5ba",
+    "group_overlap": 0,
+    "calibration_excluded": "bc0dd8157aa2b7f6d15a1d705f15f9ec96c08086fcc58cde10fd2b4eaa318be1"
+  },
+  "boryl_unseen_3": {
+    "n_train": 2946,
+    "n_test": 924,
+    "fit": "1f211e9408ef4ed7a07b0febb402e73fe9506f0da8e795e0a15e02b5245bb232",
+    "test": "6462e929ccdaa2b404ed66384d255ff03743a73068dc76ab4ced1ad3b8c6b977",
+    "group_overlap": 0,
+    "calibration_excluded": "505b28cd91b2fcbbd26e348a133ef991765c2eb543d2c76bab9e657ec6a49833"
+  },
+  "boryl_unseen_4": {
+    "n_train": 2950,
+    "n_test": 920,
+    "fit": "d599e33bfe2a2c2ae9acb4d8b858203206d42eda637b39d0b72da8d83e097071",
+    "test": "58b242069b83332b2fc9974583626f2ae111fa43389dbea7ffe799fb95bd06a2",
+    "group_overlap": 0,
+    "calibration_excluded": "a738f968a846e227642ad9491370bd29305c60bec7cc15c370770a87f2f16a23"
+  },
+  "boryl_unseen_5": {
+    "n_train": 2951,
+    "n_test": 919,
+    "fit": "0a9c2525bccdbd892a36412ff2636e2f01517de7c6dfd7a17a26c7f0e49d6ae0",
+    "test": "e732b96458f735c10f9de0e1f1142a37d34a8792a51cc15d36a1dff167f6d09c",
+    "group_overlap": 0,
+    "calibration_excluded": "93c1d92ce91c0eb1f6c95631ab7b3fcb271593a18cffce794c241afdf882ea4e"
+  },
+  "leaving_unseen_1": {
+    "n_train": 2951,
+    "n_test": 922,
+    "fit": "d91e921ede265b81c93bd2fca85e3b1622c38117afc1b6124dcede66d49b096b",
+    "test": "206d8135328a0eaf2d132c943f330903bfdc8bac74627a0f356bd0b4f7c84374",
+    "group_overlap": 0,
+    "calibration_excluded": "21e1e3f00049cea7e51c367b2b231a861312f0f5abf17671fc1666a20593cc4a"
+  },
+  "leaving_unseen_2": {
+    "n_train": 2953,
+    "n_test": 920,
+    "fit": "6f321e9860711c107630203a40f92a906dcdff42a2346f4f1c358c627c42482c",
+    "test": "2df8e4a4473bebf0ce0e11658946848faeffb43fc3daa925e24169d03c72f4e6",
+    "group_overlap": 0,
+    "calibration_excluded": "eb7478279d3df886515bd650569ac8b0ac1264b224a26554bf98b67451ca83ae"
+  },
+  "leaving_unseen_3": {
+    "n_train": 2949,
+    "n_test": 922,
+    "fit": "cfb7f91659c40cf46a2cfcfa85077b4cde03442358ac19b7ca7cd7e3b9662fef",
+    "test": "ff4994cea3d9a19f4126a016fb69b1a99d06a2f57fa629ec3f4b8122c6d0d338",
+    "group_overlap": 0,
+    "calibration_excluded": "dea9455ca6767af02cb41c191a444b444cb502edd34e03e39d68eca09ea1df1f"
+  },
+  "leaving_unseen_4": {
+    "n_train": 2946,
+    "n_test": 924,
+    "fit": "eb6892ca3c3b5d496b1e4e20d9cb72cfadba22aea3dc8e45db76efd5e2a523da",
+    "test": "b7b0215090318df8ee184ee70f29f6fde31ca17c6a9cd92ef21db2c9368461ff",
+    "group_overlap": 0,
+    "calibration_excluded": "f7fb33fd81de7bf3e0ae8d0706df2442b15c16833dcf45773cbf8723542b9fa5"
+  },
+  "leaving_unseen_5": {
+    "n_train": 2949,
+    "n_test": 921,
+    "fit": "8390c24e20fad7513d1d315e256fb1534cbd457b65b5915085b927c7106a7685",
+    "test": "bc221c44d7284dc8961a35cd02fdac160d8d1f06b04b089a1abf5a18f52a75f0",
+    "group_overlap": 0,
+    "calibration_excluded": "6e53cde47422381f9eb0ae75a418b656e2237584e1d8cbb2a1490eb6ab711f8c"
+  },
+  "recipe_1": {
+    "n_train": 2950,
+    "n_test": 924,
+    "fit": "bdefd2ae732285ba612100399e3ff37ac0fbdff3b48af536a67d1a1eb54d3382",
+    "test": "19c65ad93a1b88dd13a82f331679a689b2d5117703993517e588a198aee5f199",
+    "group_overlap": 0,
+    "calibration_excluded": "bc8b941d63682a271a838ae4c03c68242893b6af22226973046e5272f9b090c5"
+  },
+  "recipe_2": {
+    "n_train": 2948,
+    "n_test": 924,
+    "fit": "5e45b22265bc0c6414cfd5c7e41b60c04081724c517ea850e52643aa3ef2b543",
+    "test": "27881ea8f13fd796e156f85e66e02f8a28c2f83699ef30cdecbf04155b38bbcc",
+    "group_overlap": 0,
+    "calibration_excluded": "8195884f257fe84f378e1477939abfd550ee0e267fe43f2d669a26f71c735755"
+  },
+  "recipe_3": {
+    "n_train": 2953,
+    "n_test": 921,
+    "fit": "f124e51139d626034bde1a8f2a76fc13fb526afce05d9931ff95565fc27c996d",
+    "test": "f64a5a217000f1c844ad274b9bbebbca823b04b1cd7a219fb5ba5dde9449d169",
+    "group_overlap": 0,
+    "calibration_excluded": "17dbba85c791244945fc6b18b0572f827627c9eff00e7a09338d99c15d07721b"
+  },
+  "recipe_4": {
+    "n_train": 2951,
+    "n_test": 921,
+    "fit": "700050e1cbf56d77d69923b9a283ef1259bd8793ee521465c15d9e5d8ee2169b",
+    "test": "e7d108fbd9daa694a64db2c0b47ea5fb2090ef9e1fcd87524067ff53fd5ee6e7",
+    "group_overlap": 0,
+    "calibration_excluded": "afd8a34400b47ce6918cc394adc5355d9129a34f4e61749faf2b2bd280ce60fd"
+  },
+  "recipe_5": {
+    "n_train": 2954,
+    "n_test": 923,
+    "fit": "9776bdbd09dc556d5a6f0b916ccbdd501c693a406c7aa7fffffc08701d58f608",
+    "test": "30b9a3d3cbfcd4fd6e792c1bb17b0585609f41c1caa6ee913ca2e5d8a92d3d01",
+    "group_overlap": 0,
+    "calibration_excluded": "072fb7873e510445c9a45ab6e89ce1d79c18fce12764a5d81c989ceae1878ecd"
+  },
+  "block_1": {
+    "n_train": 2951,
+    "n_test": 922,
+    "fit": "57af9a31c0a504aa18d501ccad9e982c0fb7d1cfcc30476f89ba3536d1a1d305",
+    "test": "f25a9696491a6e489557eb723c98bca9a8fae94aa99642bf585f89f09d50dc57",
+    "group_overlap": 0,
+    "calibration_excluded": "0dbc8ca5b7bc3432cede20a8805d67b365102aef4250241920352a684ddd8046"
+  },
+  "block_2": {
+    "n_train": 2956,
+    "n_test": 921,
+    "fit": "52f1e6ef26b31617866397eb62961ba761402c25641536555486156361895f71",
+    "test": "aafdd59c61f8fbf5a13efb85d86184d171959317ff56b1929c259df95119c08a",
+    "group_overlap": 0,
+    "calibration_excluded": "b0ef1514752339babee1597d201b5b6583628dfe2adba12b133f20e5113a6b6e"
+  },
+  "block_3": {
+    "n_train": 2951,
+    "n_test": 924,
+    "fit": "dc3fc3d4e4b291b13b9b62e0e9d1b91085b599541b918e33a72225c1d51fb0ca",
+    "test": "a1fceeb427e4a00271c375d39047a1482e8cb32568a33e9c5d9e9851ab3d1c1c",
+    "group_overlap": 0,
+    "calibration_excluded": "bb60a5f371d5e2d1306ff32b71b718a785f8c0953235c779ed99096af9ac1235"
+  },
+  "block_4": {
+    "n_train": 2952,
+    "n_test": 922,
+    "fit": "13f7ec841ee589f2412168f0668aa95577daab20d6e1fea72f9b8b6034909de4",
+    "test": "9db54ff6043c65ac1838f14a25ab5328bf7d9c39d88207bdbd7dcdf8d1e5d683",
+    "group_overlap": 0,
+    "calibration_excluded": "93c3e0f70c457fcbd9f0905330ba48a11c4bef61a082728db4735057fd934597"
+  },
+  "block_5": {
+    "n_train": 2951,
+    "n_test": 924,
+    "fit": "d8e033bdfd60a043193e773cb195d43b5b54d90843678da9a476fa4d7d7e387c",
+    "test": "5169d45836fa534e61e0005daded55bceda9a3fe25cb32dd65eb2c6985b9baa9",
+    "group_overlap": 0,
+    "calibration_excluded": "cfbc2c9202a6e85dde1c3ded7adf5602f1fc5a2d0bad2954c69b524505531c0c"
+  },
+  "random_1": {
+    "n_train": 2952,
+    "n_test": 920,
+    "fit": "d856ee641fa5e19a482ce951a8e4a01f48cf5692691c52b48b9666ef6f660b59",
+    "test": "2fae4a305896f6b1319e16a539bbfd3169796e40ed327d89a91dcb19d64fee71",
+    "group_overlap": 0,
+    "calibration_excluded": "ffc7e6c9dd7cb5226d96605bd8b5d84a6227f4614f5db340b6589880900780d1"
+  },
+  "random_2": {
+    "n_train": 2953,
+    "n_test": 922,
+    "fit": "570a9670a9831f21a756531192eb62c0807d084e98cff94ee10a6eb2b7d6d74f",
+    "test": "f3a63d11e8e32175e7a8ca891df78ddde6e04b87430fd05424513d01d53487ab",
+    "group_overlap": 0,
+    "calibration_excluded": "7a06587bc7dbf1a47f5e7aa52727499b6f1fce2ecca711549ba861ebdffa00bf"
+  },
+  "random_3": {
+    "n_train": 2952,
+    "n_test": 924,
+    "fit": "b11ed3acc22061c17063dabac74fb50e914f69aa72763c7190915fdeca8dcded",
+    "test": "8190ad3944f22d0dcc446ab012b97968824d33e79a0e039893fc3a381e72f497",
+    "group_overlap": 0,
+    "calibration_excluded": "89ccc06ef26c280326a0f9ad338e4388a049f8d37f4644a7d97c8e77ba050f0f"
+  },
+  "random_4": {
+    "n_train": 2950,
+    "n_test": 924,
+    "fit": "86c3cd566be6ae069dc6e4ccf268cdc2bdbe44a93e925c0d0fdcef07e333e36c",
+    "test": "7f0716d8e7d83f4353e8636908c0a3fc2243f1546140fc0bcd0563036240d624",
+    "group_overlap": 0,
+    "calibration_excluded": "c59177abb835aba7a3dee9d5d1556a70b51e5929f019f7d96bc7c3815162c6b7"
+  },
+  "random_5": {
+    "n_train": 2952,
+    "n_test": 923,
+    "fit": "1941c9e7e98228674b26bde683fbfdc6a5ff3477605300adb3c1c1c63c74ded6",
+    "test": "24505f178eb144956f47224e60a840532fe2fbd4a2047ed03c771689f484ced5",
+    "group_overlap": 0,
+    "calibration_excluded": "772fdb959a3adfbcd107c4d6e7ffdd7fa812b0e38a9ec232bc4e4d36ac5f2515"
+  },
+  "R90_1": {
+    "n_train": 4151,
+    "n_test": 462,
+    "fit": "9c053d7282aeaef35722165325741e118b1be897e6203dbe2ad6f373aa0f1b1d",
+    "test": "c2e772093883136261208688720de34d7cc18424be91628c509c5cf14fcce097",
+    "group_overlap": 0
+  },
+  "R90_2": {
+    "n_train": 4151,
+    "n_test": 462,
+    "fit": "db41b0b7c6b4c68ed2be32e13bda6dad375272f78efe85c8342bea8fe64fe0b9",
+    "test": "a1f05aafcbdf6d13ffeea77ec609aacfb873d254e8e9f42bddd813649763652b",
+    "group_overlap": 0
+  },
+  "R90_3": {
+    "n_train": 4151,
+    "n_test": 462,
+    "fit": "dcb635d639d762d2146976207e9a1f8ca6ba9f24175ae0e15aa4d29021100ccb",
+    "test": "dca1f6e038c1ece70667f0a9e0b8de1198a3eba090479e8f682732fdecf657de",
+    "group_overlap": 0
+  },
+  "R90_4": {
+    "n_train": 4151,
+    "n_test": 462,
+    "fit": "10e95624e261d990011fa59a18881abafd62f0945ad5196eaccda20b4c17de8b",
+    "test": "7b6f5252181ec53ab1ca1e4f31e0a4f2de5fc6abd66794931cae1facba1292e9",
+    "group_overlap": 0
+  },
+  "R90_5": {
+    "n_train": 4151,
+    "n_test": 462,
+    "fit": "26fdaf786bd79840b66f9162abe0da8d00b3b25accea14454d4c811e374fc135",
+    "test": "d5ee48d382536f888ce7f75e9b5c0a1bf080aac9414d905994607a8f2557359e",
+    "group_overlap": 0
+  },
+  "B80_1": {
+    "n_train": 3690,
+    "n_test": 923,
+    "fit": "92bece6e6ca96fa938de704f3a22257f2e5b2521bcf2db01e64fd912c80d6ccf",
+    "test": "8c14599fd5723db1509e5ff2370b3042f634a977a266ea4e565ac4f521227413",
+    "group_overlap": 0
+  },
+  "B80_2": {
+    "n_train": 3690,
+    "n_test": 923,
+    "fit": "2187fc51fda2f24f8f95ad07a7e82f33079729ba54618074c9223530e31a6e74",
+    "test": "9767b4e3423e8c722fd6b333acf0877fc1e410c4cd98edf6d8426d5b1bcab2ea",
+    "group_overlap": 0
+  },
+  "B80_3": {
+    "n_train": 3690,
+    "n_test": 923,
+    "fit": "1ed6eb0ae9de67deac3ce4d7a9c70ed4b36412d34e7087f555adb016a9e98ce5",
+    "test": "c8a2cb365b7be3de1c1e6063044ae9ab183f5efb5b9779f144b1230f0bb8fc0f",
+    "group_overlap": 0
+  },
+  "B80_4": {
+    "n_train": 3691,
+    "n_test": 922,
+    "fit": "1eafe7b916e6adb17ab8875de28be6016a9cff51d19771a525e8557aafe428e3",
+    "test": "0c3117dd918796bb71eb6732544d03031c8020dee0b2241be08f93f5832e3602",
+    "group_overlap": 0
+  },
+  "B80_5": {
+    "n_train": 3691,
+    "n_test": 922,
+    "fit": "b0175a32776cdc8c554ea432bc67379f727068e3c0784c527e9fe2f90c9a1fda",
+    "test": "88d54ca594beff2c6a103b85eac59b8061c203c327690ca6c181095457827271",
+    "group_overlap": 0
+  }
+}

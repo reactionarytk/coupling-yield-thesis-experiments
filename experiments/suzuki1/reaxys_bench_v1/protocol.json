@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "parent": "0790993e1c26fe9e289ea3157e82acd3e0e4bfff",
+  "main": "c929753faddccc648cfa419908213160816f35a6",
+  "population": "TT1 4613, two role-specific splits 4609. Frozen pools, fit on dev only, no calibration. No labels for data mapping.",
+  "models": {
+    "beker": {
+      "doi": "10.1021/jacs.1c12005",
+      "source": "rmrmg/SuzukiConditions@7ec3cbab269f2e769b4451571775d1fc6e547c45",
+      "scope": "Table 3 MSD feedforward, fine/coarse with/without ligand, scaled temperature, public makeModel and RandomNormal. Original five contiguous nonshuffled KFold on sorted retained row IDs; isolated optimizers for all folds; legacy shared optimizer only separately marked diagnostic. No selection on epoch. No condition recommendation.",
+      "params": "512+512 Morgan radius 3, halide then boron, solvent and base one-hot, (max(T or 0)-90)/100; ligand scalled 5, conservative matching. 40 ELU / 10 sigmoid, dropout 0.05, ReLU, Adam defaults, MSE y/100, batch 20, shuffle, seed 10, epochs 30 no early stop. NO clipping."
+    },
+    "reaxtica": {
+      "source": "PKUMDL-AI/Reaxtica@004290f8e620dd3ae683bc5393eafe2f8c8b76a1",
+      "partitions": "R90 original five 8:1:1 train_test_split with seeds 2022+j,2202+j, append validation before fit, plus TD2 pools. No best split selection.",
+      "forest": "pinned author get_qmdesc_SMC, qmdesc 1.0.6, TSEI, top 9 of 43 per authors Excel. 500 trees OOB. Fixed seed 42 added for unspecified RF randomness. Restrict to explicit identifiable components without inventing missing structures. Same common test masks and training masks for matched control. Secondary repeated splits on eligible only.",
+      "fps": "rxnfp 0.1.0 bert_ft 256 + drfp 0.3.6 radius 3 2048 defaults. Substrate pair>>specified product for common structure-only channel; exact original Reaxys string and cached matrices unpublished. XGB 1.5.0 exact defaults 999 depth12 learning rate .01 min_child_weight6 colsample_bytree .6 subsample .8 seed42 no early stopping."
+    }
+  },
+  "estimands": "Primary TD2 recipe unseen pooled MAE. Five other protocols secondary. B80 and R90 author-style random/contiguous only, no pooled group inference on repeated 90:10. Internal 11x3 bank OOF-best one, mean, 12-step ST and matched K,Kadd. Beker same matrix direct linear and KRR .12 with separate structure/conditions Tanimoto in sum/product using same information. Structure-only controls and original system contrasts separately. Greedy selection never uses test or calibration.",
+  "metrics": "MAE, RMSE, pooled R2, severe >20, precision and hit count by top ceil(0.10 n) in fold with stable ID tiebreak, >=80 including equality. Estimate on identical RF list. 3000 paired cluster bootstrap within each official fold on test groups, sample-weighted pooled MAE improvement = reference - target. exploratory, conditional on training. seed 5241225.",
+  "privacy": "only aggregate metrics and adapter code public. Local 524/S1Lit25/private and backup; no row IDs, pointers, raw data, model outputs, logs or third party code in git."
+}
