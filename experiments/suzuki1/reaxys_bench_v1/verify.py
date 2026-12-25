@@ -27,7 +27,7 @@ for name in ['DRFP','RXNFP']:
 # Re-evaluate all serialized feedforward weights independently using NumPy.
 X=np.load(H/'features.npy')
 one=lambda j:np.eye([7,13,6][j])[X[:,j].astype(int)-1]
-errs=[]
+errs=[];signals=[]
 for n in ['fine','fineLig','coarse','coarseLig']:
     x=np.hstack([one(1 if n.startswith('fine') else 2),one(0),X[:,4:1028],(X[:,3:4]-90)/100,X[:,1028:] if n.endswith('Lig') else X[:,:0]]).astype('f')
     for p in ['','paper','legacy','loop_']:
@@ -47,7 +47,10 @@ for n in ['fine','fineLig','coarse','coarseLig']:
                 err=abs(pred-z['p']).max()
                 assert np.isfinite(err) and err<.002,(p,n,k,err)
                 errs.append(float(err))
+                signal=z['p']
+                signals.append(dict(split=k,input=n,mode=p or 'isolated',rounds=len(z['history']),updates=int(z['updates']),sd=float(np.std(signal)),span=float(np.ptp(signal)),all_zero=int((signal==0).all()),max_reload_error=float(err)))
 assert len(errs)==320
+pd.DataFrame(signals).to_csv(D/'feedforward_signal.csv',index=False,float_format='%.8f')
 stat['feedforward']=dict(weights_reloaded=320,isolated=280,optimizer_diagnostics=40,epochs_per_fit=30,max_abs_error=max(errs))
 print(stat['feedforward'],flush=True)
 m=pd.read_csv(D/'metrics.csv');f=pd.read_csv(D/'fold_metrics.csv');t=pd.read_csv(D/'paired.csv')

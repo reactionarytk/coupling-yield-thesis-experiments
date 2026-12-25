@@ -1,5 +1,7 @@
 # Suzuki1 同类文献对照与贡献分解
 
+[主要结论及章节调整](REPORT.md) · [完整汇总](metrics.csv) · [逐折指标](fold_metrics.csv) · [配对差](paired.csv)
+
 起点为 [TD2](../transfer_decision_v2/REPORT.md) 的 0790993。表格和代码不包含反应记录。\
 [冻结设置](protocol.json) · [正文差异补充](supplement.md) · [样本审核](audit.json) · [40 个划分](splits.json) · [九属性覆盖](rea_coverage.json)
 
@@ -60,16 +62,22 @@ foreach ($v in 'fine','fineLig','coarse','coarseLig') { & $tf "$e/literal.py" $v
 & $py "$e/fps.py" DRFP 0 1
 $env:CUDA_VISIBLE_DEVICES="0"
 & $py "$e/fps.py" RXNFP 0 1
+& $py "$e/same_fps.py"
 & $py "$e/evaluate.py"
+& $py "$e/application.py"
 & $py "$e/verify.py"
 & $py "$e/backup.py" Final
+# 生成 Markdown 与 SVG。另指定 PDF 输出路径时使用支持微软雅黑及 reportlab 的 Python 3.11 或更高版本
+& $reportPython "$e/report.py"
 ~~~
 
 ## 额外诊断和续算
 
 - [求解器对照](solver_plan.md)固定联合核与读出，用内层选择的核平滑作比较。另在同样的 9 列上把森林换成高斯核岭。这两项均在观察到部分主表后增补。
 - literal.py 另按公开脚本的做法逐次调用 30 次单轮 fit，保留逐轮验证前向计算及跨折 Adam 状态。只在 B80 检查调用方式和优化器状态，见 b80_diagnostic.csv。跨折状态会传递先前训练信息，该版本不进入正式结论。
+- same_fps.py 在 Reaxtica 可用子集上增加两种指纹的训练，只检验条件组合未见和 90% 随机训练口径。此项为增加的同样本对照，预先限定这两种划分，未据此修改主实验。
 - 全部指纹先离线准备。中断后可在确认上个同名训练进程退出后按原命令重启，也可在两个缓存齐全时用 resume.py 分配未完成的折。*.claim 是计算中标志，只有确认原任务退出时才清理相应标志。所有完成的模型由临时文件原子改名，调度不改变随机种子、树数或拟合数据。
+- application.py 是追加的决策验证。只用原始冻结点预测。在主指标已知后补充，使用 5241225 为随机种子，3000 次重抽样。各测试折按结构组配对抽取，按重抽样后折大小向上取整选 10%，对每个方法重新排序。估值差保持原 RF 名单的入选状态。严重误差为绝对误差超过 20 个百分点，低产误选为产率低于 50%。未据此调参。
 - 验证脚本从缓存重新载入所有指纹模型，独立以矩阵运算复算前馈网络，根据原索引验证同折同记录，交叉检查合并统计和配对差。森林保存划分、描述符、参数和预测，重新预测新记录须在原环境重拟合。
 - 本地备份在 S1Lit25/backup 下。先对照 Final_private.json 校验同名 zip 的 SHA-256，在新的 S1Lit25 目录内恢复 private、refs 与日志，并逐项比对成员散列。原始工作簿和 TD2 上游环境仍需从既有授权副本提供。切勿把私有压缩包、逐条记录或路径清单提交到远端。
 
