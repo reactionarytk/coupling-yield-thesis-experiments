@@ -12,9 +12,9 @@ def sha(p):
         for x in iter(lambda:f.read(1024*1024),b''):d.update(x)
     return d.hexdigest()
 def want(f):
-    if f.suffix in ('.part','.log'):return False
+    if f.suffix in ('.part','.log','.claim'):return False
     if stage=='P1':return f.name.startswith(('part_','fine','coarse','legacy','data.','features.','private.csv'))
-    if stage=='P2':return f.name.startswith(('rea43','Rea','Common_','bank_','qm_'))
+    if stage=='P2':return f.name.startswith(('rea43','Rea','RF023_','Common_','bank_','qm_'))
     return True
 members=[p for p in H.iterdir() if p.is_file() and want(p)]+list((root/'refs').glob('*'))
 if stage=='Final':members+=list(root.glob('*.log'))

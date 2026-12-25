@@ -1,0 +1,23 @@
+{
+  "n": 1950,
+  "initial": 43,
+  "selected_zero_based": [
+    42,
+    5,
+    41,
+    30,
+    36,
+    38,
+    10,
+    32,
+    9
+  ],
+  "first_exclusion": {
+    "ligand": 2045,
+    "boron": 71,
+    "base": 70,
+    "solvent": 358,
+    "halide": 117,
+    "palladium": 2
+  }
+}
