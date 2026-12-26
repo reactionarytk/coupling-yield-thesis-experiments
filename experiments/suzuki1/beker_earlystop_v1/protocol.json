@@ -1,0 +1,53 @@
+{
+  "version": "SE1",
+  "date": "2026-12-26",
+  "parent": "3f3a545fa700512d3e2210b04e562f646c9e6432",
+  "target": "Beker Table 3 duration-only re-evaluation, preserve historical 30; no post-test tuning",
+  "inputs": [
+    "coarseLig",
+    "fineLig",
+    "fine",
+    "coarse"
+  ],
+  "second_layer": [
+    "sigmoid",
+    "linear"
+  ],
+  "loss": "MSE on y/100",
+  "batch": 20,
+  "adam_lr": 0.001,
+  "seed": 10,
+  "dropout": 0.05,
+  "first": "40 ELU",
+  "second": 10,
+  "output": "ReLU, no clipping",
+  "fit": "Reset weights and Adam, shuffled. Use pinned TF2.8.4 Keras2.8.0 author makeModel. At refit record e30 and e* on same trajectory. Predictions only at frozen checkpoints.",
+  "protocols": [
+    "recipe",
+    "product_scaffold",
+    "boryl_unseen",
+    "leaving_unseen",
+    "block",
+    "random",
+    "B80"
+  ],
+  "outer": 5,
+  "inner": "TD2 four grouped folds inside dev only. B80 sensitivity uses 4 contiguous equal-count chunks within train 80%; no calibration in B80.",
+  "early_stop": {
+    "monitor": "record-weighted pooled validation MAE in yield pp; direct inference each epoch, no dropout",
+    "min_delta": 0,
+    "earliest_stop": 50,
+    "patience": 20,
+    "tie": "first strict minimum, can be <30",
+    "safety_pause": 500,
+    "extensions": "if no plateau by first common 50 epochs, rerun all four folds to next block under identical seed, prefix checked; stop decision at first eligible epoch. Any extra epochs outside stopping window ignored. No cap may count as convergence."
+  },
+  "test": "Only after epoch freeze by model and split. Refits on entire development pool. Not extending the 30-epoch weights without optimizer state.",
+  "comparison": "Primary: code coarseLig recipe. Other 7 cells, other protocols, original RF,K,ST exploratory. No test best-of-eight selection. Report same-run e30 minus nested MAE. Separate historical reproduction checks. Report R2 RMSE, fold results and ranking matched to parent.",
+  "bootstrap": {
+    "seed": 5241226,
+    "resamples": 3000,
+    "unit": "paired groups within each outer fold, fixed predictions, percentile 95%, no correction"
+  },
+  "unchanged": "Lin Reaxtica RF500; DRFP/RXNFP XGB999; no change to loss, LR, feature sets or train / cal / test boundaries."
+}
