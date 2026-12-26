@@ -1,0 +1,6 @@
+protocol,reference,target,gain,lo,hi,n_groups,won
+recipe,coarseLig_e30,coarseLig_stop,2.5257544,1.7935031,3.2461833,951,5
+recipe,coarseLig_stop,RF,1.2416450,0.8159690,1.6691380,951,5
+recipe,coarseLig_stop,K,1.1839511,0.6962109,1.6961913,951,5
+recipe,coarseLig_stop,ST,1.3010765,0.8651998,1.7571475,951,5
+recipe,coarseLig_stop,Xjoint,0.3946331,-0.1141443,0.9097104,951,4
