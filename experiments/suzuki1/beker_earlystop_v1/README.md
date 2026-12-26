@@ -13,6 +13,10 @@ $x="S1Stop26/public/experiments/suzuki1/beker_earlystop_v1"
 & $tf "$x/launch.py" 8
 & $mainpy "$x/score.py" Final
 & $tf "$x/snapshot.py" Final
+& $mainpy "$x/diagnose.py"
+& $mainpy "$x/curve.py"
+& $mainpy "$x/restore.py"
+& $mainpy "$x/report_stop.py"
 ~~~
 
 复用父实验的数据与特征、part_*.npz、网络检查点、bank_*.npz、TD2的dec_*.npz及作者regressor.py。prepare_stop核对父实验训练集、测试集、校准池以及内折的成员身份。B80对应作者式本地编号顺序五折，单独列示。所有任务仅向私有位置保存逐条结果、权重、开发曲线及校验文件。无需重新跑量化、森林或指纹基线。

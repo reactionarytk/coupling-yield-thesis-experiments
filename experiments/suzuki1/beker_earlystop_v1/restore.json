@@ -1,0 +1,29 @@
+{
+  "storage": "Private Windows 524/S1Stop26/backup. Read the local *_private.json for member hashes and restore roots. Parent: S1Lit25/backup/Final_private.zip and archived TD2 checkpoints.",
+  "stages": {
+    "P1": {
+      "archive": "P1_private.zip",
+      "sha256": "1ed27790ad0a4a8e7f76fcdfb3fa5b9700955343be2849f92985e7995b9dfaad",
+      "members_verified": 272,
+      "completed_fits": 39,
+      "replayed_weights": 2,
+      "max_abs_difference": 0.0
+    },
+    "P2": {
+      "archive": "P2_private.zip",
+      "sha256": "61383e0764b8ae5395082d598cae68a5728f540609892669a4eed15208fa99b9",
+      "members_verified": 638,
+      "completed_fits": 100,
+      "replayed_weights": 6,
+      "max_abs_difference": 0.0
+    },
+    "Final": {
+      "archive": "Final_private.zip",
+      "sha256": "5ad8705e7404cd8fa657064b092d5912177a902fe3849736ae098dc8225b0aad",
+      "members_verified": 1718,
+      "completed_fits": 280,
+      "replayed_weights": 16,
+      "max_abs_difference": 0.0
+    }
+  }
+}
