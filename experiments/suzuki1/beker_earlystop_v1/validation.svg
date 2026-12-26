@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="626" viewBox="0 0 1000 348">
+<rect width="1000" height="348" fill="white"/>
+<text x="28" y="26" fill="#233e50" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif">验证集 MAE（产率百分点）</text>
+<line x1="84" y1="283" x2="951" y2="283" stroke="#d2dde1" stroke-width="1.3" stroke-dasharray=""/>
+<text x="65" y="289" fill="#233e50" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">17</text>
+<line x1="84" y1="235" x2="951" y2="235" stroke="#d2dde1" stroke-width="1.3" stroke-dasharray=""/>
+<text x="65" y="241" fill="#233e50" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">18</text>
+<line x1="84" y1="187" x2="951" y2="187" stroke="#d2dde1" stroke-width="1.3" stroke-dasharray=""/>
+<text x="65" y="193" fill="#233e50" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">19</text>
+<line x1="84" y1="139" x2="951" y2="139" stroke="#d2dde1" stroke-width="1.3" stroke-dasharray=""/>
+<text x="65" y="145" fill="#233e50" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">20</text>
+<line x1="84" y1="91" x2="951" y2="91" stroke="#d2dde1" stroke-width="1.3" stroke-dasharray=""/>
+<text x="65" y="97" fill="#233e50" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">21</text>
+<text x="84.0" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">1</text>
+<text x="154.77551020408163" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">5</text>
+<text x="243.24489795918367" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">10</text>
+<text x="331.7142857142857" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">15</text>
+<text x="420.18367346938777" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">20</text>
+<text x="508.6530612244898" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">25</text>
+<text x="597.1224489795918" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">30</text>
+<text x="685.5918367346939" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">35</text>
+<text x="774.0612244897959" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">40</text>
+<text x="862.530612244898" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">45</text>
+<text x="951.0" y="309" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">50</text>
+<text x="520" y="340" fill="#233e50" text-anchor="middle" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif">训练轮次</text>
+<line x1="137.08163265306123" y1="45" x2="137.08163265306123" y2="283" stroke="#107468" stroke-width="1.6" stroke-dasharray="5,6"/>
+<line x1="597.1224489795918" y1="45" x2="597.1224489795918" y2="283" stroke="#9a4e20" stroke-width="1.6" stroke-dasharray="5,6"/>
+<line x1="951.0" y1="45" x2="951.0" y2="283" stroke="#28475b" stroke-width="1.6" stroke-dasharray="5,6"/>
+<polyline points="84.00,243.27 101.69,247.89 119.39,258.34 137.08,269.56 154.78,259.25 172.47,246.95 190.16,228.37 207.86,228.00 225.55,211.53 243.24,202.05 260.94,194.46 278.63,187.89 296.33,173.64 314.02,174.75 331.71,163.83 349.41,160.22 367.10,155.81 384.80,149.59 402.49,144.12 420.18,138.95 437.88,130.10 455.57,129.89 473.27,128.90 490.96,119.61 508.65,119.90 526.35,109.05 544.04,116.76 561.73,116.41 579.43,107.24 597.12,110.24 614.82,104.92 632.51,99.00 650.20,102.77 667.90,99.62 685.59,103.20 703.29,95.01 720.98,100.49 738.67,95.10 756.37,94.36 774.06,92.80 791.76,89.98 809.45,91.74 827.14,92.50 844.84,90.06 862.53,92.95 880.22,92.81 897.92,88.52 915.61,91.56 933.31,94.20 951.00,92.56" fill="none" stroke="#12675f" stroke-linejoin="round" stroke-width="3.6"/>
+<circle cx="137.08163265306123" cy="269.5586559999999" r="6.5" fill="#107468" stroke="white" stroke-width="1.5"/>
+<text x="211" y="261" fill="#107468" text-anchor="start" font-size="21" font-weight="600" font-family="Microsoft YaHei, sans-serif">第4轮  17.280</text>
+<circle cx="597.1224489795918" cy="110.23915840000001" r="6.5" fill="#9a4e20" stroke="white" stroke-width="1.5"/>
+<text x="581.1224489795918" y="161" fill="#9a4e20" text-anchor="end" font-size="21" font-weight="600" font-family="Microsoft YaHei, sans-serif">第30轮  20.599</text>
+<circle cx="951.0" cy="92.55561760000006" r="6.5" fill="#28475b" stroke="white" stroke-width="1.5"/>
+<text x="939" y="142" fill="#28475b" text-anchor="end" font-size="21" font-weight="600" font-family="Microsoft YaHei, sans-serif">第50轮  20.968</text>
+</svg>
