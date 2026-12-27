@@ -1,0 +1,76 @@
+{
+  "study": "Suzuki1 grouped MKL feasibility v1",
+  "date": "2026-12-27",
+  "parent": "c01c48055f5f2fd543047721a8f48e0271b2edb0",
+  "main": "c929753faddccc648cfa419908213160816f35a6",
+  "status": "Development data reused. No new response-based screen or tests before freeze.",
+  "source": "transfer_decision_v2/lock.json",
+  "split": "trusted_transfer_v1/splits.json",
+  "tasks": [
+    "recipe",
+    "product_scaffold",
+    "boryl_unseen",
+    "leaving_unseen",
+    "block",
+    "random"
+  ],
+  "outer": 5,
+  "inner": 4,
+  "primary": "recipe",
+  "cohort": "4613 / 4609 for side splits. Fixed slot order. Designated product and planned conditions known. Calibration pool excluded. Use holdout predictions only after locking all models.",
+  "estimand": "OOF MAE pp, row pooled, reference minus target. Only K vs MKL6 primary. Others exploratory.",
+  "basis": [
+    "S",
+    "H",
+    "S*H",
+    "A*B",
+    "A*B*H",
+    "S*E"
+  ],
+  "old": [
+    0.15,
+    0.1,
+    0.45,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "structure": [
+    0.3,
+    0.3,
+    0.4
+  ],
+  "condition": [
+    0.25,
+    0.125,
+    0.075,
+    0.05,
+    0.5
+  ],
+  "condition_order": [
+    "C",
+    "E",
+    "N",
+    "T_type",
+    "D2"
+  ],
+  "matched_additive": "SH ABH SE replaced by (S+H)/2 (AB+H)/2 (S+E)/2 per TD2",
+  "scale": "raw kernels bounded [0,1], unchanged for exact contrast; no data-dependent rescaling",
+  "controls": "fixed TD2 K, Kadd, RF and ST; uniform Eq6 and EqAdd; learned Add6 (same learning budget); expanded MKL14 (same steps; additionally learns inner S and H from uniform on each simplex). ST belongs to a different prediction bank.",
+  "readout": "original TD2 mean and CDF interpolated median averaged, 80 included; ridge fixed to isolate kernel learning",
+  "ridge": 0.12,
+  "solver": "float64 KRR Cholesky, grouped out-of-fold MAE + gamma * sum of squared weights, each active block on unit simplex. Start uniform, normalized projected subgradient with independent step norm per active block, choose minimum penalized development objective over all iterates, tie earlier. No claim of convergence.",
+  "steps": [
+    0.24,
+    0.16,
+    0.1,
+    0.06,
+    0.035,
+    0.02
+  ],
+  "gamma": 0.05,
+  "go": "Expand to physicochemical kernels only if MKL6 beats fixed K by >=0.20 pooled development pp in recipe, improves at least 4 of 5 outer-development pools and beats Eq6 there on pooled development. This engineering gate is a next-stage recommendation, not an efficacy criterion. MKL14 exploratory, no test-based selection.",
+  "resampling": "3000 paired within-fold group bootstrap, percentile CI, fixed predictions, numpy seed 5241225 reset per protocol. Secondary descriptive RMSE R2 bias, absolute error >20, within fold ceil 10% hits (>=80), fixed RF-list MAE, ties ascending original ID. No claims from rankings.",
+  "seed": 5241225,
+  "provenance": "No new descriptors, no xTB, no paper edits. Full input cache from TD2. No calibration or outer labels for weight choice."
+}
