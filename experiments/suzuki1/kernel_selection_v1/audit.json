@@ -1,0 +1,21 @@
+{
+  "unique_substrates": 3243,
+  "xtb_success": 3219,
+  "bilateral_xtb": 4583,
+  "original_rows": 4684,
+  "prediction_rows": 4627,
+  "cache_sha256": "6594c7e563f8538259ae22d1e8a9d430371f0f6e3584d0f257749a54bcbc7768",
+  "record_id_sha256": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+  "checks": {
+    "input_sha256": true,
+    "cache_sha256": true,
+    "record_id_sha256": true,
+    "scaffold_split_sha256": true
+  },
+  "columns": 46,
+  "source": "df9b0dd4027754c928a56a0fc9e05d3ee6a99d503ee82484090850023d753248",
+  "views": "5f6fe1ffdf4988940e6ff965b5f945b8963fc4f894830727a75808f1f43c75de",
+  "fixed_slots": true,
+  "source_endpoint_metadata_differences": 9,
+  "sites": "archived endpoints plus canonical index, no fitting"
+}

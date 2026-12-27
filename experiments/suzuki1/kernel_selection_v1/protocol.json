@@ -1,0 +1,35 @@
+{
+  "id": "KS1",
+  "date": "2026-12-27",
+  "base": "cefa61ff126904a7d0bd5f1a8a6bc68b9969cc65",
+  "main": "c929753faddccc648cfa419908213160816f35a6",
+  "premise": "New task explicitly authorized after MKL freeze. No changes to that trial. Development evidence from previously studied data.",
+  "inputs": "Revised cohort 4613, single-side holdouts 4609. Fixed role_pair and record-specific RSAY archive mapped centers (specified product known). No learned prototype or template accepted as predictor. Ambiguous roles receive unavailable features. Unseen conditions per original typed representation.",
+  "folds": "trusted_transfer_v1/splits.json. All 30 outer and 120 inner group partitions. Calibration untouched. Fit preprocessing on fit subset. Freeze all before scoring.",
+  "seed": 5241225,
+  "primary": "recipe E0 vs E6, pooled OOF MAE pp. Others exploratory: E3-E4, E3s-E4, E5-E6, E7 vs correct on matched rows; fixed RF ranking budget ancillary.",
+  "eta": [
+    0.05,
+    0.2
+  ],
+  "ridge": 0.12,
+  "base_kernel": "Eq6 as frozen MKL v1. Same mean/median CDF head. S,H retain historical inner coefficients.",
+  "numeric": "Train median imputation and standardization by population SD. RBF exp(-squared distance / (2*median positive squared training distance)), training pairs uniform deterministic sample of 65536 pairs, distance of one if constant. Multiply by RBF on missing bits exp(-0.5*Hamming). Mask-only counterpart for same group and same interaction. Zero-variance and all-missing may not supply validation-only changes.",
+  "fp": "Two independent site Morgan blocks, Tanimoto, zero if missing, mask kernel from binary availability outer product. G1-G6 per-side 7/11/5 attributes, G7-G8 fingerprint.",
+  "search": "Each candidate compared on both nonzero eta. Require mean over 4 fold MAEs improves >=0.05 and >=3 positive folds vs previous AND vs corresponding mask. Empty allowed. From E0 add up to 3, backward up to 2 per RSIFS tolerance. Selected kernels mixed recursively in order with selected eta. Re-fit KRR at every step. Same block at most once. Screen each item once then top 8 eligible items (one form per block) for later rounds. Same partition used for screening and search only inside development.",
+  "arms": {
+    "E0": "equal six term joint",
+    "E1": "all 46 in one block, select better of two nonzero eta",
+    "E2": "RF MDI on all 46, top 5 + matched E4 count (E2m)",
+    "E3": "RSIFS 1.1 Ridge B0 predictor set, 46+12 groups, no site gate, re-run on new folds. Refit RF ranking within development. Feed selected union as one block, best nonzero eta. Empty=E0.",
+    "E3s": "Ridge B0 restricted to 46 singles. Transfer as equal per-selected scalar kernels using best common nonzero eta.",
+    "E4": "46 scalar kernels, no interaction",
+    "E5": "8 blocks direct",
+    "E6": "8 blocks, direct or times H or opposite whole substrate for same role",
+    "E7": "E6 near/far matched. Require changed index, distinct far vs near, common finite values retained cellwise for each selected local group; strict score only where every selected local group has a valid matched change. Freeze same development selection. No local = NA. Mask unsupported values in fit and query alike.",
+    "E8": "10 seeded same-size random numerical subsets, preserve E6 fingerprint components, interaction operator and eta. Sample numerical columns without replacement; no substitution when no numerical feature selected; mean losses, no prediction averaging."
+  },
+  "comparison": "Additional identical scalar-lists policy: E3path uses RSIFS Ridge ordered singles with same recursive eta chosen by inner KRR (no deletion). E4flat transfers E4 as E3s. Do not infer isolated effect of solver from E3 vs E4 alone.",
+  "stats": "3000 within-fold paired group bootstrap on fixed predictions, percentile, seed 5241225 reset per protocol. One primary. Secondary hit counts at ceil(10% test fold), >=80, ties ascending original index, no ranking inference. Report fixed RF candidate MAE. No test-based change.",
+  "precision": "GPU development float32 or float64, full KRR Cholesky with residual correction for float32. Final predictions float64. Verify against independent CPU re-fit and historical Eq6."
+}
