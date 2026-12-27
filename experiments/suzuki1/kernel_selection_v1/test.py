@@ -1,6 +1,8 @@
 """Locked inference. No test targets used, no fitting on the reserved calibration pool."""
-from train import sig,keys,checks,O,D,read,digest,save
 from kernels import *
+import runpy
+# Upstream source_transfer_v1 already owns the short module name train.
+sig=runpy.run_path(str(D/'train.py'),run_name='ks_train')['sig']
 def locks():
     z=read(D/'lock.json')
     assert z['signature']==sig and z['splits']==digest(td.src/'splits.json')
