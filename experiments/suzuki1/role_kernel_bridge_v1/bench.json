@@ -1,0 +1,18 @@
+{
+ "counts": {
+  "graph_and_fixed_swaps": 4613,
+  "flipped_prepared": 4450,
+  "training_reversals": 30,
+  "held_out_routes": 27670
+ },
+ "stop": {
+  "repeated_assignments": 600
+ },
+ "iterations": [
+  2,
+  2.0,
+  2
+ ],
+ "minimum": 1.0,
+ "scope": "Fixed archived atom maps and specified target. Endpoint order, training row order, graph replay and query order. No remapping."
+}
