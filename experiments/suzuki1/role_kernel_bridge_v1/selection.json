@@ -1,0 +1,46 @@
+{
+ "sig": "ba140ff2f3794f9fc897da664dc2aa694423be1c50994a6bbfae4d2bba67a3e5",
+ "grid": {
+  "recipe_1": "68090f50ab5d842f0910a54bfca530b45c39885ab087c010ae913bd408b3ece2",
+  "recipe_2": "c142f783b33bad2b674c5a77127e80e63b2f65708843cc2b95976ff219b680cf",
+  "recipe_3": "c8193c5f9cc42bb77f9c9092f4e2df29caac37c5e73c0311c668fd7eb5ab6d9d",
+  "recipe_4": "2cf7dbb45ff2bc7d27271a13cee4f7137f190651dc4e77528aa1589a874d4678",
+  "recipe_5": "863ab73cb045068aeb249d2d973b1829b77a00531108caa63e92b73c6bd018be",
+  "product_scaffold_1": "4e92e6792dbb0e2c683e8cc0a98384961042361bba272ba5c593fcbfdfb49e9b",
+  "product_scaffold_2": "d658eb5eeb0a567bd564404cadd9e9fe7fa0d147488f84ebe5c8258e6e7e524e",
+  "product_scaffold_3": "38fc0f4000788a9d5758514d36134a5b9d804c050ae87432aeb89d7030e96902",
+  "product_scaffold_4": "1e1c27008f41e304c32e8556e4d7c6b24e709a95c69098bed8887befa463061f",
+  "product_scaffold_5": "fa21bf1a3d1dd7fa4384bdb9284602f6b23bf725c886fb0e28ec26096ea2431f",
+  "boryl_unseen_1": "9d789b62896c73222e61851f854120cc5799c602cadb414241b85b13a4941a2d",
+  "boryl_unseen_2": "88258d3b29716aa25b3a8cb91ff219e48d6de12c704fb8e33bd95200f418c5b8",
+  "boryl_unseen_3": "8c519e6df65ddf2e947377f1962750ca956d693f0e22a72c51fcca763e8fe86b",
+  "boryl_unseen_4": "54073b25dbcd33a16d1b6688d87d4f7923c0fc72bf28821db9e5cc1bb8567046",
+  "boryl_unseen_5": "bcbca8863d538088a2b4884c51395ab041b31c82155de6e72d42236574fbaf6d",
+  "leaving_unseen_1": "5f41c6d4ca9bfea815baf17d8147d52f61d6ac543aeda7e0aaeefcc93438518b",
+  "leaving_unseen_2": "db83eee88af014e06625aef5d2f8be3fb86430a3b1247eb82f2723e65079c9be",
+  "leaving_unseen_3": "fd79ae1c9eb3820f1958a1280dbaa8bbf2acea2a53a46932001b4f3bfc4ea4f4",
+  "leaving_unseen_4": "a2da90d828f0e80e52292ef1a30c363942356e2b3d20a08e706ffaf0ff51996f",
+  "leaving_unseen_5": "7b74be53c987fb55790aa44e61883fb7cb5c0952ff19f00a404308157fbc993e",
+  "block_1": "4b61da2363596aaffb7eb68189ca363b1520f93380c7c0d7c58322d678f2cee2",
+  "block_2": "fa07b2e9d0d8da3ee60f5c072cb0f241234d7037b07b5ccc73faf5c6eb66fd17",
+  "block_3": "f9d0d551b56471371030561a98833b8ff3b249911fecbf0cfad4278048a64e9e",
+  "block_4": "3c168f43d067ccd60e7731098e4cd56ecc305da6ab7f86c7a06b82baf0893f05",
+  "block_5": "763a9f617b6db5c811e4baa92a32e3f0a40a0228c711e8667c8a727e1bf033df",
+  "random_1": "80b673f13027e39eb764c764a3c0f9e79c39a0030b0c3ac1f6395eea9d4447b9",
+  "random_2": "bd989227480f638915caa863064f532b5514e756131c62c500fab914983fd152",
+  "random_3": "49fe6f6b8837dfc26394dabbdaef0354a8a1f824a90c1fca6dac3551b539c852",
+  "random_4": "a99cf98848d894057aa0fe90c9f4c98fc4d946f67389296c25e8696c912c13e1",
+  "random_5": "30a801a0f4eb8cd7eb0435fbfc6954bc2823b347ae43590b79cdcdc44bffe570"
+ },
+ "completed": 2880,
+ "unparsed": {
+  "CatalystSMILES": {
+   "no_usable": 25,
+   "invalid": 18
+  },
+  "SolventSMILES": {
+   "no_usable": 45,
+   "invalid": 0
+  }
+ }
+}
