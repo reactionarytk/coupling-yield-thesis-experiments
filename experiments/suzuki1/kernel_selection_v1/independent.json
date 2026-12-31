@@ -1,0 +1,95 @@
+{
+  "overlap": {
+    "block": {
+      "same": 0,
+      "neither": 0,
+      "both": 3,
+      "ridge": 5,
+      "krr": 10,
+      "unique_krr": 10,
+      "shared": 0,
+      "group": 3,
+      "moved": 1,
+      "interaction": 1,
+      "numeric": 2
+    },
+    "boryl_unseen": {
+      "same": 0,
+      "neither": 0,
+      "both": 2,
+      "ridge": 2,
+      "krr": 5,
+      "unique_krr": 5,
+      "shared": 0,
+      "group": 3,
+      "moved": 0,
+      "interaction": 0,
+      "numeric": 3
+    },
+    "leaving_unseen": {
+      "same": 2,
+      "neither": 2,
+      "both": 1,
+      "ridge": 1,
+      "krr": 4,
+      "unique_krr": 4,
+      "shared": 0,
+      "group": 1,
+      "moved": 1,
+      "interaction": 1,
+      "numeric": 1
+    },
+    "product_scaffold": {
+      "same": 2,
+      "neither": 2,
+      "both": 0,
+      "ridge": 0,
+      "krr": 3,
+      "unique_krr": 3,
+      "shared": 0,
+      "group": 2,
+      "moved": 0,
+      "interaction": 0,
+      "numeric": 2
+    },
+    "random": {
+      "same": 5,
+      "neither": 5,
+      "both": 0,
+      "ridge": 0,
+      "krr": 0,
+      "unique_krr": 0,
+      "shared": 0,
+      "group": 0,
+      "moved": 0,
+      "interaction": 0,
+      "numeric": 0
+    },
+    "recipe": {
+      "same": 0,
+      "neither": 0,
+      "both": 3,
+      "ridge": 4,
+      "krr": 8,
+      "unique_krr": 8,
+      "shared": 0,
+      "group": 2,
+      "moved": 0,
+      "interaction": 0,
+      "numeric": 1
+    }
+  },
+  "devcheck": {
+    "E0": 1.080357858285197e-06,
+    "E4": 6.110206651754879e-06,
+    "E5": 1.0120713957562089e-05,
+    "E6": 1.0120713957562089e-05
+  },
+  "recheck": {
+    "E0": 1.037502883605157e-06,
+    "E4": 1.037502883605157e-06,
+    "E5": 5.275464033616117e-06,
+    "E6": 5.275464033616117e-06
+  },
+  "arithmetic_checks": 156
+}
