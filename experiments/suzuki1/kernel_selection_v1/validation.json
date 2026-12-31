@@ -1,0 +1,14 @@
+{
+ "cases": 30,
+ "inner": 120,
+ "group_overlap": 0,
+ "calibration_fitted": false,
+ "dev_krr_fits": 25608,
+ "base_replay_max": 0.0,
+ "baseline_rows_reproduced": 36,
+ "cpu_checks": 90,
+ "cpu_max": 3.8198777474462986e-11,
+ "locked_predictions": "8816d40d815effac6c912ea7a8f5a6fb5f71204933d745154a8b8eb540c8b39f",
+ "scoring_source": "58fe23eaf67ef7b095fbaf0e9f885836c6b5679c5676e6ad873cabf42787b21c",
+ "dev_sig": "16f667fb120e0fc5d352aac00a4f810a148bddea3df5c0debe4cca5f77d9b069"
+}
