@@ -1,0 +1,67 @@
+{
+  "id": "RB1",
+  "date": "2026-12-31",
+  "parent": "8d653d9952a96f44cf37301d0d144c98644686c1",
+  "main": "c929753faddccc648cfa419908213160816f35a6",
+  "seed": 5241231,
+  "scenario": "Known reactants, specified target and planned conditions. Archived atom maps for learned alignment. No retrospective outcome label as input. Development evidence on reused Suzuki1.",
+  "split": "trusted_transfer_v1 6x5, check all 120 grouped inner folds. Outer model and prototypes use development only. Reserved calibration pool untouched. No selection or refitting from test error.",
+  "primary": "Condition combination holdout. P1 R4 vs R2, R4 vs R3 noninferiority; P2 K6 vs K5. Intervals 3000 paired held-out group bootstrap resamples within fold, pooled row MAE, fixed fits. Report nominal 95% and Bonferroni 98.333% simultaneous across 3 contrasts. Reference minus target. R4 NI lower bound > -0.20 pp is an engineering diagnostic only. Others exploratory.",
+  "roles": {
+    "margin": 0.1,
+    "quality": 0.25,
+    "starts": 20,
+    "max_iter": 50,
+    "prototype_seed": 0,
+    "parent": "balanced, fixed. Family names learned axes from fit references only",
+    "R0": "record order",
+    "R1": "random order, one fixed seed and independent per-record flips",
+    "R2": "exact uniform permutation-averaged kernel on the two independently permuted operands",
+    "R2n": "same with unit diagonal normalization",
+    "R3": "frozen historical rule",
+    "R4": "learned endpoints, marginalize rejected rows",
+    "R4f": "R4 with R3 fallback",
+    "R5": "R4 accepted with parent agreement and unique bidirectional graph check, endpoint symmetry and role agreement; else marginalize",
+    "R6": "R5 plus unambiguous independent structure-based rescue of non-confirmed rows, excluding explicit site or accepted orientation conflicts. All unconfirmed rows retained. Recovery includes chemistry rules; no claim of learned superiority.",
+    "robustness": "swap both endpoint order and query slots. Output sensitivity with fitted reference library unchanged. Do not swap training and test jointly as sole diagnostic."
+  },
+  "predictor": "TD2 KRR regularization 0.12 fixed, mean and monotone median average, training targets centered. P1 same K6. P2 R3. Same validation records for all arms. No calibration or in-sample ranking.",
+  "kernels": {
+    "K0": "S",
+    "K1": "H",
+    "K2": "(S+H)/2",
+    "Kadd": "archived matched additive",
+    "K3": "S*H",
+    "K4": "A*B*P*H",
+    "K4c": "A*B*P*reagent_jaccard*catalyst_jaccard*solvent_jaccard*T; empty sets zero",
+    "K5": "0.25 S + 0.25 H + 0.50 SH",
+    "K6": "0.15 S+0.10 H+0.45 SH+0.10 AB+0.10 ABH+0.10 SE",
+    "K7": "replace AB with S and ABH with SH",
+    "K8": "replace SE with SH",
+    "K9": "equal six terms",
+    "K10": "K7 and K8 together",
+    "H": "historical C, E, reagent, typed temperature and pairwise condition interactions. Same mix as TD2. E=0 on new conditions at inference, may affect training Gram."
+  },
+  "haywood": {
+    "source": "10.1021/acs.jcim.1c00699 and alexehaywood/yield_prediction module_manager.py, precomputed Tanimoto product SVR; Suzuki transfer, not exact Buchwald-Hartwig reproduction",
+    "input": "A*B*P times product of reagent token Jaccard and each catalyst/solvent pooled Morgan Tanimoto. Missing molecules separate category; textual reagents no guessed SMILES. Temperature omitted from molecule comparison. Include matching KRR, SVR and K6 SVR controls.",
+    "models": [
+      "Hay",
+      "K6"
+    ],
+    "C": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "epsilon": [
+      1,
+      5,
+      10
+    ],
+    "select": "All 12 configurations, four inner grouped folds. Pooled MAE, then smallest C then epsilon; no iteration cap. Input yields in percentage points.",
+    "diagnostic": "Hay vs K4c not a one-variable comparison. K4 is the matched information comparison. Same prediction heads for KRR arms, SVR a separate solver."
+  },
+  "metric": "MAE, RMSE, R2, prediction swap differences, fold timing, diagnostics for kernel support, paired group CIs. Predefined secondary groups split by condition seen under scaffold and scaffold seen under recipe; bootstrap difference of gains."
+}

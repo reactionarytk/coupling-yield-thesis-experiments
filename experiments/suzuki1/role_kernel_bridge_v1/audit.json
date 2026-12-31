@@ -1,0 +1,40 @@
+{
+ "n": 4627,
+ "clean": 4613,
+ "single": 4583,
+ "ambiguous": 4,
+ "pairs": 4610,
+ "singletons": 4607,
+ "recipes": 951,
+ "pair_recipe": 4610,
+ "prepared": 4450,
+ "forward": 4487,
+ "unique_bidirectional": 4483,
+ "both": 4354,
+ "site_agrees": 4352,
+ "lock": "b768dce0afce89d2e9850a6f958c7d7be7cca2520afa3d811e06256029cd1c29",
+ "ids": "3b995dec8281e67303ec15ab5f9ae8dd319bd457a691e591353a26b911536e2a",
+ "splits": "aef0e22d5c7470d0a708b3d05a5eddb5a6df0fa0544f8c6cbb0ab864bb5840fa",
+ "cohort": "d32937e976d5be2083ab5668c6da894213128a6ba1b0b15ffa79f4e5edd38c7a",
+ "overlap": 0,
+ "inner": 120,
+ "outer": 30,
+ "src": "acedeea73090af8e38da04744247f0c0750c9d77d8aa572017ccae4f2c223e55",
+ "versions": [
+  "3.9.21",
+  "1.26.4",
+  "2023.09.6"
+ ],
+ "role_code": {
+  "benchmark_role_first.py": "276bc294fccb098546b169288c54826dcda6191cbed26b7e01f405275610e285",
+  "common.py": "8c74446da00ceaf8019f59322787bffe47032d7f50e110ff70458f4517149739",
+  "endpoint_features.py": "b724bf20cd8cf995439c4fcfab19fd7eb52ea41569982f7dc45e0f67df3bbc0e",
+  "parent_induction.py": "8b56d11b481f7a8ed9b721f71c99188ec3c837dfedcb9d3afd1f060b83351059",
+  "prototype_alignment.py": "1b9a30a29ab618cf218638445daacec9a7f7bcf73589948ef71712c04cf19aca",
+  "role_alignment.py": "7d937bd60218daacdf78579e2ec295c1e2c0ac1f17d8d8c6ff730d14180b5263",
+  "semantic_adapter.py": "c4893814469a778ae561b8a77d220489abe7ce5346837bbffb1db526e5d7cc99",
+  "template_validation.py": "2de78a082e510d519a04bea8919f70a9f92b447a5d01331a2c9ed4fccf7ad3c4",
+  "verify_perera_interface.py": "3d3512f8c63755393fa24b64c2a9581253b50485aa286bfcf1a23e105d558848"
+ },
+ "replay_sec": 22.15
+}
