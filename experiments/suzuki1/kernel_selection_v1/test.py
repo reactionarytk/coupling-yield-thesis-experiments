@@ -37,7 +37,11 @@ def one(k,stamp):
     z=read(O/('fit_'+k+'.json'))
     assert z['dev']==gm.sha(ids[a])
     hist=m.O/('test_'+k+'.npz')
-    assert digest(hist)==read(m.D/'prediction_lock.json')['files'][k]
+    receipt=O/'historical_receipt.json'
+    assert digest(receipt)=='de163a7d19df34364991b13d0aba58903b6667c1e1787b313cd381ca436e8997'
+    prior=read(receipt)
+    assert prior['sig']==m.SIG and prior['inference']==digest(m.D/'predict.py')
+    assert digest(hist)==prior['files'][k]
     prev=m.load(hist)
     assert np.array_equal(prev['idx'],b)
     out={n:prev[n] for n in ['RF','K','ST','MKL6','MKL14']}

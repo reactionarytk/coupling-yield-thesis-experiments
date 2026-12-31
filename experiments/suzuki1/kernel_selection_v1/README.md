@@ -1,28 +1,19 @@
 # Suzuki1 特征筛选与核岭预测的一致性检验
 
-以条件组合未见的 E0 减 E6 为唯一主比较。见 [协议](protocol.json) 和 [输入检查](audit.json)。在 [原联合核实验](../mkl_feasibility_v1/REPORT.md) 独立归档后，另开本研究。原实验的权重学习停止规则与结论均保留。
+主检验为条件组合未见下 E0 与 E6 的配对 MAE 差。协议与数据核查见 [protocol.json](protocol.json) 和 [audit.json](audit.json)。使用指定目标产物和事先给定的条件。上游实验见 [联合核对照](../mkl_feasibility_v1/REPORT.md)。
 
-## 执行顺序
+## 复算顺序
 
-保留 Git 原始 LF 字节。使用上游 [TD2](../transfer_decision_v2/README.md) 的原始依赖、PyTorch 2.6.0 CUDA 11.8、CPU 线程限一。按原实验设置 PG_SOURCE、PG_OUT、BY_OUT、ST_OUT、AUDIT_FILE、TR_ROOT、TD_OUT 以及 MKL_RUN，后者为 mkl_feasibility_v1 私有结果目录。配置 SUZUKI1_INPUT_DIR 与 SUZUKI1_OUTPUT_DIR 为 PG_SOURCE/suzuki1 下的 input 与 work。KS_RUN 为仓库外新建的私有目录。需要有权访问 RSAY 行级归档、xTB 缓存及其对应的历史检查点。
+使用 PyTorch 2.6.0、CUDA 11.8 和上游相同的 Python 科学计算环境。在具有许可的实验环境中按以下次序运行，保留源文件 LF 字节。原始样本无法随代码发布。
 
-```powershell
-$env:PYTHONUTF8='1'
-$env:OPENBLAS_NUM_THREADS='1'
-$env:OMP_NUM_THREADS='1'
-$env:MKL_NUM_THREADS='1'
-$exp='experiments/suzuki1/kernel_selection_v1'
-python -B -u "$exp/prepare.py"
-python -B -u "$exp/reference.py" 0 1
-python -B -u "$exp/train.py"
-python -B -u "$exp/test.py"
-python -B -u "$exp/score.py"
-```
+1. prepare.py 构造每条记录的三个视图。reference.py 0 1 计算原 Ridge 和 RF 对照。
+2. train.py 在开发集内选择。分组划分、门槛、混合系数和比较方向见协议。检查全部 30 折的选择均已冻结，再运行 test.py。模型接收同一份已划分输入。
+3. score.py 汇总每折和合并误差。verify.py 复核开发误差，verify.py --outer 复核外层预测。analysis.py 检验对照方向与选择规则。graph.py 仅需 paired.csv 即可重新绘制配对图。
+4. 在不同设备上重新实验时另存计算结果。开发期单精度核矩阵经残差修正，外层用双精度重拟合。极窄带宽与单属性改为直接计算坐标平方差，此修正发生在第一次测试推理前，所有开发折均已按同一实现运行。
 
-恢复时若已有通过 SHA 校验的 views.npz，跳过 prepare。reference 可用三个进程分别运行 0 3、1 3、2 3。train 逐折等待相应参照，重跑时核查签名并跳过已完成折。全部 30 折锁定后才可运行 test。历史归档以本次实际脚本、配置、输入与锁文件的字节为准。在其他硬件上从头重建需保留原件，在独立副本另存新锁，允许浮点与序列化差别。不得公开私有目录。
+## 指标
 
-## 额外的归因检查
-
-以下项目在测试推理前确定，只作探索。E4 与 E6 各保留同路径的掩码对照，移除一个已选核后重新拟合，仍按原路径顺序递推。E4 另取十次等数量随机单项，沿用 E8 的损失平均规则，种子加 100。E4 补做同规则的位点错移。随机对照报告适用折和全部折回退结果，只有存在数值项时才会替换，掩码对照对局部指纹仅保留可用性。E7 从不以其他侧移动代替被检验侧。
-
-开发阶段出现过一次单精度距离运算引起的非有限解。保留失败记录，全部折采用统一修正，单变量或极小带宽时直接累加坐标平方差。无测试集结果参与处理。最终以双精度重新拟合，并用 CPU Cholesky 核对 E0、E4、E6。归档元数据存在 9 条差异，统一采用与预测语料相同的 RSAY 记录级端点，未使用训练外角色原型。
+- selection 的 selection 列按加入顺序记录属性、交互形式和本步混合系数。width 为数值项数加指纹块数。
+- diagnostics 汇总第一轮候选。passes、fails_gain 与 fails_mask 合计为五。first 为首轮入选次数。
+- paired 的 gain 为参照减目标。随机对照按十次各自的绝对损失取平均。带 active 的行仅统计确实能替换数值项的折。
+- site 中的正确、近错、远错共享同一项的可用性掩码。physics 的 removal_cost 为删除一项后重新拟合的误差增量。
